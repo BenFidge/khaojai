@@ -1,0 +1,645 @@
+letter	ก	ไก่	Gor Gai	chicken	mid	k	k
+letter	ข	ไข่	Khaw Khai	egg	high	kh	k
+letter	ฃ	ขวด	Khaw Khuat	bottle	high	kh	–
+letter	ค	ควาย	Khaw Khwai	buffalo	low	kh	k
+letter	ฅ	คน	Khaw Khon	person	low	kh	–
+letter	ฆ	ระฆัง	Khaw Rakhang	bell	low	kh	k
+letter	ง	งู	Ngaw Ngu	snake	low	ng	ng
+letter	จ	จาน	Jaw Jan	plate	mid	ch	t
+letter	ฉ	ฉิ่ง	Chaw Ching	cymbals	high	chʰ	–
+letter	ช	ช้าง	Chaw Chang	elephant	low	chʰ	t
+letter	ซ	โซ่	Saw So	chain	low	s	t
+letter	ฌ	เฌอ	Chaw Choe	tree	low	chʰ	–
+letter	ญ	หญิง	Yaw Ying	woman	low	y	n
+letter	ฎ	ชฎา	Daw Chada	headdress	mid	d	t
+letter	ฏ	ปฏัก	Taw Patak	goad	mid	t	t
+letter	ฐ	ฐาน	Thaw Than	base	high	th	t
+letter	ฑ	มณโฑ	Thaw Montho	Montho	low	th/d	t
+letter	ฒ	ผู้เฒ่า	Thaw Phu Thao	elder	low	th	t
+letter	ณ	เณร	Naw Nen	novice	low	n	n
+letter	ด	เด็ก	Daw Dek	child	mid	d	t
+letter	ต	เต่า	Taw Tao	turtle	mid	t	t
+letter	ถ	ถุง	Thaw Thung	bag	high	th	t
+letter	ท	ทหาร	Thaw Thahan	soldier	low	th	t
+letter	ธ	ธง	Thaw Thong	flag	low	th	t
+letter	น	หนู	Naw Nu	mouse	low	n	n
+letter	บ	ใบไม้	Baw Bai Mai	leaf	mid	b	p
+letter	ป	ปลา	Paw Pla	fish	mid	p	p
+letter	ผ	ผึ้ง	Phaw Phueng	bee	high	ph	–
+letter	ฝ	ฝา	Faw Fa	lid	high	f	–
+letter	พ	พาน	Phaw Phan	tray	low	ph	p
+letter	ฟ	ฟัน	Faw Fan	teeth	low	f	p
+letter	ภ	สำเภา	Phaw Samphao	junk ship	low	ph	p
+letter	ม	ม้า	Maw Ma	horse	low	m	m
+letter	ย	ยักษ์	Yaw Yak	giant	low	y	y
+letter	ร	เรือ	Raw Ruea	boat	low	r	n
+letter	ล	ลิง	Law Ling	monkey	low	l	n
+letter	ว	แหวน	Waw Waen	ring	low	w	w
+letter	ศ	ศาลา	Saw Sala	pavilion	high	s	t
+letter	ษ	ฤๅษี	Saw Ruesi	hermit	high	s	t
+letter	ส	เสือ	Saw Suea	tiger	high	s	t
+letter	ห	หีบ	Haw Hip	chest	high	h	–
+letter	ฬ	จุฬา	Law Chula	kite	low	l	n
+letter	อ	อ่าง	Aw Ang	basin	mid	ʔ	–
+letter	ฮ	นกฮูก	Haw Nok Huk	owl	low	h	–
+rank	1	ที่
+rank	2	และ
+rank	3	ใน
+rank	4	ของ
+rank	5	มี
+rank	6	ได้
+rank	7	ไม่
+rank	8	จะ
+rank	9	เป็น
+rank	10	การ
+rank	11	ไป
+rank	12	ให้
+rank	13	ก็
+rank	14	มา
+rank	15	ว่า
+rank	16	กับ
+rank	17	เรา
+rank	18	แล้ว
+rank	19	เลย
+rank	20	จาก
+rank	21	ครับ
+rank	22	นี้
+rank	23	อยู่
+rank	24	แต่
+rank	25	ด้วย
+rank	26	โดย
+rank	27	หรือ
+rank	28	คน
+rank	29	ต้อง
+rank	30	ซึ่ง
+rank	31	อย่าง
+rank	32	คุณ
+rank	33	กัน
+rank	34	คือ
+rank	35	มัน
+rank	36	ผม
+rank	37	ใช้
+rank	38	ค่ะ
+rank	39	ยัง
+rank	40	มาก
+rank	41	เขา
+rank	42	ทำ
+rank	43	ถ้า
+rank	44	เมื่อ
+rank	45	เพื่อ
+rank	46	ปี
+rank	47	นะ
+rank	48	สามารถ
+rank	49	ดี
+rank	50	นั้น
+rank	51	แบบ
+rank	52	สำหรับ
+rank	53	ดู
+rank	54	อีก
+rank	55	เพราะ
+rank	56	ทาง
+rank	57	ถึง
+rank	58	ขึ้น
+rank	59	กว่า
+rank	60	เรื่อง
+rank	61	ทั้ง
+rank	62	ผู้
+rank	63	ทำให้
+rank	64	ไทย
+rank	65	ถูก
+rank	66	จึง
+rank	67	อะไร
+rank	68	ตัว
+rank	69	ช่วย
+rank	70	ตาม
+rank	71	เห็น
+rank	72	ต่อ
+rank	73	ไว้
+rank	74	ความ
+rank	75	ได้รับ
+rank	76	สร้าง
+rank	77	เอา
+rank	78	ก่อน
+rank	79	ฉัน
+rank	80	ใหม่
+rank	81	หลาย
+rank	82	ออก
+rank	83	หนึ่ง
+rank	84	วัน
+rank	85	เล่น
+rank	86	เลือก
+rank	87	ส่วน
+rank	88	ประเทศ
+rank	89	ลง
+rank	90	ที่จะ
+rank	91	เข้า
+rank	92	บ้าน
+rank	93	ท่าน
+rank	94	ด้าน
+rank	95	ทีม
+rank	96	เกิด
+rank	97	เธอ
+rank	98	บน
+rank	99	ที่สุด
+rank	100	แห่ง
+rank	101	สิ่ง
+rank	102	เหมือน
+rank	103	คิด
+rank	104	เช่น
+rank	105	เวลา
+rank	106	รู้
+rank	107	นี่
+rank	108	อยาก
+rank	109	เอง
+rank	110	ใคร
+rank	111	พบ
+rank	112	ผ่าน
+rank	113	บอก
+rank	114	จน
+rank	115	อาจ
+rank	116	ทุก
+rank	117	พร้อม
+rank	118	เปิด
+rank	119	พระ
+rank	120	จัด
+rank	121	ช่วง
+rank	122	หา
+rank	123	เมือง
+rank	124	เคย
+rank	125	สี
+rank	126	ราคา
+rank	127	กลุ่ม
+rank	128	ขอ
+rank	129	เริ่ม
+rank	130	ซื้อ
+rank	131	คะ
+rank	132	กำลัง
+rank	133	อาหาร
+rank	134	นำ
+rank	135	พื้นที่
+rank	136	บริการ
+rank	137	เกม
+rank	138	ใช่
+rank	139	หาก
+rank	140	พอ
+rank	141	เพิ่ม
+rank	142	น้ำ
+rank	143	ระบบ
+rank	144	งาน
+rank	145	เด็ก
+rank	146	วันที่
+rank	147	แค่
+rank	148	หน้า
+rank	149	บาท
+rank	150	โลก
+rank	151	บ้าง
+rank	152	ส่ง
+rank	153	ใหญ่
+rank	154	ต้องการ
+rank	155	รับ
+rank	156	รถ
+rank	157	เดือน
+rank	158	หลัง
+rank	159	บริษัท
+rank	160	ต่างๆ
+rank	161	ระหว่าง
+rank	162	เรียก
+rank	163	ออกมา
+rank	164	นาย
+rank	165	แรก
+rank	166	บอ
+rank	167	ไหน
+rank	168	กิน
+rank	169	สอง
+rank	170	ระดับ
+rank	171	ประมาณ
+rank	172	ข้อมูล
+rank	173	สูง
+rank	174	ควร
+rank	175	อาจจะ
+rank	176	น้อย
+rank	177	เงิน
+rank	178	พวกเขา
+rank	179	ขนาด
+rank	180	ลูกค้า
+rank	181	ตั้งแต่
+rank	182	พวก
+rank	183	ชื่อ
+rank	184	ทั้งหมด
+rank	185	ใส่
+rank	186	เพียง
+rank	187	ลูก
+rank	188	วันนี้
+rank	189	ร้าน
+rank	190	ชอบ
+rank	191	บาง
+rank	192	เข้ามา
+rank	193	เจอ
+rank	194	จำนวน
+rank	195	ครั้ง
+rank	196	พี่
+rank	197	รวม
+rank	198	ขาย
+rank	199	เข้าไป
+rank	200	ตอน
+rank	201	กลับ
+rank	202	ยา
+rank	203	อื่น
+rank	204	ตัวเอง
+rank	205	ห้อง
+rank	206	ก็ได้
+rank	207	เดียว
+rank	208	สุด
+rank	209	จังหวัด
+rank	210	มากกว่า
+rank	211	เนื่องจาก
+rank	212	ตอนนี้
+rank	213	สำคัญ
+rank	214	เกี่ยวกับ
+rank	215	อัน
+rank	216	รู้สึก
+rank	217	ล้าน
+rank	218	เครื่อง
+rank	219	ภาพ
+rank	220	เดิน
+rank	221	หมด
+rank	222	ปัจจุบัน
+rank	223	เพื่อน
+rank	224	ชุด
+rank	225	คำ
+rank	226	มาจาก
+rank	227	มากมาย
+rank	228	แม่
+rank	229	รุ่น
+rank	230	นัก
+rank	231	ริ
+rank	232	รอบ
+rank	233	แก่
+rank	234	ทำงาน
+rank	235	อย่า
+rank	236	ถาม
+rank	237	วัด
+rank	238	เป็นการ
+rank	239	อ่าน
+rank	240	ภายใน
+rank	241	แล้วก็
+rank	242	เท่านั้น
+rank	243	เดินทาง
+rank	244	นาน
+rank	245	คง
+rank	246	ละ
+rank	247	ยังมี
+rank	248	ไม่ต้อง
+rank	249	พัฒนา
+rank	250	ชาว
+rank	251	ง่าย
+rank	252	บริเวณ
+rank	253	สวย
+rank	254	พูด
+rank	255	แน่นอน
+rank	256	ลอง
+rank	257	ชีวิต
+rank	258	นะคะ
+rank	259	ร่วม
+rank	260	แต่ละ
+rank	261	รูปแบบ
+rank	262	ติด
+rank	263	แนะนำ
+rank	264	ธุรกิจ
+rank	265	หลัก
+rank	266	เปลี่ยน
+rank	267	รูป
+rank	268	ดังกล่าว
+rank	269	เก็บ
+rank	270	รอ
+rank	271	จริง
+rank	272	ค่า
+rank	273	โอเค
+rank	274	ประเภท
+rank	275	ทุกคน
+rank	276	ลด
+rank	277	จริงๆ
+rank	278	เหมือนกัน
+rank	279	เล็ก
+rank	280	อื่นๆ
+rank	281	หลังจาก
+rank	282	ตา
+rank	283	ผล
+rank	284	ที่นี่
+rank	285	ชั้น
+rank	286	กลับมา
+rank	287	ชนิด
+rank	288	ซี
+rank	289	แบบนี้
+rank	290	ต่อไป
+rank	291	นอกจากนี้
+rank	292	นั่ง
+rank	293	เดิม
+rank	294	คุณภาพ
+rank	295	เกิดขึ้น
+rank	296	ลักษณะ
+rank	297	นา
+rank	298	สาย
+rank	299	เพลง
+rank	300	จีน
+example/001	Questions & conversation	อะไร	What is this?	sense/0001 นี่	this	sense/0002 คือ	is	sense/0003 อะไร	what
+example/002	Questions & conversation	ใคร	Who is coming with us?	sense/0004 ใคร	who	sense/0005 จะ	will	sense/0006 มา	come	sense/0007 กับ	with	sense/0008 เรา	us
+example/003	Questions & conversation	ไหน	Where are you going tomorrow?	sense/0009 พรุ่งนี้	tomorrow	sense/0010 ไป	go	sense/0011 ไหน	where	sense/0012 ครับ	polite
+example/004	Questions & conversation	เมื่อไหร่	When does the shop open?	sense/0013 ร้าน	shop	sense/0014 เปิด	open	sense/0015 เมื่อไหร่	when
+example/005	Questions & conversation	ทำไม	Why is it so expensive?	sense/0016 ทำไม	why	sense/0017 แพง	expensive	sense/0018 จัง	so
+example/006	Questions & conversation	ยังไง	How do I get there?	sense/0010 ไป	go	sense/0019 ยังไง	how
+example/007	Questions & conversation	อย่างไร	How do you use this device?	sense/0020 เครื่อง	device	sense/0021 นี้	this	sense/0022 ใช้	use	sense/0023 อย่างไร	how
+example/008	Questions & conversation	เท่าไหร่	How much is this one?	sense/0024 อัน	object	sense/0021 นี้	this	sense/0025 ราคา	price	sense/0026 เท่าไหร่	how much
+example/009	Questions & conversation	กี่	How many people are coming today?	sense/0027 วันนี้	today	sense/0006 มา	come	sense/0028 กัน	together	sense/0029 กี่	how many	sense/0030 คน	people
+example/010	Questions & conversation	โมง	What time shall we meet?	sense/0031 เจอ	meet	sense/0032 กัน	each other	sense/0033 กี่	what number	sense/0034 โมง	o’clock
+example/011	Questions & conversation	ที่นี่	Is it here or there?	sense/0035 อยู่	located	sense/0036 ที่นี่	here	sense/0037 หรือ	or	sense/0038 ที่นั่น	there
+example/012	Questions & conversation	ที่ไหน	Where is the bathroom?	sense/0039 ห้องน้ำ	toilet	sense/0035 อยู่	located	sense/0040 ที่ไหน	where	sense/0041 คะ	polite question
+example/013	Questions & conversation	ไหม	Would you like some water?	sense/0042 เอา	want	sense/0043 น้ำ	water	sense/0044 ไหม	question
+example/014	Questions & conversation	ใช่	Yes, thanks.	sense/0045 ใช่	yes	sense/0046 ค่ะ	polite	sense/0047 ขอบคุณ	thank you
+example/015	Questions & conversation	ขอโทษ	Sorry, I don’t understand yet.	sense/0048 ขอโทษ	sorry	sense/0012 ครับ	polite	sense/0049 ยัง	still	sense/0050 ไม่	not	sense/0051 เข้าใจ	understand
+example/016	Questions & conversation	พูด	Could you say that again slowly?	sense/0052 ช่วย	please	sense/0053 พูด	speak	sense/0054 ช้าๆ	slowly	sense/0055 อีก	another	sense/0056 ครั้ง	time	sense/0057 ได้	can	sense/0044 ไหม	question
+example/017	Questions & conversation	ถาม	May I ask one more thing?	sense/0058 ขอ	may I	sense/0059 ถาม	ask	sense/0055 อีก	another	sense/0060 อย่าง	thing	sense/0057 ได้	can	sense/0044 ไหม	question
+example/018	Questions & conversation	แนะนำ	Can you recommend somewhere to eat?	sense/0061 แนะนำ	recommend	sense/0062 ร้านอาหาร	restaurant	sense/0063 ให้	for	sense/0064 หน่อย	please	sense/0057 ได้	can	sense/0044 ไหม	question
+example/019	Questions & conversation	บ้าง	What else is there?	sense/0065 มี	there is	sense/0003 อะไร	what	sense/0066 อีก	else	sense/0067 บ้าง	some
+example/020	Questions & conversation	โอเค	Okay, see you later.	sense/0068 โอเค	okay	sense/0069 แล้ว	then	sense/0070 เจอ	see	sense/0032 กัน	each other	sense/0071 นะ	softener
+example/021	Questions & conversation	ชื่อ	Hello, what’s your name?	sense/0072 สวัสดี	hello	sense/0073 คุณ	you	sense/0074 ชื่อ	name	sense/0003 อะไร	what	sense/0012 ครับ	polite
+example/022	Questions & conversation	รู้	I didn’t know he’d already left.	sense/0075 ผม	I	sense/0050 ไม่	not	sense/0076 รู้	know	sense/0077 ว่า	that	sense/0078 เขา	he	sense/0079 ออก	leave	sense/0080 ไป	away	sense/0081 แล้ว	already
+example/023	Questions & conversation	คิด	I think this one is better.	sense/0082 ฉัน	I	sense/0083 คิด	think	sense/0077 ว่า	that	sense/0084 อัน	item	sense/0021 นี้	this	sense/0085 ดี	good	sense/0086 กว่า	more than
+example/024	Questions & conversation	บอก	Could you tell her for me?	sense/0052 ช่วย	please	sense/0087 บอก	tell	sense/0088 เธอ	her	sense/0063 ให้	for	sense/0064 หน่อย	please
+example/025	Questions & conversation	อ่าน	I’d like to learn to read Thai.	sense/0089 อยาก	want to	sense/0090 เรียน	learn	sense/0091 อ่าน	read	sense/0092 ภาษา	language	sense/0093 ไทย	Thai
+example/026	Questions & conversation	แปล	What does this word mean?	sense/0094 คำ	word	sense/0021 นี้	this	sense/0095 แปล	translate	sense/0096 ว่า	as	sense/0003 อะไร	what
+example/027	Questions & conversation	ได้ยิน	I’ve never heard that before.	sense/0050 ไม่	not	sense/0097 เคย	ever	sense/0098 ได้ยิน	hear	sense/0099 แบบ	like	sense/0100 นั้น	that	sense/0101 มา	up to now	sense/0102 ก่อน	before
+example/028	Questions & conversation	จริง	Really? Me too.	sense/0103 จริง	really	sense/0104 เหรอ	question	sense/0075 ผม	I	sense/0105 ก็	also	sense/0106 เหมือนกัน	the same
+example/029	Questions & conversation	รอ	Please wait a moment.	sense/0107 รอ	wait	sense/0108 สัก	about	sense/0109 ครู่	moment	sense/0110 นะคะ	polite softener
+example/030	Questions & conversation	เข้ามา	Please come in.	sense/0111 เชิญ	please	sense/0112 เข้ามา	come in	sense/0012 ครับ	polite
+example/031	Questions & conversation	นั่ง	Please sit here.	sense/0111 เชิญ	please	sense/0113 นั่ง	sit	sense/0114 ตรงนี้	right here	sense/0012 ครับ	polite
+example/032	Actions & movement	ดู	Look at that bird.	sense/0115 ดู	look at	sense/0116 นก	bird	sense/0117 ตัว	animal classifier	sense/0100 นั้น	that	sense/0118 สิ	prompt
+example/033	Actions & movement	มอง	I can see the sea from here.	sense/0119 จาก	from	sense/0036 ที่นี่	here	sense/0120 มอง	look out	sense/0121 เห็น	see	sense/0122 ทะเล	sea
+example/034	Actions & movement	กลับมา	We’ll come back tomorrow.	sense/0123 เรา	we	sense/0005 จะ	will	sense/0124 กลับมา	come back	sense/0009 พรุ่งนี้	tomorrow
+example/035	Actions & movement	กลับ	I’m on my way home.	sense/0125 กำลัง	currently	sense/0126 กลับ	return	sense/0127 บ้าน	home
+example/036	Actions & movement	ถึง	Go straight until you reach the temple.	sense/0128 ตรง	straight	sense/0010 ไป	go	sense/0129 จน	until	sense/0130 ถึง	reach	sense/0131 วัด	temple
+example/037	Actions & movement	เดิน	Walk along this road.	sense/0132 เดิน	walk	sense/0133 ตาม	along	sense/0134 ถนน	road	sense/0021 นี้	this	sense/0135 ไป	onward
+example/038	Actions & movement	เลี้ยว	Turn left and then turn right.	sense/0136 เลี้ยว	turn	sense/0137 ซ้าย	left	sense/0138 แล้วก็	and then	sense/0136 เลี้ยว	turn	sense/0139 ขวา	right
+example/039	Actions & movement	เข้าไป	Who went into the room?	sense/0004 ใคร	who	sense/0140 เข้าไป	go in	sense/0141 ใน	in	sense/0142 ห้อง	room
+example/040	Actions & movement	ออกมา	The children are coming out of school.	sense/0143 เด็ก	children	sense/0125 กำลัง	currently	sense/0144 ออกมา	come out	sense/0119 จาก	from	sense/0145 โรงเรียน	school
+example/041	Actions & movement	เอา	Please bring this over.	sense/0052 ช่วย	please	sense/0146 เอา	take	sense/0084 อัน	item	sense/0021 นี้	this	sense/0147 มา	towards me	sense/0063 ให้	for	sense/0064 หน่อย	please
+example/042	Actions & movement	พา	Could you take me to the market?	sense/0148 พา	take	sense/0149 ไป	to	sense/0150 ตลาด	market	sense/0064 หน่อย	please	sense/0057 ได้	can	sense/0044 ไหม	question
+example/043	Actions & movement	เรียก	I’ll call a car for you.	sense/0151 เดี๋ยว	in a moment	sense/0152 เรียก	call	sense/0153 รถ	car	sense/0154 ให้	for you
+example/044	Actions & movement	รับ	I’ll pick you up at the airport.	sense/0005 จะ	will	sense/0010 ไป	go	sense/0155 รับ	pick up	sense/0156 ที่	at	sense/0157 สนามบิน	airport
+example/045	Actions & movement	ลง	Can I get off here?	sense/0158 ลง	get off	sense/0114 ตรงนี้	right here	sense/0057 ได้	can	sense/0044 ไหม	question
+example/046	Actions & movement	ขึ้น	Which bus do I take?	sense/0159 ต้อง	must	sense/0160 ขึ้น	board	sense/0161 รถ	bus	sense/0162 สาย	route	sense/0163 ไหน	which
+example/047	Actions & movement	เดินทาง	It takes about an hour to get there.	sense/0164 เดินทาง	travel	sense/0165 ประมาณ	about	sense/0166 หนึ่ง	one	sense/0167 ชั่วโมง	hour
+example/048	Actions & movement	ไกล	Is the hotel far from town?	sense/0168 โรงแรม	hotel	sense/0035 อยู่	located	sense/0169 ไกล	far	sense/0119 จาก	from	sense/0170 เมือง	town	sense/0044 ไหม	question
+example/049	Actions & movement	ใกล้	The bank is near the station.	sense/0171 ธนาคาร	bank	sense/0035 อยู่	located	sense/0172 ใกล้	near	sense/0173 สถานี	station
+example/050	Actions & movement	ทาง	The entrance is at the front.	sense/0174 ทาง	way	sense/0175 เข้า	enter	sense/0035 อยู่	located	sense/0176 ด้าน	side	sense/0177 หน้า	front
+example/051	Actions & movement	วาง	Put it on the table.	sense/0178 วาง	put	sense/0179 มัน	it	sense/0180 ไว้	leave there	sense/0181 บน	on	sense/0182 โต๊ะ	table
+example/052	Actions & movement	ใต้	The bag is under the chair.	sense/0183 กระเป๋า	bag	sense/0035 อยู่	located	sense/0184 ใต้	under	sense/0185 เก้าอี้	chair
+example/053	Actions & movement	ระหว่าง	It’s between the two shops.	sense/0035 อยู่	located	sense/0186 ระหว่าง	between	sense/0187 ร้าน	shops	sense/0188 สอง	two	sense/0189 ร้าน	shop classifier
+example/054	Actions & movement	ปิด	Can you close the door too?	sense/0052 ช่วย	please	sense/0190 ปิด	close	sense/0191 ประตู	door	sense/0192 ด้วย	too	sense/0057 ได้	can	sense/0044 ไหม	question
+example/055	Actions & movement	หา	I can’t find my keys.	sense/0193 หา	look for	sense/0194 กุญแจ	keys	sense/0050 ไม่	not	sense/0195 เจอ	find
+example/056	Actions & movement	ลืม	Don’t forget to bring your passport.	sense/0196 อย่า	do not	sense/0197 ลืม	forget	sense/0198 นำ	bring	sense/0199 หนังสือเดินทาง	passport	sense/0200 มา	along
+example/057	Actions & movement	ลอง	Let’s try doing it ourselves.	sense/0201 ลอง	try	sense/0202 ทำ	do	sense/0203 เอง	ourselves	sense/0028 กัน	together	sense/0204 เถอะ	let’s
+example/058	Actions & movement	ไป	I have to leave right now.	sense/0159 ต้อง	must	sense/0010 ไป	go	sense/0205 ตอนนี้	now	sense/0206 เลย	right away
+example/059	Actions & movement	เล่น	I’ll just keep playing.	sense/0005 จะ	will	sense/0207 เล่น	play	sense/0208 ต่อ	continue
+example/060	Actions & movement	หยุด	Please stop here for a moment.	sense/0052 ช่วย	please	sense/0209 หยุด	stop	sense/0114 ตรงนี้	right here	sense/0210 แป๊บ	moment	sense/0166 หนึ่ง	one
+example/061	Actions & movement	เพื่อน	Are you waiting for a friend?	sense/0211 รอ	wait for	sense/0212 เพื่อน	friend	sense/0213 อยู่	ongoing	sense/0104 เหรอ	question
+example/062	Actions & movement	มา	Come here, please.	sense/0006 มา	come	sense/0036 ที่นี่	here	sense/0064 หน่อย	please
+example/063	Actions & movement	เห็น	Can you see it?	sense/0121 เห็น	see	sense/0044 ไหม	question
+example/064	Time & routines	วันนี้	What day is it today?	sense/0027 วันนี้	today	sense/0214 วัน	day	sense/0003 อะไร	what
+example/065	Time & routines	เมื่อวาน	It rained yesterday.	sense/0215 เมื่อวาน	yesterday	sense/0216 ฝน	rain	sense/0217 ตก	fall
+example/066	Time & routines	พรุ่งนี้	I’m free tomorrow morning.	sense/0009 พรุ่งนี้	tomorrow	sense/0218 ตอน	at	sense/0219 เช้า	morning	sense/0220 ว่าง	free
+example/067	Time & routines	บ่าย	See you this afternoon.	sense/0031 เจอ	meet	sense/0032 กัน	each other	sense/0221 บ่าย	afternoon	sense/0021 นี้	this
+example/068	Time & routines	เย็น	Are you free this evening?	sense/0222 เย็น	evening	sense/0021 นี้	this	sense/0220 ว่าง	free	sense/0044 ไหม	question
+example/069	Time & routines	คืนนี้	What are you doing tonight?	sense/0223 คืนนี้	tonight	sense/0202 ทำ	do	sense/0003 อะไร	what
+example/070	Time & routines	ตื่น	I wake up early every day.	sense/0224 ตื่น	wake up	sense/0225 แต่เช้า	early	sense/0226 ทุก	every	sense/0214 วัน	day
+example/071	Time & routines	นอน	I need to go to bed early tonight.	sense/0223 คืนนี้	tonight	sense/0159 ต้อง	must	sense/0227 นอน	sleep	sense/0228 เร็ว	early
+example/072	Time & routines	อาบน้ำ	Have you taken a shower yet?	sense/0229 อาบน้ำ	shower	sense/0230 หรือยัง	yet
+example/073	Time & routines	เมื่อ	I’ll call you when I arrive.	sense/0005 จะ	will	sense/0231 โทร	call	sense/0232 หา	to	sense/0233 เมื่อ	when	sense/0234 ถึง	arrive
+example/074	Time & routines	ตั้งแต่	I’ve lived here since last year.	sense/0235 อยู่	live	sense/0036 ที่นี่	here	sense/0236 ตั้งแต่	since	sense/0237 ปีที่แล้ว	last year
+example/075	Time & routines	เดือน	See you next month.	sense/0031 เจอ	meet	sense/0032 กัน	each other	sense/0238 เดือน	month	sense/0239 หน้า	next
+example/076	Time & routines	วันที่	Which date is convenient?	sense/0240 สะดวก	convenient	sense/0241 วันที่	date	sense/0242 เท่าไหร่	which
+example/077	Time & routines	ทำงาน	How many years have you worked here?	sense/0243 ทำงาน	work	sense/0036 ที่นี่	here	sense/0101 มา	up to now	sense/0029 กี่	how many	sense/0244 ปี	years	sense/0081 แล้ว	already
+example/078	Time & routines	นาน	How much longer do we have to wait?	sense/0159 ต้อง	must	sense/0107 รอ	wait	sense/0245 อีก	more	sense/0246 นาน	long	sense/0044 ไหม	question
+example/079	Time & routines	เวลา	We only have ten minutes.	sense/0247 มี	have	sense/0248 เวลา	time	sense/0249 แค่	only	sense/0250 สิบ	ten	sense/0251 นาที	minutes
+example/080	Time & routines	หลัง	I’ll come after work.	sense/0005 จะ	will	sense/0006 มา	come	sense/0252 หลัง	after	sense/0253 เลิกงาน	finish work
+example/081	Time & routines	หลังจาก	Call me after you’ve eaten.	sense/0231 โทร	call	sense/0254 มา	to me	sense/0255 หลังจาก	after	sense/0256 กิน	eat	sense/0257 ข้าว	meal	sense/0258 เสร็จ	finish
+example/082	Time & routines	ร้อน	It’s very hot at this time of year.	sense/0259 ช่วง	period	sense/0021 นี้	this	sense/0260 อากาศ	weather	sense/0261 ร้อน	hot	sense/0262 มาก	very
+example/083	Time & routines	กลางคืน	It’s cold at night.	sense/0218 ตอน	at	sense/0263 กลางคืน	night	sense/0260 อากาศ	weather	sense/0264 หนาว	cold
+example/084	Time & routines	ฝน	Is it still raining?	sense/0216 ฝน	rain	sense/0049 ยัง	still	sense/0217 ตก	fall	sense/0213 อยู่	ongoing	sense/0044 ไหม	question
+example/085	Time & routines	สัปดาห์	See you next week.	sense/0031 เจอ	meet	sense/0032 กัน	each other	sense/0265 สัปดาห์	week	sense/0239 หน้า	next
+example/086	Time & routines	พร้อม	I’m ready now.	sense/0266 พร้อม	ready	sense/0267 แล้ว	now
+example/087	Food & drink	กิน	What would you like to eat?	sense/0089 อยาก	want to	sense/0256 กิน	eat	sense/0003 อะไร	what
+example/088	Food & drink	ข้าวผัด	I’d like fried rice with chicken.	sense/0268 ขอ	please	sense/0269 ข้าวผัด	fried rice	sense/0270 ไก่	chicken	sense/0271 จาน	plate	sense/0166 หนึ่ง	one
+example/089	Food & drink	ไข่ดาว	Could I have a fried egg too?	sense/0268 ขอ	please	sense/0272 ไข่ดาว	fried egg	sense/0192 ด้วย	too
+example/090	Food & drink	หมู	Is there any pork in this dish?	sense/0273 อาหาร	food	sense/0274 จาน	dish	sense/0021 นี้	this	sense/0275 มี	contains	sense/0276 หมู	pork	sense/0044 ไหม	question
+example/091	Food & drink	เนื้อวัว	I don’t eat beef.	sense/0050 ไม่	not	sense/0256 กิน	eat	sense/0277 เนื้อวัว	beef
+example/092	Food & drink	ปลา	Can I have grilled fish?	sense/0268 ขอ	please	sense/0278 ปลา	fish	sense/0279 ย่าง	grilled	sense/0057 ได้	can	sense/0044 ไหม	question
+example/093	Food & drink	กุ้ง	I’m allergic to shrimp and crab.	sense/0280 แพ้	allergic to	sense/0281 กุ้ง	shrimp	sense/0282 และ	and	sense/0283 ปู	crab
+example/094	Food & drink	ก๋วยเตี๋ยว	Do you have noodles?	sense/0247 มี	have	sense/0284 ก๋วยเตี๋ยว	noodles	sense/0044 ไหม	question
+example/095	Food & drink	ผัก	More vegetables, please.	sense/0268 ขอ	please	sense/0285 ผัก	vegetables	sense/0286 เพิ่ม	more	sense/0064 หน่อย	please
+example/096	Food & drink	ผลไม้	Do you have fresh fruit?	sense/0247 มี	have	sense/0287 ผลไม้	fruit	sense/0288 สด	fresh	sense/0044 ไหม	question
+example/097	Food & drink	มะม่วง	I like mangoes and bananas.	sense/0289 ชอบ	like	sense/0290 มะม่วง	mango	sense/0291 กับ	and	sense/0292 กล้วย	banana
+example/098	Food & drink	พริก	No chilli, please.	sense/0293 ไม่	do not	sense/0294 ใส่	put in	sense/0295 พริก	chilli	sense/0071 นะ	softener	sense/0012 ครับ	polite
+example/099	Food & drink	เผ็ด	Just a little spicy, please.	sense/0268 ขอ	please	sense/0296 เผ็ด	spicy	sense/0297 น้อย	a little
+example/100	Food & drink	เค็ม	This soup is too salty.	sense/0298 ซุป	soup	sense/0021 นี้	this	sense/0299 เค็ม	salty	sense/0300 เกินไป	too much
+example/101	Food & drink	อร่อย	This is really delicious.	sense/0301 อร่อย	delicious	sense/0302 จริงๆ	really
+example/102	Food & drink	กาแฟ	One iced coffee, less sweet please.	sense/0268 ขอ	please	sense/0303 กาแฟ	coffee	sense/0304 เย็น	iced	sense/0305 หวาน	sweet	sense/0306 น้อย	less	sense/0307 แก้ว	glass	sense/0166 หนึ่ง	one
+example/103	Food & drink	ชา	Hot tea without milk, please.	sense/0268 ขอ	please	sense/0308 ชา	tea	sense/0261 ร้อน	hot	sense/0309 ไม่	without	sense/0310 ใส่	add	sense/0311 นม	milk
+example/104	Food & drink	น้ำ	Could I have another bottle of water?	sense/0268 ขอ	please	sense/0043 น้ำ	water	sense/0055 อีก	another	sense/0312 ขวด	bottle	sense/0166 หนึ่ง	one	sense/0057 ได้	can	sense/0044 ไหม	question
+example/105	Food & drink	น้ำแข็ง	No ice, please.	sense/0293 ไม่	do not	sense/0042 เอา	want	sense/0313 น้ำแข็ง	ice	sense/0012 ครับ	polite
+example/106	Food & drink	น้ำตาล	Is there sugar in this?	sense/0275 มี	contains	sense/0314 น้ำตาล	sugar	sense/0044 ไหม	question
+example/107	Food & drink	ช้อน	Can I have a spoon and fork?	sense/0268 ขอ	please	sense/0315 ช้อน	spoon	sense/0291 กับ	and	sense/0316 ส้อม	fork	sense/0064 หน่อย	please
+example/108	Food & drink	อิ่ม	I’m full, thank you.	sense/0317 อิ่ม	full	sense/0267 แล้ว	now	sense/0047 ขอบคุณ	thank you	sense/0012 ครับ	polite
+example/109	Food & drink	หิว	I’m hungry, let’s go eat.	sense/0318 หิว	hungry	sense/0267 แล้ว	now	sense/0010 ไป	go	sense/0256 กิน	eat	sense/0257 ข้าว	meal	sense/0028 กัน	together
+example/110	Food & drink	เงิน	The bill, please.	sense/0319 เก็บ	collect	sense/0320 เงิน	money	sense/0321 ด้วย	please	sense/0012 ครับ	polite
+example/111	Body & wellbeing	หัว	I have a headache.	sense/0322 ปวด	ache	sense/0323 หัว	head
+example/112	Body & wellbeing	ตา	My left eye hurts.	sense/0324 เจ็บ	hurt	sense/0325 ตา	eye	sense/0137 ซ้าย	left
+example/113	Body & wellbeing	หู	My right ear hurts.	sense/0324 เจ็บ	hurt	sense/0326 หู	ear	sense/0139 ขวา	right
+example/114	Body & wellbeing	จมูก	I have a blocked nose.	sense/0327 คัด	blocked	sense/0328 จมูก	nose
+example/115	Body & wellbeing	ปาก	Please open your mouth.	sense/0052 ช่วย	please	sense/0329 อ้า	open	sense/0330 ปาก	mouth	sense/0064 หน่อย	please
+example/116	Body & wellbeing	ฟัน	My tooth hurts.	sense/0322 ปวด	ache	sense/0331 ฟัน	tooth
+example/117	Body & wellbeing	คอ	I have a sore throat.	sense/0324 เจ็บ	hurt	sense/0332 คอ	throat
+example/118	Body & wellbeing	ไหล่	My neck and shoulders ache.	sense/0322 ปวด	ache	sense/0333 คอ	neck	sense/0291 กับ	and	sense/0334 ไหล่	shoulder
+example/119	Body & wellbeing	แขน	I can’t lift my arm.	sense/0335 ยก	raise	sense/0336 แขน	arm	sense/0337 ไม่ได้	cannot
+example/120	Body & wellbeing	มือ	Please wash your hands first.	sense/0338 ล้าง	wash	sense/0339 มือ	hands	sense/0340 ก่อน	first	sense/0071 นะ	softener
+example/121	Body & wellbeing	นิ้ว	I cut my finger.	sense/0341 มีด	knife	sense/0342 บาด	cut	sense/0343 นิ้ว	finger
+example/122	Body & wellbeing	ท้อง	I have a stomachache.	sense/0322 ปวด	ache	sense/0344 ท้อง	stomach
+example/123	Body & wellbeing	หลัง	My back aches when I sit for a long time.	sense/0322 ปวด	ache	sense/0345 หลัง	back	sense/0346 เวลา	when	sense/0113 นั่ง	sit	sense/0347 นานๆ	for long
+example/124	Body & wellbeing	ขา	My legs feel tired.	sense/0348 รู้สึก	feel	sense/0349 เมื่อย	tired	sense/0350 ขา	legs
+example/125	Body & wellbeing	เข่า	My knee hurts when I walk.	sense/0324 เจ็บ	hurt	sense/0351 เข่า	knee	sense/0346 เวลา	when	sense/0132 เดิน	walk
+example/126	Body & wellbeing	เท้า	My foot is swollen.	sense/0352 เท้า	foot	sense/0353 บวม	swollen
+example/127	Body & wellbeing	หน้า	I have a rash on my face.	sense/0247 มี	have	sense/0354 ผื่น	rash	sense/0355 ที่	on	sense/0356 หน้า	face
+example/128	Body & wellbeing	ผม	I need a haircut.	sense/0089 อยาก	want to	sense/0357 ตัด	cut	sense/0358 ผม	hair
+example/129	Body & wellbeing	สบาย	I’m not feeling well.	sense/0348 รู้สึก	feel	sense/0050 ไม่	not	sense/0359 สบาย	well
+example/130	Body & wellbeing	ไข้	I have a fever and a cough.	sense/0247 มี	have	sense/0360 ไข้	fever	sense/0282 และ	and	sense/0361 ไอ	cough
+example/131	Body & wellbeing	หมอ	I need to see a doctor.	sense/0362 ต้อง	need	sense/0010 ไป	go	sense/0363 พบ	see	sense/0364 หมอ	doctor
+example/132	Body & wellbeing	โรงพยาบาล	Where is the hospital?	sense/0365 โรงพยาบาล	hospital	sense/0035 อยู่	located	sense/0040 ที่ไหน	where
+example/133	Body & wellbeing	ยา	Is there a pharmacy around here?	sense/0366 แถว	area	sense/0021 นี้	this	sense/0247 มี	have	sense/0013 ร้าน	shop	sense/0367 ขาย	sell	sense/0368 ยา	medicine	sense/0044 ไหม	question
+example/134	Shopping & money	ทั้งหมด	How much is it altogether?	sense/0369 ทั้งหมด	altogether	sense/0026 เท่าไหร่	how much
+example/135	Shopping & money	บาท	It’s fifty baht each.	sense/0084 อัน	item	sense/0370 ละ	per	sense/0371 ห้าสิบ	fifty	sense/0372 บาท	baht
+example/136	Shopping & money	ลด	Can you lower the price a bit?	sense/0373 ลด	reduce	sense/0025 ราคา	price	sense/0064 หน่อย	please	sense/0057 ได้	can	sense/0044 ไหม	question
+example/137	Shopping & money	ถูก	Is this one cheaper?	sense/0084 อัน	item	sense/0021 นี้	this	sense/0374 ถูก	cheap	sense/0086 กว่า	more than	sense/0044 ไหม	question
+example/138	Shopping & money	จ่าย	How would you like to pay?	sense/0375 ต้องการ	want	sense/0376 จ่าย	pay	sense/0320 เงิน	money	sense/0377 แบบไหน	which way
+example/139	Shopping & money	เงินสด	I’ll pay in cash.	sense/0376 จ่าย	pay	sense/0378 เงินสด	cash	sense/0012 ครับ	polite
+example/140	Shopping & money	บัตร	Can I pay by card?	sense/0376 จ่าย	pay	sense/0379 ด้วย	with	sense/0380 บัตร	card	sense/0057 ได้	can	sense/0044 ไหม	question
+example/141	Shopping & money	สแกน	Can I scan to pay?	sense/0381 สแกน	scan	sense/0376 จ่าย	pay	sense/0057 ได้	can	sense/0044 ไหม	question
+example/142	Shopping & money	ส่ง	Does this include the delivery fee?	sense/0382 รวม	include	sense/0383 ค่า	fee	sense/0384 ส่ง	delivery	sense/0230 หรือยัง	yet
+example/143	Shopping & money	ซื้อ	I’d like to buy a new phone.	sense/0089 อยาก	want to	sense/0385 ซื้อ	buy	sense/0386 โทรศัพท์	phone	sense/0387 ใหม่	new
+example/144	Shopping & money	รุ่น	Which model should I choose?	sense/0388 ควร	should	sense/0389 เลือก	choose	sense/0390 รุ่น	model	sense/0163 ไหน	which
+example/145	Shopping & money	ขนาด	Do you have a smaller size?	sense/0247 มี	have	sense/0391 ขนาด	size	sense/0392 เล็ก	small	sense/0086 กว่า	more than	sense/0021 นี้	this	sense/0044 ไหม	question
+example/146	Shopping & money	เสื้อ	This shirt is too big.	sense/0393 เสื้อ	shirt	sense/0394 ตัว	clothing classifier	sense/0021 นี้	this	sense/0395 ใหญ่	big	sense/0300 เกินไป	too much
+example/147	Shopping & money	เปลี่ยน	I’d like to exchange this outfit.	sense/0089 อยาก	want to	sense/0396 เปลี่ยน	exchange	sense/0397 ชุด	outfit	sense/0021 นี้	this
+example/148	Shopping & money	สี	Are there any other colours left?	sense/0398 ยังมี	still have	sense/0399 สี	colour	sense/0400 อื่น	other	sense/0044 ไหม	question
+example/149	Shopping & money	แดง	Can I try the red one?	sense/0058 ขอ	may I	sense/0201 ลอง	try	sense/0394 ตัว	clothing classifier	sense/0399 สี	colour	sense/0401 แดง	red	sense/0057 ได้	can	sense/0044 ไหม	question
+example/150	Shopping & money	สีดำ	Is there a black or white one?	sense/0247 มี	have	sense/0402 สีดำ	black	sense/0037 หรือ	or	sense/0403 สีขาว	white	sense/0044 ไหม	question
+example/151	Shopping & money	สีเขียว	The green ones have sold out.	sense/0404 สีเขียว	green	sense/0405 หมด	sold out	sense/0081 แล้ว	already
+example/152	Shopping & money	ชนิด	Are there any other types?	sense/0247 มี	have	sense/0406 ชนิด	kind	sense/0407 อื่นๆ	others	sense/0245 อีก	more	sense/0044 ไหม	question
+example/153	Shopping & money	พอ	I’ll just take one.	sense/0146 เอา	take	sense/0084 อัน	item	sense/0408 เดียว	single	sense/0409 พอ	enough
+example/154	Shopping & money	ก็ได้	Any time is fine.	sense/0248 เวลา	time	sense/0163 ไหน	which	sense/0410 ก็ได้	any is fine
+example/155	Shopping & money	คุณภาพ	This is the best quality.	sense/0084 อัน	item	sense/0021 นี้	this	sense/0411 คุณภาพ	quality	sense/0085 ดี	good	sense/0412 ที่สุด	most
+example/156	Shopping & money	ราคา	The price is over a million baht.	sense/0025 ราคา	price	sense/0413 มากกว่า	more than	sense/0166 หนึ่ง	one	sense/0414 ล้าน	million	sense/0372 บาท	baht
+example/157	People & daily life	ของ	Is this yours?	sense/0001 นี่	this	sense/0415 เป็น	is	sense/0416 ของ	belonging to	sense/0073 คุณ	you	sense/0417 ใช่	right	sense/0044 ไหม	question
+example/158	People & daily life	พี่	This is my older sister.	sense/0001 นี่	this	sense/0002 คือ	is	sense/0418 พี่	older sibling	sense/0419 สาว	female	sense/0420 ของ	of	sense/0421 ผม	me
+example/159	People & daily life	แม่	My mother is picking up my child.	sense/0422 แม่	mother	sense/0125 กำลัง	currently	sense/0010 ไป	go	sense/0155 รับ	pick up	sense/0423 ลูก	child
+example/160	People & daily life	พ่อ	Where’s your father?	sense/0424 พ่อ	father	sense/0035 อยู่	located	sense/0011 ไหน	where
+example/161	People & daily life	น้อง	My younger sibling is at home.	sense/0425 น้อง	younger sibling	sense/0035 อยู่	located	sense/0127 บ้าน	home
+example/162	People & daily life	ประเทศ	Where are you all from?	sense/0426 พวก	group	sense/0073 คุณ	you	sense/0427 มาจาก	come from	sense/0428 ประเทศ	country	sense/0163 ไหน	which
+example/163	People & daily life	พวกเขา	They live in the same province.	sense/0429 พวกเขา	they	sense/0235 อยู่	live	sense/0430 จังหวัด	province	sense/0431 เดียวกัน	the same
+example/164	People & daily life	ชาว	Many Thai people live around here.	sense/0432 ชาว	people of	sense/0433 ไทย	Thailand	sense/0434 หลาย	many	sense/0030 คน	people	sense/0235 อยู่	live	sense/0435 บริเวณ	area	sense/0021 นี้	this
+example/165	People & daily life	จีน	He’s Chinese.	sense/0078 เขา	he	sense/0415 เป็น	is	sense/0436 คน	person	sense/0437 จีน	Chinese
+example/166	People & daily life	เกิด	I was born in Thailand.	sense/0075 ผม	I	sense/0438 เกิด	was born	sense/0439 ที่	in	sense/0440 ประเทศไทย	Thailand
+example/167	People & daily life	เหมือน	He looks like his mother.	sense/0078 เขา	he	sense/0356 หน้า	face	sense/0441 เหมือน	like	sense/0422 แม่	mother
+example/168	People & daily life	รูป	Who took this picture?	sense/0004 ใคร	who	sense/0442 ถ่าย	take	sense/0443 รูป	picture	sense/0021 นี้	this
+example/169	People & daily life	ภาพ	This photo is beautiful.	sense/0444 ภาพ	photo	sense/0021 นี้	this	sense/0445 สวย	beautiful	sense/0262 มาก	very
+example/170	People & daily life	ส่ง	Could you send it to me?	sense/0446 ส่ง	send	sense/0147 มา	towards me	sense/0063 ให้	for	sense/0064 หน่อย	please	sense/0057 ได้	can	sense/0044 ไหม	question
+example/171	People & daily life	ไฟ	Please turn on the light.	sense/0447 เปิด	turn on	sense/0448 ไฟ	light	sense/0063 ให้	for	sense/0064 หน่อย	please
+example/172	People & daily life	แอร์	The air conditioner won’t turn on.	sense/0449 แอร์	air conditioner	sense/0447 เปิด	turn on	sense/0050 ไม่	not	sense/0450 ติด	start
+example/173	People & daily life	ชั้น	Which floor are you on?	sense/0035 อยู่	located	sense/0451 ชั้น	floor	sense/0163 ไหน	which
+example/174	People & daily life	ซอย	Our house is at the end of the lane.	sense/0452 บ้าน	house	sense/0453 เรา	our	sense/0035 อยู่	located	sense/0454 สุด	end of	sense/0455 ซอย	lane
+example/175	People & daily life	เดิม	Please wait at the same place.	sense/0107 รอ	wait	sense/0156 ที่	at	sense/0456 เดิม	same place	sense/0071 นะ	softener
+example/176	People & daily life	เพลง	I like this song.	sense/0289 ชอบ	like	sense/0457 เพลง	song	sense/0021 นี้	this
+example/177	People & daily life	เกม	What game are you playing?	sense/0207 เล่น	play	sense/0458 เกม	game	sense/0003 อะไร	what	sense/0213 อยู่	ongoing
+example/178	People & daily life	แรก	This is my first time here.	sense/0006 มา	come	sense/0036 ที่นี่	here	sense/0056 ครั้ง	time	sense/0459 แรก	first
+example/179	People & daily life	โลก	This place is famous all over the world.	sense/0460 ที่นี่	this place	sense/0461 มี	has	sense/0462 ชื่อเสียง	reputation	sense/0463 ทั่ว	across	sense/0464 โลก	world
+example/180	People & daily life	นา	We drove past a rice field.	sense/0123 เรา	we	sense/0465 ขับ	drive	sense/0153 รถ	car	sense/0466 ผ่าน	past	sense/0467 นา	rice field
+example/181	People & daily life	พระ	What time do the monks come to collect alms?	sense/0468 พระ	monks	sense/0006 มา	come	sense/0469 บิณฑบาต	collect alms	sense/0033 กี่	what number	sense/0034 โมง	o’clock
+example/182	People & daily life	ตัวเอง	I’m trying to take better care of myself.	sense/0125 กำลัง	currently	sense/0470 พยายาม	try	sense/0471 ดูแล	care for	sense/0472 ตัวเอง	myself	sense/0473 ให้	so that	sense/0085 ดี	good	sense/0474 ขึ้น	better
+example/183	People & daily life	ชีวิต	Life here is simple.	sense/0475 ชีวิต	life	sense/0036 ที่นี่	here	sense/0476 เรียบง่าย	simple
+example/184	Work & respectful requests	ประชุม	What time does the meeting start?	sense/0477 ประชุม	meeting	sense/0478 เริ่ม	start	sense/0033 กี่	what number	sense/0034 โมง	o’clock
+example/185	Work & respectful requests	ทุกคน	Is everyone ready?	sense/0479 ทุกคน	everyone	sense/0266 พร้อม	ready	sense/0230 หรือยัง	yet
+example/186	Work & respectful requests	ทีม	Please let the team know.	sense/0052 ช่วย	please	sense/0480 แจ้ง	inform	sense/0481 ทีม	team	sense/0321 ด้วย	please
+example/187	Work & respectful requests	งาน	Where will the event be held?	sense/0005 จะ	will	sense/0482 จัด	hold	sense/0483 งาน	event	sense/0040 ที่ไหน	where
+example/188	Work & respectful requests	ร่วม	Who’s joining the meeting?	sense/0004 ใคร	who	sense/0005 จะ	will	sense/0484 ร่วม	join	sense/0477 ประชุม	meeting	sense/0485 บ้าง	among you
+example/189	Work & respectful requests	ท่าน	Thank you for your time.	sense/0047 ขอบคุณ	thank you	sense/0486 สำหรับ	for	sense/0248 เวลา	time	sense/0420 ของ	of	sense/0487 ท่าน	you respectfully
+example/190	Work & respectful requests	นายกเทศมนตรี	May I speak to the mayor?	sense/0058 ขอ	may I	sense/0488 คุย	speak	sense/0007 กับ	with	sense/0489 ท่าน	honorific	sense/0490 นายกเทศมนตรี	mayor	sense/0057 ได้	can	sense/0044 ไหม	question	sense/0012 ครับ	polite
+example/191	Work & respectful requests	นาย	Please enter your title, for example Mr.	sense/0491 กรุณา	please	sense/0492 ใส่	enter	sense/0493 คำนำหน้า	title	sense/0494 เช่น	for example	sense/0495 นาย	Mr
+example/192	Work & respectful requests	ได้รับ	I’ve received the information.	sense/0496 ได้รับ	received	sense/0497 ข้อมูล	information	sense/0081 แล้ว	already	sense/0012 ครับ	polite
+example/193	Work & respectful requests	ข้อมูล	I need more information about this matter.	sense/0498 ต้องการ	need	sense/0497 ข้อมูล	information	sense/0286 เพิ่ม	more	sense/0499 เกี่ยวกับ	about	sense/0500 เรื่อง	matter	sense/0021 นี้	this
+example/194	Work & respectful requests	สามารถ	Can you finish within today?	sense/0501 สามารถ	can	sense/0202 ทำ	do	sense/0473 ให้	so that	sense/0258 เสร็จ	finish	sense/0502 ภายใน	within	sense/0027 วันนี้	today	sense/0057 ได้	can	sense/0044 ไหม	question
+example/195	Work & respectful requests	ลูกค้า	Please send the result to the customer.	sense/0491 กรุณา	please	sense/0446 ส่ง	send	sense/0503 ผล	result	sense/0504 ให้	to	sense/0505 ลูกค้า	customer
+example/196	Work & respectful requests	กลุ่ม	How many people are in each group?	sense/0506 แต่ละ	each	sense/0507 กลุ่ม	group	sense/0461 มี	has	sense/0508 จำนวน	number	sense/0029 กี่	how many	sense/0030 คน	people
+example/197	Work & respectful requests	รับผิดชอบ	What is each person responsible for?	sense/0506 แต่ละ	each	sense/0436 คน	person	sense/0509 รับผิดชอบ	be responsible for	sense/0003 อะไร	what
+example/198	Work & respectful requests	บริษัท	Our company has two branches.	sense/0510 บริษัท	company	sense/0453 เรา	our	sense/0461 มี	has	sense/0188 สอง	two	sense/0511 สาขา	branches
+example/199	Work & respectful requests	ธุรกิจ	What type of business is it?	sense/0415 เป็น	is	sense/0512 ธุรกิจ	business	sense/0513 ประเภท	type	sense/0163 ไหน	which
+example/200	Work & respectful requests	ปัญหา	What is the main problem?	sense/0514 ปัญหา	problem	sense/0515 หลัก	main	sense/0002 คือ	is	sense/0003 อะไร	what
+example/201	Work & respectful requests	ระบบ	We’re developing a new system.	sense/0123 เรา	we	sense/0125 กำลัง	currently	sense/0516 พัฒนา	develop	sense/0517 ระบบ	system	sense/0387 ใหม่	new
+example/202	Work & respectful requests	บริการ	This service is for members only.	sense/0518 บริการ	service	sense/0021 นี้	this	sense/0486 สำหรับ	for	sense/0519 สมาชิก	members	sense/0520 เท่านั้น	only
+example/203	Work & respectful requests	พื้นที่	Entry is restricted to staff.	sense/0521 เฉพาะ	only	sense/0522 พนักงาน	staff	sense/0520 เท่านั้น	only	sense/0523 ที่	who	sense/0175 เข้า	enter	sense/0524 พื้นที่	area	sense/0021 นี้	this	sense/0057 ได้	can
+example/204	Work & respectful requests	แห่ง	How many hotels are there in this area?	sense/0366 แถว	area	sense/0021 นี้	this	sense/0247 มี	have	sense/0525 โรงแรม	hotels	sense/0029 กี่	how many	sense/0526 แห่ง	place classifier
+example/205	Work & respectful requests	ระดับ	We need to improve the level of service.	sense/0527 ต้อง	need to	sense/0528 เพิ่ม	raise	sense/0529 ระดับ	level	sense/0530 การ	nominaliser	sense/0518 บริการ	service
+example/206	Work & respectful requests	สำคัญ	Safety is important.	sense/0531 ความ	abstract noun marker	sense/0532 ปลอดภัย	safe	sense/0415 เป็น	is	sense/0533 สิ่ง	thing	sense/0534 สำคัญ	important
+example/207	Work & respectful requests	สูง	How high is the building?	sense/0535 อาคาร	building	sense/0536 สูง	tall	sense/0026 เท่าไหร่	how much
+example/208	Work & respectful requests	สร้าง	They’re building a new road.	sense/0125 กำลัง	currently	sense/0537 สร้าง	build	sense/0134 ถนน	road	sense/0387 ใหม่	new
+example/209	Work & respectful requests	ผู้	How many users are there?	sense/0247 มี	have	sense/0538 ผู้	person who	sense/0022 ใช้	use	sense/0029 กี่	how many	sense/0030 คน	people
+example/210	Work & respectful requests	ปัจจุบัน	I’m currently working in Phuket.	sense/0539 ปัจจุบัน	currently	sense/0075 ผม	I	sense/0243 ทำงาน	work	sense/0439 ที่	in	sense/0540 ภูเก็ต	Phuket
+example/211	Work & respectful requests	รูปแบบ	Can we change the meeting format?	sense/0541 เปลี่ยน	change	sense/0542 รูปแบบ	format	sense/0530 การ	nominaliser	sense/0543 ประชุม	meet	sense/0057 ได้	can	sense/0044 ไหม	question
+example/212	Work & respectful requests	ลักษณะ	What does the item look like?	sense/0544 ของ	item	sense/0461 มี	has	sense/0545 ลักษณะ	appearance	sense/0023 อย่างไร	how
+example/213	Work & respectful requests	ตรวจสอบ	Please check that information.	sense/0491 กรุณา	please	sense/0546 ตรวจสอบ	check	sense/0497 ข้อมูล	information	sense/0547 ดังกล่าว	mentioned above
+example/214	Work & respectful requests	ขึ้น	What happened?	sense/0548 เกิด	happen	sense/0003 อะไร	what	sense/0549 ขึ้น	up
+example/215	Work & respectful requests	เกิดขึ้น	It happened yesterday.	sense/0500 เรื่อง	matter	sense/0021 นี้	this	sense/0550 เกิดขึ้น	happened	sense/0215 เมื่อวาน	yesterday
+example/216	Work & respectful requests	ต่อไป	When is the next round?	sense/0551 รอบ	round	sense/0552 ต่อไป	next	sense/0015 เมื่อไหร่	when
+example/217	Work & respectful requests	สุดท้าย	Is this the last run?	sense/0001 นี่	this	sense/0553 ใช่	is it	sense/0554 รอบ	run	sense/0555 สุดท้าย	last	sense/0044 ไหม	question
+example/218	Work & respectful requests	ต่างๆ	We offer various services.	sense/0123 เรา	we	sense/0247 มี	have	sense/0556 บริการ	services	sense/0557 ต่างๆ	various
+example/219	Connections & grammar	ถ้า	If it rains, we won’t go.	sense/0558 ถ้า	if	sense/0216 ฝน	rain	sense/0217 ตก	fall	sense/0123 เรา	we	sense/0559 ก็	then	sense/0050 ไม่	not	sense/0010 ไป	go
+example/220	Connections & grammar	แต่	I want to go but I’m busy.	sense/0089 อยาก	want to	sense/0010 ไป	go	sense/0560 แต่	but	sense/0050 ไม่	not	sense/0220 ว่าง	free
+example/221	Connections & grammar	เพราะ	I’m late because of traffic.	sense/0006 มา	come	sense/0561 สาย	late	sense/0562 เพราะ	because	sense/0563 รถติด	traffic jam
+example/222	Connections & grammar	ทำให้	Rain makes the roads slippery.	sense/0216 ฝน	rain	sense/0564 ทำให้	makes	sense/0134 ถนน	road	sense/0565 ลื่น	slippery
+example/223	Connections & grammar	เพื่อ	I came to Thailand to work.	sense/0006 มา	come	sense/0433 ไทย	Thailand	sense/0566 เพื่อ	in order to	sense/0243 ทำงาน	work
+example/224	Connections & grammar	ง่าย	Is this easy to do?	sense/0567 แบบนี้	like this	sense/0202 ทำ	do	sense/0568 ง่าย	easy	sense/0044 ไหม	question
+example/225	Connections & grammar	ที่จะ	Are you ready to go?	sense/0266 พร้อม	ready	sense/0569 ที่จะ	to	sense/0010 ไป	go	sense/0230 หรือยัง	yet
+example/226	Connections & grammar	อาจจะ	I might be late.	sense/0570 อาจจะ	might	sense/0571 มา	arrive	sense/0561 สาย	late
+example/227	Connections & grammar	อาจ	It could rain tonight.	sense/0223 คืนนี้	tonight	sense/0216 ฝน	rain	sense/0572 อาจ	may	sense/0217 ตก	fall
+example/228	Connections & grammar	คง	He’s probably gone home.	sense/0078 เขา	he	sense/0573 คง	probably	sense/0126 กลับ	return	sense/0127 บ้าน	home	sense/0081 แล้ว	already
+example/229	Connections & grammar	แน่นอน	I’ll definitely come.	sense/0005 จะ	will	sense/0006 มา	come	sense/0574 แน่นอน	definitely
+example/230	Connections & grammar	ไม่ต้อง	You don’t have to wait.	sense/0575 ไม่ต้อง	no need to	sense/0107 รอ	wait
+example/231	Connections & grammar	ทั้ง	Do you like both of them?	sense/0289 ชอบ	like	sense/0576 ทั้ง	both	sense/0188 สอง	two	sense/0577 อัน	items	sense/0044 ไหม	question
+example/232	Connections & grammar	บาง	Some days I work from home.	sense/0578 บาง	some	sense/0579 วัน	days	sense/0243 ทำงาน	work	sense/0156 ที่	at	sense/0127 บ้าน	home
+example/233	Connections & grammar	ส่วน	Most people go by car.	sense/0030 คน	people	sense/0580 ส่วน	part	sense/0581 ใหญ่	main	sense/0010 ไป	go	sense/0582 โดย	by	sense/0153 รถ	car
+example/234	Connections & grammar	มากมาย	There are lots of things to do.	sense/0247 มี	have	sense/0583 กิจกรรม	activities	sense/0584 มากมาย	many
+example/235	Connections & grammar	เพียง	Only three places are left.	sense/0585 เหลือ	remain	sense/0586 เพียง	only	sense/0587 สาม	three	sense/0588 ที่	spots
+example/236	Connections & grammar	หาก	If you have questions, please contact us.	sense/0589 หาก	if	sense/0247 มี	have	sense/0590 คำถาม	questions	sense/0491 กรุณา	please	sense/0591 ติดต่อ	contact	sense/0008 เรา	us
+example/237	Connections & grammar	เนื่องจาก	It’s closed because of heavy rain.	sense/0592 ปิด	closed	sense/0593 เนื่องจาก	due to	sense/0216 ฝน	rain	sense/0217 ตก	fall	sense/0594 หนัก	heavily
+example/238	Connections & grammar	จึง	The road is closed, so we must take a detour.	sense/0134 ถนน	road	sense/0592 ปิด	closed	sense/0595 จึง	therefore	sense/0159 ต้อง	must	sense/0010 ไป	go	sense/0174 ทาง	way	sense/0596 อ้อม	around
+example/239	Connections & grammar	นอกจากนี้	It also includes breakfast.	sense/0597 นอกจากนี้	in addition	sense/0598 ยัง	also	sense/0382 รวม	include	sense/0599 อาหารเช้า	breakfast	sense/0192 ด้วย	too
+example/240	Connections & grammar	เป็นการ	This is a way to save time.	sense/0001 นี่	this	sense/0600 เป็นการ	is an act of	sense/0601 ประหยัด	save	sense/0248 เวลา	time
+example/241	Connections & grammar	ซึ่ง	We visited the temple, which is by the sea.	sense/0123 เรา	we	sense/0010 ไป	go	sense/0131 วัด	temple	sense/0602 ซึ่ง	which	sense/0035 อยู่	located	sense/0603 ริม	by	sense/0122 ทะเล	sea
+example/242	Connections & grammar	แก่	Give scholarships to students.	sense/0604 มอบ	give	sense/0605 ทุน	scholarships	sense/0606 แก่	to	sense/0607 นัก	person engaged in	sense/0608 เรียน	study
+example/243	Sounds & spelling	บอ	How do you write the syllable บอ?	sense/0609 พยางค์	syllable	sense/0610 บอ	bo sound	sense/0611 เขียน	write	sense/0019 ยังไง	how
+example/244	Sounds & spelling	ริ	How do you pronounce ริ?	sense/0612 ริ	ri syllable	sense/0091 อ่าน	read	sense/0096 ว่า	as	sense/0003 อะไร	what
+example/245	Sounds & spelling	ซี	Which way is gate C?	sense/0613 ประตู	gate	sense/0614 ซี	letter C	sense/0010 ไป	go	sense/0174 ทาง	way	sense/0163 ไหน	which
+example/246	Weekdays	วันจันทร์	Are you free on Monday?	sense/0615 วันจันทร์	Monday	sense/0220 ว่าง	free	sense/0044 ไหม	question
+example/247	Weekdays	วันอังคาร	Can we meet on Tuesday?	sense/0031 เจอ	meet	sense/0032 กัน	each other	sense/0616 วันอังคาร	Tuesday	sense/0057 ได้	can	sense/0044 ไหม	question
+example/248	Weekdays	วันพุธ	The shop closes on Wednesday.	sense/0013 ร้าน	shop	sense/0592 ปิด	closed	sense/0617 วันพุธ	Wednesday
+example/249	Weekdays	วันพฤหัสบดี	I’ll call on Thursday.	sense/0005 จะ	will	sense/0231 โทร	call	sense/0618 ไป	out	sense/0619 วันพฤหัสบดี	Thursday
+example/250	Weekdays	วันศุกร์	I’m going to Bangkok on Friday.	sense/0005 จะ	will	sense/0010 ไป	go	sense/0620 กรุงเทพฯ	Bangkok	sense/0621 วันศุกร์	Friday
+example/251	Weekdays	วันเสาร์	Let’s meet on Saturday.	sense/0031 เจอ	meet	sense/0032 กัน	each other	sense/0622 วันเสาร์	Saturday
+example/252	Weekdays	วันอาทิตย์	The market opens on Sunday.	sense/0150 ตลาด	market	sense/0014 เปิด	open	sense/0623 วันอาทิตย์	Sunday
+example/253	Months	มกราคม	We’ll move in January.	sense/0123 เรา	we	sense/0005 จะ	will	sense/0624 ย้ายบ้าน	move house	sense/0238 เดือน	month	sense/0625 มกราคม	January
+example/254	Months	กุมภาพันธ์	My birthday is in February.	sense/0626 วันเกิด	birthday	sense/0627 ผม	my	sense/0628 อยู่	falls	sense/0238 เดือน	month	sense/0629 กุมภาพันธ์	February
+example/255	Months	มีนาคม	The course starts in March.	sense/0630 คอร์ส	course	sense/0631 เริ่ม	starts	sense/0238 เดือน	month	sense/0632 มีนาคม	March
+example/256	Months	เมษายน	Songkran is in April.	sense/0633 สงกรานต์	Songkran	sense/0628 อยู่	falls	sense/0238 เดือน	month	sense/0634 เมษายน	April
+example/257	Months	พฤษภาคม	School opens in May.	sense/0145 โรงเรียน	school	sense/0635 เปิด	opens	sense/0238 เดือน	month	sense/0636 พฤษภาคม	May
+example/258	Months	มิถุนายน	I’ll come back in June.	sense/0005 จะ	will	sense/0124 กลับมา	come back	sense/0238 เดือน	month	sense/0637 มิถุนายน	June
+example/259	Months	กรกฎาคม	We have a meeting in July.	sense/0247 มี	have	sense/0477 ประชุม	meeting	sense/0238 เดือน	month	sense/0638 กรกฎาคม	July
+example/260	Months	สิงหาคม	Is there a room available in August?	sense/0238 เดือน	month	sense/0639 สิงหาคม	August	sense/0247 มี	have	sense/0142 ห้อง	room	sense/0640 ว่าง	available	sense/0044 ไหม	question
+example/261	Months	กันยายน	My visa expires in September.	sense/0641 วีซ่า	visa	sense/0642 หมดอายุ	expires	sense/0238 เดือน	month	sense/0643 กันยายน	September
+example/262	Months	ตุลาคม	We’re going to Chiang Mai in October.	sense/0123 เรา	we	sense/0005 จะ	will	sense/0010 ไป	go	sense/0644 เชียงใหม่	Chiang Mai	sense/0238 เดือน	month	sense/0645 ตุลาคม	October
+example/263	Months	พฤศจิกายน	The hotel opens in November.	sense/0168 โรงแรม	hotel	sense/0635 เปิด	opens	sense/0238 เดือน	month	sense/0646 พฤศจิกายน	November
+example/264	Months	ธันวาคม	See you in December.	sense/0031 เจอ	meet	sense/0032 กัน	each other	sense/0238 เดือน	month	sense/0647 ธันวาคม	December
+example/265	Numbers	ศูนย์	My number ends in zero.	sense/0648 เบอร์	number	sense/0627 ผม	my	sense/0649 ลงท้าย	end	sense/0379 ด้วย	with	sense/0650 ศูนย์	zero
+example/266	Numbers	เดียว	Just one person.	sense/0436 คน	person	sense/0408 เดียว	single	sense/0012 ครับ	polite
+example/267	Numbers	หนึ่ง	One more glass, please.	sense/0268 ขอ	please	sense/0245 อีก	more	sense/0307 แก้ว	glass	sense/0166 หนึ่ง	one
+example/268	Numbers	สอง	A table for two, please.	sense/0268 ขอ	please	sense/0182 โต๊ะ	table	sense/0486 สำหรับ	for	sense/0188 สอง	two	sense/0030 คน	people
+example/269	Numbers	สาม	Three tickets, please.	sense/0268 ขอ	please	sense/0651 ตั๋ว	tickets	sense/0587 สาม	three	sense/0652 ใบ	ticket classifier
+example/270	Numbers	สี่	We’re staying four nights.	sense/0653 พัก	stay	sense/0654 สี่	four	sense/0655 คืน	nights
+example/271	Numbers	ห้า	Wait five minutes.	sense/0107 รอ	wait	sense/0656 ห้า	five	sense/0251 นาที	minutes
+example/272	Numbers	หก	The shop opens at six in the morning.	sense/0013 ร้าน	shop	sense/0635 เปิด	opens	sense/0657 หก	six	sense/0658 โมง	hour	sense/0219 เช้า	morning
+example/273	Numbers	เจ็ด	I’m staying for seven days.	sense/0653 พัก	stay	sense/0659 เจ็ด	seven	sense/0579 วัน	days
+example/274	Numbers	แปด	We leave at eight in the morning.	sense/0660 ออกเดินทาง	depart	sense/0661 แปด	eight	sense/0658 โมง	hour	sense/0219 เช้า	morning
+example/275	Numbers	เก้า	It starts at nine in the morning.	sense/0478 เริ่ม	start	sense/0662 เก้า	nine	sense/0658 โมง	hour	sense/0219 เช้า	morning
+example/276	Numbers	สิบ	Just ten minutes.	sense/0663 แค่	just	sense/0250 สิบ	ten	sense/0251 นาที	minutes
+example/277	Numbers	เอ็ด	It costs eleven baht.	sense/0025 ราคา	price	sense/0250 สิบ	ten	sense/0664 เอ็ด	one after tens	sense/0372 บาท	baht
+example/278	Numbers	ยี่สิบ	Twenty baht each.	sense/0665 ชิ้น	piece	sense/0666 ละ	each	sense/0667 ยี่สิบ	twenty	sense/0372 บาท	baht
+example/279	Numbers	ร้อย	I have a hundred baht.	sense/0247 มี	have	sense/0166 หนึ่ง	one	sense/0668 ร้อย	hundred	sense/0372 บาท	baht
+example/280	Numbers	พัน	The deposit is a thousand baht.	sense/0669 ค่ามัดจำ	deposit	sense/0166 หนึ่ง	one	sense/0670 พัน	thousand	sense/0372 บาท	baht
+example/281	Numbers	หมื่น	The rent is ten thousand baht.	sense/0671 ค่าเช่า	rent	sense/0166 หนึ่ง	one	sense/0672 หมื่น	ten thousand	sense/0372 บาท	baht
+example/282	Numbers	แสน	The budget is one hundred thousand baht.	sense/0673 งบ	budget	sense/0166 หนึ่ง	one	sense/0674 แสน	hundred thousand	sense/0372 บาท	baht
+example/283	Numbers	ล้าน	The house costs two million baht.	sense/0452 บ้าน	house	sense/0025 ราคา	price	sense/0188 สอง	two	sense/0414 ล้าน	million	sense/0372 บาท	baht
+grammar	Basic order	ผมชอบเพลงนี้ · I like this song. Subject + verb + object. Known subjects often drop out.	ชอบ
+grammar	Questions	Keep the question word in the answer slot. ไปไหน asks for the destination. Add ไหม to turn a statement into a yes/no question.	ไหน
+grammar	Negation	ไม่ normally precedes the verb. ไม่กิน means do not eat. กินไม่ได้ means cannot eat. อย่า introduces a negative instruction.	อย่า
+grammar	Time and aspect	กำลัง marks an action in progress. แล้ว can mark a new state or completion. ยัง asks whether something continues or is still pending.	กำลัง
+grammar	Classifiers	รถสองคัน means two cars. Noun, number, classifier. ขออีกขวดหนึ่ง requests one more bottle.	ขวด
+grammar	Possession and description	ของ links something to its owner. Descriptions usually follow the noun, as in บ้านใหม่, a new house.	ของ
+grammar	Politeness	ครับ is a polite ending. คะ is common in polite questions and ค่ะ in statements. Speaker style, social relationship and situation matter.	คะ
+grammar	Requests and ability	ขอ introduces a request. ช่วย softens a request for help. ได้ after a verb can indicate ability or permission.	ช่วย
+grammar	Reason and condition	เพราะ introduces a reason. ถ้า introduces a condition and ก็ can signal the consequence.	ถ้า
+grammar	Comparison	Place กว่า after the quality being compared. ดี means good, ดีกว่า means better.	กว่า
+grammar	Numbers	สิบเอ็ด uses เอ็ด for the final one. ยี่สิบ is twenty. 21 is ยี่สิบเอ็ด. ละ expresses a per-unit price.	เอ็ด
+system	Map symbols to the mouth	Compare ปา ตา กา. Move contact from the lips to the front of the tongue to the back while keeping the vowel and tone steady.	ตา
+system	Separate sound and class	ข and ค can both begin with an aspirated k sound. Their different classes change the written tone calculation.	ขา
+system	Decode a syllable	Choose a reading, then locate the onset, vowel, final sound and mark. In ไป the vowel sign is written first but follows the onset in speech.	ไป
+system	Direction and viewpoint	ไป moves away from a reference point and มา towards it. เข้าไป moves in and away. เข้ามา moves in towards the reference point.	เข้ามา
+system	Build meaning in blocks	หา means seek. เจอ means find or encounter. หาไม่เจอ expresses looking without finding.	หา
+system	Build nouns	การ can turn an activity into a noun. ความ can make a quality abstract, as in ความปลอดภัย, safety.	ความ
+system	Learn the gesture, withdraw the hint	Trace the dip and lift for ไหม in its standard reading. Later say the question from meaning alone before listening.	ไหม

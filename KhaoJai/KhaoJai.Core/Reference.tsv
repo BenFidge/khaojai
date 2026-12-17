@@ -1,0 +1,645 @@
+letter	ก	ไก่	Gor Gai	chicken	mid	k	k
+letter	ข	ไข่	Khaw Khai	egg	high	kh	k
+letter	ฃ	ขวด	Khaw Khuat	bottle	high	kh	–
+letter	ค	ควาย	Khaw Khwai	buffalo	low	kh	k
+letter	ฅ	คน	Khaw Khon	person	low	kh	–
+letter	ฆ	ระฆัง	Khaw Rakhang	bell	low	kh	k
+letter	ง	งู	Ngaw Ngu	snake	low	ng	ng
+letter	จ	จาน	Jaw Jan	plate	mid	ch	t
+letter	ฉ	ฉิ่ง	Chaw Ching	cymbals	high	chʰ	–
+letter	ช	ช้าง	Chaw Chang	elephant	low	chʰ	t
+letter	ซ	โซ่	Saw So	chain	low	s	t
+letter	ฌ	เฌอ	Chaw Choe	tree	low	chʰ	–
+letter	ญ	หญิง	Yaw Ying	woman	low	y	n
+letter	ฎ	ชฎา	Daw Chada	headdress	mid	d	t
+letter	ฏ	ปฏัก	Taw Patak	goad	mid	t	t
+letter	ฐ	ฐาน	Thaw Than	base	high	th	t
+letter	ฑ	มณโฑ	Thaw Montho	Montho	low	th/d	t
+letter	ฒ	ผู้เฒ่า	Thaw Phu Thao	elder	low	th	t
+letter	ณ	เณร	Naw Nen	novice	low	n	n
+letter	ด	เด็ก	Daw Dek	child	mid	d	t
+letter	ต	เต่า	Taw Tao	turtle	mid	t	t
+letter	ถ	ถุง	Thaw Thung	bag	high	th	t
+letter	ท	ทหาร	Thaw Thahan	soldier	low	th	t
+letter	ธ	ธง	Thaw Thong	flag	low	th	t
+letter	น	หนู	Naw Nu	mouse	low	n	n
+letter	บ	ใบไม้	Baw Bai Mai	leaf	mid	b	p
+letter	ป	ปลา	Paw Pla	fish	mid	p	p
+letter	ผ	ผึ้ง	Phaw Phueng	bee	high	ph	–
+letter	ฝ	ฝา	Faw Fa	lid	high	f	–
+letter	พ	พาน	Phaw Phan	tray	low	ph	p
+letter	ฟ	ฟัน	Faw Fan	teeth	low	f	p
+letter	ภ	สำเภา	Phaw Samphao	junk ship	low	ph	p
+letter	ม	ม้า	Maw Ma	horse	low	m	m
+letter	ย	ยักษ์	Yaw Yak	giant	low	y	y
+letter	ร	เรือ	Raw Ruea	boat	low	r	n
+letter	ล	ลิง	Law Ling	monkey	low	l	n
+letter	ว	แหวน	Waw Waen	ring	low	w	w
+letter	ศ	ศาลา	Saw Sala	pavilion	high	s	t
+letter	ษ	ฤๅษี	Saw Ruesi	hermit	high	s	t
+letter	ส	เสือ	Saw Suea	tiger	high	s	t
+letter	ห	หีบ	Haw Hip	chest	high	h	–
+letter	ฬ	จุฬา	Law Chula	kite	low	l	n
+letter	อ	อ่าง	Aw Ang	basin	mid	ʔ	–
+letter	ฮ	นกฮูก	Haw Nok Huk	owl	low	h	–
+rank	1	ที่
+rank	2	และ
+rank	3	ใน
+rank	4	ของ
+rank	5	มี
+rank	6	ได้
+rank	7	ไม่
+rank	8	จะ
+rank	9	เป็น
+rank	10	การ
+rank	11	ไป
+rank	12	ให้
+rank	13	ก็
+rank	14	มา
+rank	15	ว่า
+rank	16	กับ
+rank	17	เรา
+rank	18	แล้ว
+rank	19	เลย
+rank	20	จาก
+rank	21	ครับ
+rank	22	นี้
+rank	23	อยู่
+rank	24	แต่
+rank	25	ด้วย
+rank	26	โดย
+rank	27	หรือ
+rank	28	คน
+rank	29	ต้อง
+rank	30	ซึ่ง
+rank	31	อย่าง
+rank	32	คุณ
+rank	33	กัน
+rank	34	คือ
+rank	35	มัน
+rank	36	ผม
+rank	37	ใช้
+rank	38	ค่ะ
+rank	39	ยัง
+rank	40	มาก
+rank	41	เขา
+rank	42	ทำ
+rank	43	ถ้า
+rank	44	เมื่อ
+rank	45	เพื่อ
+rank	46	ปี
+rank	47	นะ
+rank	48	สามารถ
+rank	49	ดี
+rank	50	นั้น
+rank	51	แบบ
+rank	52	สำหรับ
+rank	53	ดู
+rank	54	อีก
+rank	55	เพราะ
+rank	56	ทาง
+rank	57	ถึง
+rank	58	ขึ้น
+rank	59	กว่า
+rank	60	เรื่อง
+rank	61	ทั้ง
+rank	62	ผู้
+rank	63	ทำให้
+rank	64	ไทย
+rank	65	ถูก
+rank	66	จึง
+rank	67	อะไร
+rank	68	ตัว
+rank	69	ช่วย
+rank	70	ตาม
+rank	71	เห็น
+rank	72	ต่อ
+rank	73	ไว้
+rank	74	ความ
+rank	75	ได้รับ
+rank	76	สร้าง
+rank	77	เอา
+rank	78	ก่อน
+rank	79	ฉัน
+rank	80	ใหม่
+rank	81	หลาย
+rank	82	ออก
+rank	83	หนึ่ง
+rank	84	วัน
+rank	85	เล่น
+rank	86	เลือก
+rank	87	ส่วน
+rank	88	ประเทศ
+rank	89	ลง
+rank	90	ที่จะ
+rank	91	เข้า
+rank	92	บ้าน
+rank	93	ท่าน
+rank	94	ด้าน
+rank	95	ทีม
+rank	96	เกิด
+rank	97	เธอ
+rank	98	บน
+rank	99	ที่สุด
+rank	100	แห่ง
+rank	101	สิ่ง
+rank	102	เหมือน
+rank	103	คิด
+rank	104	เช่น
+rank	105	เวลา
+rank	106	รู้
+rank	107	นี่
+rank	108	อยาก
+rank	109	เอง
+rank	110	ใคร
+rank	111	พบ
+rank	112	ผ่าน
+rank	113	บอก
+rank	114	จน
+rank	115	อาจ
+rank	116	ทุก
+rank	117	พร้อม
+rank	118	เปิด
+rank	119	พระ
+rank	120	จัด
+rank	121	ช่วง
+rank	122	หา
+rank	123	เมือง
+rank	124	เคย
+rank	125	สี
+rank	126	ราคา
+rank	127	กลุ่ม
+rank	128	ขอ
+rank	129	เริ่ม
+rank	130	ซื้อ
+rank	131	คะ
+rank	132	กำลัง
+rank	133	อาหาร
+rank	134	นำ
+rank	135	พื้นที่
+rank	136	บริการ
+rank	137	เกม
+rank	138	ใช่
+rank	139	หาก
+rank	140	พอ
+rank	141	เพิ่ม
+rank	142	น้ำ
+rank	143	ระบบ
+rank	144	งาน
+rank	145	เด็ก
+rank	146	วันที่
+rank	147	แค่
+rank	148	หน้า
+rank	149	บาท
+rank	150	โลก
+rank	151	บ้าง
+rank	152	ส่ง
+rank	153	ใหญ่
+rank	154	ต้องการ
+rank	155	รับ
+rank	156	รถ
+rank	157	เดือน
+rank	158	หลัง
+rank	159	บริษัท
+rank	160	ต่างๆ
+rank	161	ระหว่าง
+rank	162	เรียก
+rank	163	ออกมา
+rank	164	นาย
+rank	165	แรก
+rank	166	บอ
+rank	167	ไหน
+rank	168	กิน
+rank	169	สอง
+rank	170	ระดับ
+rank	171	ประมาณ
+rank	172	ข้อมูล
+rank	173	สูง
+rank	174	ควร
+rank	175	อาจจะ
+rank	176	น้อย
+rank	177	เงิน
+rank	178	พวกเขา
+rank	179	ขนาด
+rank	180	ลูกค้า
+rank	181	ตั้งแต่
+rank	182	พวก
+rank	183	ชื่อ
+rank	184	ทั้งหมด
+rank	185	ใส่
+rank	186	เพียง
+rank	187	ลูก
+rank	188	วันนี้
+rank	189	ร้าน
+rank	190	ชอบ
+rank	191	บาง
+rank	192	เข้ามา
+rank	193	เจอ
+rank	194	จำนวน
+rank	195	ครั้ง
+rank	196	พี่
+rank	197	รวม
+rank	198	ขาย
+rank	199	เข้าไป
+rank	200	ตอน
+rank	201	กลับ
+rank	202	ยา
+rank	203	อื่น
+rank	204	ตัวเอง
+rank	205	ห้อง
+rank	206	ก็ได้
+rank	207	เดียว
+rank	208	สุด
+rank	209	จังหวัด
+rank	210	มากกว่า
+rank	211	เนื่องจาก
+rank	212	ตอนนี้
+rank	213	สำคัญ
+rank	214	เกี่ยวกับ
+rank	215	อัน
+rank	216	รู้สึก
+rank	217	ล้าน
+rank	218	เครื่อง
+rank	219	ภาพ
+rank	220	เดิน
+rank	221	หมด
+rank	222	ปัจจุบัน
+rank	223	เพื่อน
+rank	224	ชุด
+rank	225	คำ
+rank	226	มาจาก
+rank	227	มากมาย
+rank	228	แม่
+rank	229	รุ่น
+rank	230	นัก
+rank	231	ริ
+rank	232	รอบ
+rank	233	แก่
+rank	234	ทำงาน
+rank	235	อย่า
+rank	236	ถาม
+rank	237	วัด
+rank	238	เป็นการ
+rank	239	อ่าน
+rank	240	ภายใน
+rank	241	แล้วก็
+rank	242	เท่านั้น
+rank	243	เดินทาง
+rank	244	นาน
+rank	245	คง
+rank	246	ละ
+rank	247	ยังมี
+rank	248	ไม่ต้อง
+rank	249	พัฒนา
+rank	250	ชาว
+rank	251	ง่าย
+rank	252	บริเวณ
+rank	253	สวย
+rank	254	พูด
+rank	255	แน่นอน
+rank	256	ลอง
+rank	257	ชีวิต
+rank	258	นะคะ
+rank	259	ร่วม
+rank	260	แต่ละ
+rank	261	รูปแบบ
+rank	262	ติด
+rank	263	แนะนำ
+rank	264	ธุรกิจ
+rank	265	หลัก
+rank	266	เปลี่ยน
+rank	267	รูป
+rank	268	ดังกล่าว
+rank	269	เก็บ
+rank	270	รอ
+rank	271	จริง
+rank	272	ค่า
+rank	273	โอเค
+rank	274	ประเภท
+rank	275	ทุกคน
+rank	276	ลด
+rank	277	จริงๆ
+rank	278	เหมือนกัน
+rank	279	เล็ก
+rank	280	อื่นๆ
+rank	281	หลังจาก
+rank	282	ตา
+rank	283	ผล
+rank	284	ที่นี่
+rank	285	ชั้น
+rank	286	กลับมา
+rank	287	ชนิด
+rank	288	ซี
+rank	289	แบบนี้
+rank	290	ต่อไป
+rank	291	นอกจากนี้
+rank	292	นั่ง
+rank	293	เดิม
+rank	294	คุณภาพ
+rank	295	เกิดขึ้น
+rank	296	ลักษณะ
+rank	297	นา
+rank	298	สาย
+rank	299	เพลง
+rank	300	จีน
+example/001	Questions & conversation	อะไร	What is this?	นี่	this	คือ	is	อะไร	what
+example/002	Questions & conversation	ใคร	Who is coming with us?	ใคร	who	จะ	will	มา	come	กับ	with	เรา	us
+example/003	Questions & conversation	ไหน	Where are you going tomorrow?	พรุ่งนี้	tomorrow	ไป	go	ไหน	where	ครับ	polite
+example/004	Questions & conversation	เมื่อไหร่	When does the shop open?	ร้าน	shop	เปิด	open	เมื่อไหร่	when
+example/005	Questions & conversation	ทำไม	Why is it so expensive?	ทำไม	why	แพง	expensive	จัง	so
+example/006	Questions & conversation	ยังไง	How do I get there?	ไป	go	ยังไง	how
+example/007	Questions & conversation	อย่างไร	How do you use this device?	เครื่อง	device	นี้	this	ใช้	use	อย่างไร	how
+example/008	Questions & conversation	เท่าไหร่	How much is this one?	อัน	object	นี้	this	ราคา	price	เท่าไหร่	how much
+example/009	Questions & conversation	กี่	How many people are coming today?	วันนี้	today	มา	come	กัน	together	กี่	how many	คน	people
+example/010	Questions & conversation	โมง	What time shall we meet?	เจอ	meet	กัน	each other	กี่	what number	โมง	o’clock
+example/011	Questions & conversation	ที่นี่	Is it here or there?	อยู่	located	ที่นี่	here	หรือ	or	ที่นั่น	there
+example/012	Questions & conversation	ที่ไหน	Where is the bathroom?	ห้องน้ำ	toilet	อยู่	located	ที่ไหน	where	คะ	polite question
+example/013	Questions & conversation	ไหม	Would you like some water?	เอา	want	น้ำ	water	ไหม	question
+example/014	Questions & conversation	ใช่	Yes, thanks.	ใช่	yes	ค่ะ	polite	ขอบคุณ	thank you
+example/015	Questions & conversation	ขอโทษ	Sorry, I don’t understand yet.	ขอโทษ	sorry	ครับ	polite	ยัง	still	ไม่	not	เข้าใจ	understand
+example/016	Questions & conversation	พูด	Could you say that again slowly?	ช่วย	please	พูด	speak	ช้าๆ	slowly	อีก	another	ครั้ง	time	ได้	can	ไหม	question
+example/017	Questions & conversation	ถาม	May I ask one more thing?	ขอ	may I	ถาม	ask	อีก	another	อย่าง	thing	ได้	can	ไหม	question
+example/018	Questions & conversation	แนะนำ	Can you recommend somewhere to eat?	แนะนำ	recommend	ร้านอาหาร	restaurant	ให้	for	หน่อย	please	ได้	can	ไหม	question
+example/019	Questions & conversation	บ้าง	What else is there?	มี	there is	อะไร	what	อีก	else	บ้าง	some
+example/020	Questions & conversation	โอเค	Okay, see you later.	โอเค	okay	แล้ว	then	เจอ	see	กัน	each other	นะ	softener
+example/021	Questions & conversation	ชื่อ	Hello, what’s your name?	สวัสดี	hello	คุณ	you	ชื่อ	name	อะไร	what	ครับ	polite
+example/022	Questions & conversation	รู้	I didn’t know he’d already left.	ผม	I	ไม่	not	รู้	know	ว่า	that	เขา	he	ออก	leave	ไป	away	แล้ว	already
+example/023	Questions & conversation	คิด	I think this one is better.	ฉัน	I	คิด	think	ว่า	that	อัน	item	นี้	this	ดี	good	กว่า	more than
+example/024	Questions & conversation	บอก	Could you tell her for me?	ช่วย	please	บอก	tell	เธอ	her	ให้	for	หน่อย	please
+example/025	Questions & conversation	อ่าน	I’d like to learn to read Thai.	อยาก	want to	เรียน	learn	อ่าน	read	ภาษา	language	ไทย	Thai
+example/026	Questions & conversation	แปล	What does this word mean?	คำ	word	นี้	this	แปล	translate	ว่า	as	อะไร	what
+example/027	Questions & conversation	ได้ยิน	I’ve never heard that before.	ไม่	not	เคย	ever	ได้ยิน	hear	แบบ	like	นั้น	that	มา	up to now	ก่อน	before
+example/028	Questions & conversation	จริง	Really? Me too.	จริง	really	เหรอ	question	ผม	I	ก็	also	เหมือนกัน	the same
+example/029	Questions & conversation	รอ	Please wait a moment.	รอ	wait	สัก	about	ครู่	moment	นะคะ	polite softener
+example/030	Questions & conversation	เข้ามา	Please come in.	เชิญ	please	เข้ามา	come in	ครับ	polite
+example/031	Questions & conversation	นั่ง	Please sit here.	เชิญ	please	นั่ง	sit	ตรงนี้	right here	ครับ	polite
+example/032	Actions & movement	ดู	Look at that bird.	ดู	look at	นก	bird	ตัว	animal classifier	นั้น	that	สิ	prompt
+example/033	Actions & movement	มอง	I can see the sea from here.	จาก	from	ที่นี่	here	มอง	look out	เห็น	see	ทะเล	sea
+example/034	Actions & movement	กลับมา	We’ll come back tomorrow.	เรา	we	จะ	will	กลับมา	come back	พรุ่งนี้	tomorrow
+example/035	Actions & movement	กลับ	I’m on my way home.	กำลัง	currently	กลับ	return	บ้าน	home
+example/036	Actions & movement	ถึง	Go straight until you reach the temple.	ตรง	straight	ไป	go	จน	until	ถึง	reach	วัด	temple
+example/037	Actions & movement	เดิน	Walk along this road.	เดิน	walk	ตาม	along	ถนน	road	นี้	this	ไป	onward
+example/038	Actions & movement	เลี้ยว	Turn left and then turn right.	เลี้ยว	turn	ซ้าย	left	แล้วก็	and then	เลี้ยว	turn	ขวา	right
+example/039	Actions & movement	เข้าไป	Who went into the room?	ใคร	who	เข้าไป	go in	ใน	in	ห้อง	room
+example/040	Actions & movement	ออกมา	The children are coming out of school.	เด็ก	children	กำลัง	currently	ออกมา	come out	จาก	from	โรงเรียน	school
+example/041	Actions & movement	เอา	Please bring this over.	ช่วย	please	เอา	take	อัน	item	นี้	this	มา	towards me	ให้	for	หน่อย	please
+example/042	Actions & movement	พา	Could you take me to the market?	พา	take	ไป	to	ตลาด	market	หน่อย	please	ได้	can	ไหม	question
+example/043	Actions & movement	เรียก	I’ll call a car for you.	เดี๋ยว	in a moment	เรียก	call	รถ	car	ให้	for you
+example/044	Actions & movement	รับ	I’ll pick you up at the airport.	จะ	will	ไป	go	รับ	pick up	ที่	at	สนามบิน	airport
+example/045	Actions & movement	ลง	Can I get off here?	ลง	get off	ตรงนี้	right here	ได้	can	ไหม	question
+example/046	Actions & movement	ขึ้น	Which bus do I take?	ต้อง	must	ขึ้น	board	รถ	bus	สาย	route	ไหน	which
+example/047	Actions & movement	เดินทาง	It takes about an hour to get there.	เดินทาง	travel	ประมาณ	about	หนึ่ง	one	ชั่วโมง	hour
+example/048	Actions & movement	ไกล	Is the hotel far from town?	โรงแรม	hotel	อยู่	located	ไกล	far	จาก	from	เมือง	town	ไหม	question
+example/049	Actions & movement	ใกล้	The bank is near the station.	ธนาคาร	bank	อยู่	located	ใกล้	near	สถานี	station
+example/050	Actions & movement	ทาง	The entrance is at the front.	ทาง	way	เข้า	enter	อยู่	located	ด้าน	side	หน้า	front
+example/051	Actions & movement	วาง	Put it on the table.	วาง	put	มัน	it	ไว้	leave there	บน	on	โต๊ะ	table
+example/052	Actions & movement	ใต้	The bag is under the chair.	กระเป๋า	bag	อยู่	located	ใต้	under	เก้าอี้	chair
+example/053	Actions & movement	ระหว่าง	It’s between the two shops.	อยู่	located	ระหว่าง	between	ร้าน	shops	สอง	two	ร้าน	shop classifier
+example/054	Actions & movement	ปิด	Can you close the door too?	ช่วย	please	ปิด	close	ประตู	door	ด้วย	too	ได้	can	ไหม	question
+example/055	Actions & movement	หา	I can’t find my keys.	หา	look for	กุญแจ	keys	ไม่	not	เจอ	find
+example/056	Actions & movement	ลืม	Don’t forget to bring your passport.	อย่า	do not	ลืม	forget	นำ	bring	หนังสือเดินทาง	passport	มา	along
+example/057	Actions & movement	ลอง	Let’s try doing it ourselves.	ลอง	try	ทำ	do	เอง	ourselves	กัน	together	เถอะ	let’s
+example/058	Actions & movement	ไป	I have to leave right now.	ต้อง	must	ไป	go	ตอนนี้	now	เลย	right away
+example/059	Actions & movement	เล่น	I’ll just keep playing.	จะ	will	เล่น	play	ต่อ	continue
+example/060	Actions & movement	หยุด	Please stop here for a moment.	ช่วย	please	หยุด	stop	ตรงนี้	right here	แป๊บ	moment	หนึ่ง	one
+example/061	Actions & movement	เพื่อน	Are you waiting for a friend?	รอ	wait for	เพื่อน	friend	อยู่	ongoing	เหรอ	question
+example/062	Actions & movement	มา	Come here, please.	มา	come	ที่นี่	here	หน่อย	please
+example/063	Actions & movement	เห็น	Can you see it?	เห็น	see	ไหม	question
+example/064	Time & routines	วันนี้	What day is it today?	วันนี้	today	วัน	day	อะไร	what
+example/065	Time & routines	เมื่อวาน	It rained yesterday.	เมื่อวาน	yesterday	ฝน	rain	ตก	fall
+example/066	Time & routines	พรุ่งนี้	I’m free tomorrow morning.	พรุ่งนี้	tomorrow	ตอน	at	เช้า	morning	ว่าง	free
+example/067	Time & routines	บ่าย	See you this afternoon.	เจอ	meet	กัน	each other	บ่าย	afternoon	นี้	this
+example/068	Time & routines	เย็น	Are you free this evening?	เย็น	evening	นี้	this	ว่าง	free	ไหม	question
+example/069	Time & routines	คืนนี้	What are you doing tonight?	คืนนี้	tonight	ทำ	do	อะไร	what
+example/070	Time & routines	ตื่น	I wake up early every day.	ตื่น	wake up	แต่เช้า	early	ทุก	every	วัน	day
+example/071	Time & routines	นอน	I need to go to bed early tonight.	คืนนี้	tonight	ต้อง	must	นอน	sleep	เร็ว	early
+example/072	Time & routines	อาบน้ำ	Have you taken a shower yet?	อาบน้ำ	shower	หรือยัง	yet
+example/073	Time & routines	เมื่อ	I’ll call you when I arrive.	จะ	will	โทร	call	หา	to	เมื่อ	when	ถึง	arrive
+example/074	Time & routines	ตั้งแต่	I’ve lived here since last year.	อยู่	live	ที่นี่	here	ตั้งแต่	since	ปีที่แล้ว	last year
+example/075	Time & routines	เดือน	See you next month.	เจอ	meet	กัน	each other	เดือน	month	หน้า	next
+example/076	Time & routines	วันที่	Which date is convenient?	สะดวก	convenient	วันที่	date	เท่าไหร่	which
+example/077	Time & routines	ทำงาน	How many years have you worked here?	ทำงาน	work	ที่นี่	here	มา	up to now	กี่	how many	ปี	years	แล้ว	already
+example/078	Time & routines	นาน	How much longer do we have to wait?	ต้อง	must	รอ	wait	อีก	more	นาน	long	ไหม	question
+example/079	Time & routines	เวลา	We only have ten minutes.	มี	have	เวลา	time	แค่	only	สิบ	ten	นาที	minutes
+example/080	Time & routines	หลัง	I’ll come after work.	จะ	will	มา	come	หลัง	after	เลิกงาน	finish work
+example/081	Time & routines	หลังจาก	Call me after you’ve eaten.	โทร	call	มา	to me	หลังจาก	after	กิน	eat	ข้าว	meal	เสร็จ	finish
+example/082	Time & routines	ร้อน	It’s very hot at this time of year.	ช่วง	period	นี้	this	อากาศ	weather	ร้อน	hot	มาก	very
+example/083	Time & routines	กลางคืน	It’s cold at night.	ตอน	at	กลางคืน	night	อากาศ	weather	หนาว	cold
+example/084	Time & routines	ฝน	Is it still raining?	ฝน	rain	ยัง	still	ตก	fall	อยู่	ongoing	ไหม	question
+example/085	Time & routines	สัปดาห์	See you next week.	เจอ	meet	กัน	each other	สัปดาห์	week	หน้า	next
+example/086	Time & routines	พร้อม	I’m ready now.	พร้อม	ready	แล้ว	now
+example/087	Food & drink	กิน	What would you like to eat?	อยาก	want to	กิน	eat	อะไร	what
+example/088	Food & drink	ข้าวผัด	I’d like fried rice with chicken.	ขอ	please	ข้าวผัด	fried rice	ไก่	chicken	จาน	plate	หนึ่ง	one
+example/089	Food & drink	ไข่ดาว	Could I have a fried egg too?	ขอ	please	ไข่ดาว	fried egg	ด้วย	too
+example/090	Food & drink	หมู	Is there any pork in this dish?	อาหาร	food	จาน	dish	นี้	this	มี	contains	หมู	pork	ไหม	question
+example/091	Food & drink	เนื้อวัว	I don’t eat beef.	ไม่	not	กิน	eat	เนื้อวัว	beef
+example/092	Food & drink	ปลา	Can I have grilled fish?	ขอ	please	ปลา	fish	ย่าง	grilled	ได้	can	ไหม	question
+example/093	Food & drink	กุ้ง	I’m allergic to shrimp and crab.	แพ้	allergic to	กุ้ง	shrimp	และ	and	ปู	crab
+example/094	Food & drink	ก๋วยเตี๋ยว	Do you have noodles?	มี	have	ก๋วยเตี๋ยว	noodles	ไหม	question
+example/095	Food & drink	ผัก	More vegetables, please.	ขอ	please	ผัก	vegetables	เพิ่ม	more	หน่อย	please
+example/096	Food & drink	ผลไม้	Do you have fresh fruit?	มี	have	ผลไม้	fruit	สด	fresh	ไหม	question
+example/097	Food & drink	มะม่วง	I like mangoes and bananas.	ชอบ	like	มะม่วง	mango	กับ	and	กล้วย	banana
+example/098	Food & drink	พริก	No chilli, please.	ไม่	do not	ใส่	put in	พริก	chilli	นะ	softener	ครับ	polite
+example/099	Food & drink	เผ็ด	Just a little spicy, please.	ขอ	please	เผ็ด	spicy	น้อย	a little
+example/100	Food & drink	เค็ม	This soup is too salty.	ซุป	soup	นี้	this	เค็ม	salty	เกินไป	too much
+example/101	Food & drink	อร่อย	This is really delicious.	อร่อย	delicious	จริงๆ	really
+example/102	Food & drink	กาแฟ	One iced coffee, less sweet please.	ขอ	please	กาแฟ	coffee	เย็น	iced	หวาน	sweet	น้อย	less	แก้ว	glass	หนึ่ง	one
+example/103	Food & drink	ชา	Hot tea without milk, please.	ขอ	please	ชา	tea	ร้อน	hot	ไม่	without	ใส่	add	นม	milk
+example/104	Food & drink	น้ำ	Could I have another bottle of water?	ขอ	please	น้ำ	water	อีก	another	ขวด	bottle	หนึ่ง	one	ได้	can	ไหม	question
+example/105	Food & drink	น้ำแข็ง	No ice, please.	ไม่	do not	เอา	want	น้ำแข็ง	ice	ครับ	polite
+example/106	Food & drink	น้ำตาล	Is there sugar in this?	มี	contains	น้ำตาล	sugar	ไหม	question
+example/107	Food & drink	ช้อน	Can I have a spoon and fork?	ขอ	please	ช้อน	spoon	กับ	and	ส้อม	fork	หน่อย	please
+example/108	Food & drink	อิ่ม	I’m full, thank you.	อิ่ม	full	แล้ว	now	ขอบคุณ	thank you	ครับ	polite
+example/109	Food & drink	หิว	I’m hungry, let’s go eat.	หิว	hungry	แล้ว	now	ไป	go	กิน	eat	ข้าว	meal	กัน	together
+example/110	Food & drink	เงิน	The bill, please.	เก็บ	collect	เงิน	money	ด้วย	please	ครับ	polite
+example/111	Body & wellbeing	หัว	I have a headache.	ปวด	ache	หัว	head
+example/112	Body & wellbeing	ตา	My left eye hurts.	เจ็บ	hurt	ตา	eye	ซ้าย	left
+example/113	Body & wellbeing	หู	My right ear hurts.	เจ็บ	hurt	หู	ear	ขวา	right
+example/114	Body & wellbeing	จมูก	I have a blocked nose.	คัด	blocked	จมูก	nose
+example/115	Body & wellbeing	ปาก	Please open your mouth.	ช่วย	please	อ้า	open	ปาก	mouth	หน่อย	please
+example/116	Body & wellbeing	ฟัน	My tooth hurts.	ปวด	ache	ฟัน	tooth
+example/117	Body & wellbeing	คอ	I have a sore throat.	เจ็บ	hurt	คอ	throat
+example/118	Body & wellbeing	ไหล่	My neck and shoulders ache.	ปวด	ache	คอ	neck	กับ	and	ไหล่	shoulder
+example/119	Body & wellbeing	แขน	I can’t lift my arm.	ยก	raise	แขน	arm	ไม่ได้	cannot
+example/120	Body & wellbeing	มือ	Please wash your hands first.	ล้าง	wash	มือ	hands	ก่อน	first	นะ	softener
+example/121	Body & wellbeing	นิ้ว	I cut my finger.	มีด	knife	บาด	cut	นิ้ว	finger
+example/122	Body & wellbeing	ท้อง	I have a stomachache.	ปวด	ache	ท้อง	stomach
+example/123	Body & wellbeing	หลัง	My back aches when I sit for a long time.	ปวด	ache	หลัง	back	เวลา	when	นั่ง	sit	นานๆ	for long
+example/124	Body & wellbeing	ขา	My legs feel tired.	รู้สึก	feel	เมื่อย	tired	ขา	legs
+example/125	Body & wellbeing	เข่า	My knee hurts when I walk.	เจ็บ	hurt	เข่า	knee	เวลา	when	เดิน	walk
+example/126	Body & wellbeing	เท้า	My foot is swollen.	เท้า	foot	บวม	swollen
+example/127	Body & wellbeing	หน้า	I have a rash on my face.	มี	have	ผื่น	rash	ที่	on	หน้า	face
+example/128	Body & wellbeing	ผม	I need a haircut.	อยาก	want to	ตัด	cut	ผม	hair
+example/129	Body & wellbeing	สบาย	I’m not feeling well.	รู้สึก	feel	ไม่	not	สบาย	well
+example/130	Body & wellbeing	ไข้	I have a fever and a cough.	มี	have	ไข้	fever	และ	and	ไอ	cough
+example/131	Body & wellbeing	หมอ	I need to see a doctor.	ต้อง	need	ไป	go	พบ	see	หมอ	doctor
+example/132	Body & wellbeing	โรงพยาบาล	Where is the hospital?	โรงพยาบาล	hospital	อยู่	located	ที่ไหน	where
+example/133	Body & wellbeing	ยา	Is there a pharmacy around here?	แถว	area	นี้	this	มี	have	ร้าน	shop	ขาย	sell	ยา	medicine	ไหม	question
+example/134	Shopping & money	ทั้งหมด	How much is it altogether?	ทั้งหมด	altogether	เท่าไหร่	how much
+example/135	Shopping & money	บาท	It’s fifty baht each.	อัน	item	ละ	per	ห้าสิบ	fifty	บาท	baht
+example/136	Shopping & money	ลด	Can you lower the price a bit?	ลด	reduce	ราคา	price	หน่อย	please	ได้	can	ไหม	question
+example/137	Shopping & money	ถูก	Is this one cheaper?	อัน	item	นี้	this	ถูก	cheap	กว่า	more than	ไหม	question
+example/138	Shopping & money	จ่าย	How would you like to pay?	ต้องการ	want	จ่าย	pay	เงิน	money	แบบไหน	which way
+example/139	Shopping & money	เงินสด	I’ll pay in cash.	จ่าย	pay	เงินสด	cash	ครับ	polite
+example/140	Shopping & money	บัตร	Can I pay by card?	จ่าย	pay	ด้วย	with	บัตร	card	ได้	can	ไหม	question
+example/141	Shopping & money	สแกน	Can I scan to pay?	สแกน	scan	จ่าย	pay	ได้	can	ไหม	question
+example/142	Shopping & money	ส่ง	Does this include the delivery fee?	รวม	include	ค่า	fee	ส่ง	delivery	หรือยัง	yet
+example/143	Shopping & money	ซื้อ	I’d like to buy a new phone.	อยาก	want to	ซื้อ	buy	โทรศัพท์	phone	ใหม่	new
+example/144	Shopping & money	รุ่น	Which model should I choose?	ควร	should	เลือก	choose	รุ่น	model	ไหน	which
+example/145	Shopping & money	ขนาด	Do you have a smaller size?	มี	have	ขนาด	size	เล็ก	small	กว่า	more than	นี้	this	ไหม	question
+example/146	Shopping & money	เสื้อ	This shirt is too big.	เสื้อ	shirt	ตัว	clothing classifier	นี้	this	ใหญ่	big	เกินไป	too much
+example/147	Shopping & money	เปลี่ยน	I’d like to exchange this outfit.	อยาก	want to	เปลี่ยน	exchange	ชุด	outfit	นี้	this
+example/148	Shopping & money	สี	Are there any other colours left?	ยังมี	still have	สี	colour	อื่น	other	ไหม	question
+example/149	Shopping & money	แดง	Can I try the red one?	ขอ	may I	ลอง	try	ตัว	clothing classifier	สี	colour	แดง	red	ได้	can	ไหม	question
+example/150	Shopping & money	สีดำ	Is there a black or white one?	มี	have	สีดำ	black	หรือ	or	สีขาว	white	ไหม	question
+example/151	Shopping & money	สีเขียว	The green ones have sold out.	สีเขียว	green	หมด	sold out	แล้ว	already
+example/152	Shopping & money	ชนิด	Are there any other types?	มี	have	ชนิด	kind	อื่นๆ	others	อีก	more	ไหม	question
+example/153	Shopping & money	พอ	I’ll just take one.	เอา	take	อัน	item	เดียว	single	พอ	enough
+example/154	Shopping & money	ก็ได้	Any time is fine.	เวลา	time	ไหน	which	ก็ได้	any is fine
+example/155	Shopping & money	คุณภาพ	This is the best quality.	อัน	item	นี้	this	คุณภาพ	quality	ดี	good	ที่สุด	most
+example/156	Shopping & money	ราคา	The price is over a million baht.	ราคา	price	มากกว่า	more than	หนึ่ง	one	ล้าน	million	บาท	baht
+example/157	People & daily life	ของ	Is this yours?	นี่	this	เป็น	is	ของ	belonging to	คุณ	you	ใช่	right	ไหม	question
+example/158	People & daily life	พี่	This is my older sister.	นี่	this	คือ	is	พี่	older sibling	สาว	female	ของ	of	ผม	me
+example/159	People & daily life	แม่	My mother is picking up my child.	แม่	mother	กำลัง	currently	ไป	go	รับ	pick up	ลูก	child
+example/160	People & daily life	พ่อ	Where’s your father?	พ่อ	father	อยู่	located	ไหน	where
+example/161	People & daily life	น้อง	My younger sibling is at home.	น้อง	younger sibling	อยู่	located	บ้าน	home
+example/162	People & daily life	ประเทศ	Where are you all from?	พวก	group	คุณ	you	มาจาก	come from	ประเทศ	country	ไหน	which
+example/163	People & daily life	พวกเขา	They live in the same province.	พวกเขา	they	อยู่	live	จังหวัด	province	เดียวกัน	the same
+example/164	People & daily life	ชาว	Many Thai people live around here.	ชาว	people of	ไทย	Thailand	หลาย	many	คน	people	อยู่	live	บริเวณ	area	นี้	this
+example/165	People & daily life	จีน	He’s Chinese.	เขา	he	เป็น	is	คน	person	จีน	Chinese
+example/166	People & daily life	เกิด	I was born in Thailand.	ผม	I	เกิด	was born	ที่	in	ประเทศไทย	Thailand
+example/167	People & daily life	เหมือน	He looks like his mother.	เขา	he	หน้า	face	เหมือน	like	แม่	mother
+example/168	People & daily life	รูป	Who took this picture?	ใคร	who	ถ่าย	take	รูป	picture	นี้	this
+example/169	People & daily life	ภาพ	This photo is beautiful.	ภาพ	photo	นี้	this	สวย	beautiful	มาก	very
+example/170	People & daily life	ส่ง	Could you send it to me?	ส่ง	send	มา	towards me	ให้	for	หน่อย	please	ได้	can	ไหม	question
+example/171	People & daily life	ไฟ	Please turn on the light.	เปิด	turn on	ไฟ	light	ให้	for	หน่อย	please
+example/172	People & daily life	แอร์	The air conditioner won’t turn on.	แอร์	air conditioner	เปิด	turn on	ไม่	not	ติด	start
+example/173	People & daily life	ชั้น	Which floor are you on?	อยู่	located	ชั้น	floor	ไหน	which
+example/174	People & daily life	ซอย	Our house is at the end of the lane.	บ้าน	house	เรา	our	อยู่	located	สุด	end of	ซอย	lane
+example/175	People & daily life	เดิม	Please wait at the same place.	รอ	wait	ที่	at	เดิม	same place	นะ	softener
+example/176	People & daily life	เพลง	I like this song.	ชอบ	like	เพลง	song	นี้	this
+example/177	People & daily life	เกม	What game are you playing?	เล่น	play	เกม	game	อะไร	what	อยู่	ongoing
+example/178	People & daily life	แรก	This is my first time here.	มา	come	ที่นี่	here	ครั้ง	time	แรก	first
+example/179	People & daily life	โลก	This place is famous all over the world.	ที่นี่	this place	มี	has	ชื่อเสียง	reputation	ทั่ว	across	โลก	world
+example/180	People & daily life	นา	We drove past a rice field.	เรา	we	ขับ	drive	รถ	car	ผ่าน	past	นา	rice field
+example/181	People & daily life	พระ	What time do the monks come to collect alms?	พระ	monks	มา	come	บิณฑบาต	collect alms	กี่	what number	โมง	o’clock
+example/182	People & daily life	ตัวเอง	I’m trying to take better care of myself.	กำลัง	currently	พยายาม	try	ดูแล	care for	ตัวเอง	myself	ให้	so that	ดี	good	ขึ้น	better
+example/183	People & daily life	ชีวิต	Life here is simple.	ชีวิต	life	ที่นี่	here	เรียบง่าย	simple
+example/184	Work & respectful requests	ประชุม	What time does the meeting start?	ประชุม	meeting	เริ่ม	start	กี่	what number	โมง	o’clock
+example/185	Work & respectful requests	ทุกคน	Is everyone ready?	ทุกคน	everyone	พร้อม	ready	หรือยัง	yet
+example/186	Work & respectful requests	ทีม	Please let the team know.	ช่วย	please	แจ้ง	inform	ทีม	team	ด้วย	please
+example/187	Work & respectful requests	งาน	Where will the event be held?	จะ	will	จัด	hold	งาน	event	ที่ไหน	where
+example/188	Work & respectful requests	ร่วม	Who’s joining the meeting?	ใคร	who	จะ	will	ร่วม	join	ประชุม	meeting	บ้าง	among you
+example/189	Work & respectful requests	ท่าน	Thank you for your time.	ขอบคุณ	thank you	สำหรับ	for	เวลา	time	ของ	of	ท่าน	you respectfully
+example/190	Work & respectful requests	นายกเทศมนตรี	May I speak to the mayor?	ขอ	may I	คุย	speak	กับ	with	ท่าน	honorific	นายกเทศมนตรี	mayor	ได้	can	ไหม	question	ครับ	polite
+example/191	Work & respectful requests	นาย	Please enter your title, for example Mr.	กรุณา	please	ใส่	enter	คำนำหน้า	title	เช่น	for example	นาย	Mr
+example/192	Work & respectful requests	ได้รับ	I’ve received the information.	ได้รับ	received	ข้อมูล	information	แล้ว	already	ครับ	polite
+example/193	Work & respectful requests	ข้อมูล	I need more information about this matter.	ต้องการ	need	ข้อมูล	information	เพิ่ม	more	เกี่ยวกับ	about	เรื่อง	matter	นี้	this
+example/194	Work & respectful requests	สามารถ	Can you finish within today?	สามารถ	can	ทำ	do	ให้	so that	เสร็จ	finish	ภายใน	within	วันนี้	today	ได้	can	ไหม	question
+example/195	Work & respectful requests	ลูกค้า	Please send the result to the customer.	กรุณา	please	ส่ง	send	ผล	result	ให้	to	ลูกค้า	customer
+example/196	Work & respectful requests	กลุ่ม	How many people are in each group?	แต่ละ	each	กลุ่ม	group	มี	has	จำนวน	number	กี่	how many	คน	people
+example/197	Work & respectful requests	รับผิดชอบ	What is each person responsible for?	แต่ละ	each	คน	person	รับผิดชอบ	be responsible for	อะไร	what
+example/198	Work & respectful requests	บริษัท	Our company has two branches.	บริษัท	company	เรา	our	มี	has	สอง	two	สาขา	branches
+example/199	Work & respectful requests	ธุรกิจ	What type of business is it?	เป็น	is	ธุรกิจ	business	ประเภท	type	ไหน	which
+example/200	Work & respectful requests	ปัญหา	What is the main problem?	ปัญหา	problem	หลัก	main	คือ	is	อะไร	what
+example/201	Work & respectful requests	ระบบ	We’re developing a new system.	เรา	we	กำลัง	currently	พัฒนา	develop	ระบบ	system	ใหม่	new
+example/202	Work & respectful requests	บริการ	This service is for members only.	บริการ	service	นี้	this	สำหรับ	for	สมาชิก	members	เท่านั้น	only
+example/203	Work & respectful requests	พื้นที่	Entry is restricted to staff.	เฉพาะ	only	พนักงาน	staff	เท่านั้น	only	ที่	who	เข้า	enter	พื้นที่	area	นี้	this	ได้	can
+example/204	Work & respectful requests	แห่ง	How many hotels are there in this area?	แถว	area	นี้	this	มี	have	โรงแรม	hotels	กี่	how many	แห่ง	place classifier
+example/205	Work & respectful requests	ระดับ	We need to improve the level of service.	ต้อง	need to	เพิ่ม	raise	ระดับ	level	การ	nominaliser	บริการ	service
+example/206	Work & respectful requests	สำคัญ	Safety is important.	ความ	abstract noun marker	ปลอดภัย	safe	เป็น	is	สิ่ง	thing	สำคัญ	important
+example/207	Work & respectful requests	สูง	How high is the building?	อาคาร	building	สูง	tall	เท่าไหร่	how much
+example/208	Work & respectful requests	สร้าง	They’re building a new road.	กำลัง	currently	สร้าง	build	ถนน	road	ใหม่	new
+example/209	Work & respectful requests	ผู้	How many users are there?	มี	have	ผู้	person who	ใช้	use	กี่	how many	คน	people
+example/210	Work & respectful requests	ปัจจุบัน	I’m currently working in Phuket.	ปัจจุบัน	currently	ผม	I	ทำงาน	work	ที่	in	ภูเก็ต	Phuket
+example/211	Work & respectful requests	รูปแบบ	Can we change the meeting format?	เปลี่ยน	change	รูปแบบ	format	การ	nominaliser	ประชุม	meet	ได้	can	ไหม	question
+example/212	Work & respectful requests	ลักษณะ	What does the item look like?	ของ	item	มี	has	ลักษณะ	appearance	อย่างไร	how
+example/213	Work & respectful requests	ตรวจสอบ	Please check that information.	กรุณา	please	ตรวจสอบ	check	ข้อมูล	information	ดังกล่าว	mentioned above
+example/214	Work & respectful requests	ขึ้น	What happened?	เกิด	happen	อะไร	what	ขึ้น	up
+example/215	Work & respectful requests	เกิดขึ้น	It happened yesterday.	เรื่อง	matter	นี้	this	เกิดขึ้น	happened	เมื่อวาน	yesterday
+example/216	Work & respectful requests	ต่อไป	When is the next round?	รอบ	round	ต่อไป	next	เมื่อไหร่	when
+example/217	Work & respectful requests	สุดท้าย	Is this the last run?	นี่	this	ใช่	is it	รอบ	run	สุดท้าย	last	ไหม	question
+example/218	Work & respectful requests	ต่างๆ	We offer various services.	เรา	we	มี	have	บริการ	services	ต่างๆ	various
+example/219	Connections & grammar	ถ้า	If it rains, we won’t go.	ถ้า	if	ฝน	rain	ตก	fall	เรา	we	ก็	then	ไม่	not	ไป	go
+example/220	Connections & grammar	แต่	I want to go but I’m busy.	อยาก	want to	ไป	go	แต่	but	ไม่	not	ว่าง	free
+example/221	Connections & grammar	เพราะ	I’m late because of traffic.	มา	come	สาย	late	เพราะ	because	รถติด	traffic jam
+example/222	Connections & grammar	ทำให้	Rain makes the roads slippery.	ฝน	rain	ทำให้	makes	ถนน	road	ลื่น	slippery
+example/223	Connections & grammar	เพื่อ	I came to Thailand to work.	มา	come	ไทย	Thailand	เพื่อ	in order to	ทำงาน	work
+example/224	Connections & grammar	ง่าย	Is this easy to do?	แบบนี้	like this	ทำ	do	ง่าย	easy	ไหม	question
+example/225	Connections & grammar	ที่จะ	Are you ready to go?	พร้อม	ready	ที่จะ	to	ไป	go	หรือยัง	yet
+example/226	Connections & grammar	อาจจะ	I might be late.	อาจจะ	might	มา	arrive	สาย	late
+example/227	Connections & grammar	อาจ	It could rain tonight.	คืนนี้	tonight	ฝน	rain	อาจ	may	ตก	fall
+example/228	Connections & grammar	คง	He’s probably gone home.	เขา	he	คง	probably	กลับ	return	บ้าน	home	แล้ว	already
+example/229	Connections & grammar	แน่นอน	I’ll definitely come.	จะ	will	มา	come	แน่นอน	definitely
+example/230	Connections & grammar	ไม่ต้อง	You don’t have to wait.	ไม่ต้อง	no need to	รอ	wait
+example/231	Connections & grammar	ทั้ง	Do you like both of them?	ชอบ	like	ทั้ง	both	สอง	two	อัน	items	ไหม	question
+example/232	Connections & grammar	บาง	Some days I work from home.	บาง	some	วัน	days	ทำงาน	work	ที่	at	บ้าน	home
+example/233	Connections & grammar	ส่วน	Most people go by car.	คน	people	ส่วน	part	ใหญ่	main	ไป	go	โดย	by	รถ	car
+example/234	Connections & grammar	มากมาย	There are lots of things to do.	มี	have	กิจกรรม	activities	มากมาย	many
+example/235	Connections & grammar	เพียง	Only three places are left.	เหลือ	remain	เพียง	only	สาม	three	ที่	spots
+example/236	Connections & grammar	หาก	If you have questions, please contact us.	หาก	if	มี	have	คำถาม	questions	กรุณา	please	ติดต่อ	contact	เรา	us
+example/237	Connections & grammar	เนื่องจาก	It’s closed because of heavy rain.	ปิด	closed	เนื่องจาก	due to	ฝน	rain	ตก	fall	หนัก	heavily
+example/238	Connections & grammar	จึง	The road is closed, so we must take a detour.	ถนน	road	ปิด	closed	จึง	therefore	ต้อง	must	ไป	go	ทาง	way	อ้อม	around
+example/239	Connections & grammar	นอกจากนี้	It also includes breakfast.	นอกจากนี้	in addition	ยัง	also	รวม	include	อาหารเช้า	breakfast	ด้วย	too
+example/240	Connections & grammar	เป็นการ	This is a way to save time.	นี่	this	เป็นการ	is an act of	ประหยัด	save	เวลา	time
+example/241	Connections & grammar	ซึ่ง	We visited the temple, which is by the sea.	เรา	we	ไป	go	วัด	temple	ซึ่ง	which	อยู่	located	ริม	by	ทะเล	sea
+example/242	Connections & grammar	แก่	Give scholarships to students.	มอบ	give	ทุน	scholarships	แก่	to	นัก	person engaged in	เรียน	study
+example/243	Sounds & spelling	บอ	How do you write the syllable บอ?	พยางค์	syllable	บอ	bo sound	เขียน	write	ยังไง	how
+example/244	Sounds & spelling	ริ	How do you pronounce ริ?	ริ	ri syllable	อ่าน	read	ว่า	as	อะไร	what
+example/245	Sounds & spelling	ซี	Which way is gate C?	ประตู	gate	ซี	letter C	ไป	go	ทาง	way	ไหน	which
+example/246	Weekdays	วันจันทร์	Are you free on Monday?	วันจันทร์	Monday	ว่าง	free	ไหม	question
+example/247	Weekdays	วันอังคาร	Can we meet on Tuesday?	เจอ	meet	กัน	each other	วันอังคาร	Tuesday	ได้	can	ไหม	question
+example/248	Weekdays	วันพุธ	The shop closes on Wednesday.	ร้าน	shop	ปิด	closed	วันพุธ	Wednesday
+example/249	Weekdays	วันพฤหัสบดี	I’ll call on Thursday.	จะ	will	โทร	call	ไป	out	วันพฤหัสบดี	Thursday
+example/250	Weekdays	วันศุกร์	I’m going to Bangkok on Friday.	จะ	will	ไป	go	กรุงเทพฯ	Bangkok	วันศุกร์	Friday
+example/251	Weekdays	วันเสาร์	Let’s meet on Saturday.	เจอ	meet	กัน	each other	วันเสาร์	Saturday
+example/252	Weekdays	วันอาทิตย์	The market opens on Sunday.	ตลาด	market	เปิด	open	วันอาทิตย์	Sunday
+example/253	Months	มกราคม	We’ll move in January.	เรา	we	จะ	will	ย้ายบ้าน	move house	เดือน	month	มกราคม	January
+example/254	Months	กุมภาพันธ์	My birthday is in February.	วันเกิด	birthday	ผม	my	อยู่	falls	เดือน	month	กุมภาพันธ์	February
+example/255	Months	มีนาคม	The course starts in March.	คอร์ส	course	เริ่ม	starts	เดือน	month	มีนาคม	March
+example/256	Months	เมษายน	Songkran is in April.	สงกรานต์	Songkran	อยู่	falls	เดือน	month	เมษายน	April
+example/257	Months	พฤษภาคม	School opens in May.	โรงเรียน	school	เปิด	opens	เดือน	month	พฤษภาคม	May
+example/258	Months	มิถุนายน	I’ll come back in June.	จะ	will	กลับมา	come back	เดือน	month	มิถุนายน	June
+example/259	Months	กรกฎาคม	We have a meeting in July.	มี	have	ประชุม	meeting	เดือน	month	กรกฎาคม	July
+example/260	Months	สิงหาคม	Is there a room available in August?	เดือน	month	สิงหาคม	August	มี	have	ห้อง	room	ว่าง	available	ไหม	question
+example/261	Months	กันยายน	My visa expires in September.	วีซ่า	visa	หมดอายุ	expires	เดือน	month	กันยายน	September
+example/262	Months	ตุลาคม	We’re going to Chiang Mai in October.	เรา	we	จะ	will	ไป	go	เชียงใหม่	Chiang Mai	เดือน	month	ตุลาคม	October
+example/263	Months	พฤศจิกายน	The hotel opens in November.	โรงแรม	hotel	เปิด	opens	เดือน	month	พฤศจิกายน	November
+example/264	Months	ธันวาคม	See you in December.	เจอ	meet	กัน	each other	เดือน	month	ธันวาคม	December
+example/265	Numbers	ศูนย์	My number ends in zero.	เบอร์	number	ผม	my	ลงท้าย	end	ด้วย	with	ศูนย์	zero
+example/266	Numbers	เดียว	Just one person.	คน	person	เดียว	single	ครับ	polite
+example/267	Numbers	หนึ่ง	One more glass, please.	ขอ	please	อีก	more	แก้ว	glass	หนึ่ง	one
+example/268	Numbers	สอง	A table for two, please.	ขอ	please	โต๊ะ	table	สำหรับ	for	สอง	two	คน	people
+example/269	Numbers	สาม	Three tickets, please.	ขอ	please	ตั๋ว	tickets	สาม	three	ใบ	ticket classifier
+example/270	Numbers	สี่	We’re staying four nights.	พัก	stay	สี่	four	คืน	nights
+example/271	Numbers	ห้า	Wait five minutes.	รอ	wait	ห้า	five	นาที	minutes
+example/272	Numbers	หก	The shop opens at six in the morning.	ร้าน	shop	เปิด	opens	หก	six	โมง	hour	เช้า	morning
+example/273	Numbers	เจ็ด	I’m staying for seven days.	พัก	stay	เจ็ด	seven	วัน	days
+example/274	Numbers	แปด	We leave at eight in the morning.	ออกเดินทาง	depart	แปด	eight	โมง	hour	เช้า	morning
+example/275	Numbers	เก้า	It starts at nine in the morning.	เริ่ม	start	เก้า	nine	โมง	hour	เช้า	morning
+example/276	Numbers	สิบ	Just ten minutes.	แค่	just	สิบ	ten	นาที	minutes
+example/277	Numbers	เอ็ด	It costs eleven baht.	ราคา	price	สิบ	ten	เอ็ด	one after tens	บาท	baht
+example/278	Numbers	ยี่สิบ	Twenty baht each.	ชิ้น	piece	ละ	each	ยี่สิบ	twenty	บาท	baht
+example/279	Numbers	ร้อย	I have a hundred baht.	มี	have	หนึ่ง	one	ร้อย	hundred	บาท	baht
+example/280	Numbers	พัน	The deposit is a thousand baht.	ค่ามัดจำ	deposit	หนึ่ง	one	พัน	thousand	บาท	baht
+example/281	Numbers	หมื่น	The rent is ten thousand baht.	ค่าเช่า	rent	หนึ่ง	one	หมื่น	ten thousand	บาท	baht
+example/282	Numbers	แสน	The budget is one hundred thousand baht.	งบ	budget	หนึ่ง	one	แสน	hundred thousand	บาท	baht
+example/283	Numbers	ล้าน	The house costs two million baht.	บ้าน	house	ราคา	price	สอง	two	ล้าน	million	บาท	baht
+grammar	Basic order	ผมชอบเพลงนี้ · I like this song. Subject + verb + object. Known subjects often drop out.	ชอบ
+grammar	Questions	Keep the question word in the answer slot. ไปไหน asks for the destination. Add ไหม to turn a statement into a yes/no question.	ไหน
+grammar	Negation	ไม่ normally precedes the verb. ไม่กิน means do not eat. กินไม่ได้ means cannot eat. อย่า introduces a negative instruction.	อย่า
+grammar	Time and aspect	กำลัง marks an action in progress. แล้ว can mark a new state or completion. ยัง asks whether something continues or is still pending.	กำลัง
+grammar	Classifiers	รถสองคัน means two cars. Noun, number, classifier. ขออีกขวดหนึ่ง requests one more bottle.	ขวด
+grammar	Possession and description	ของ links something to its owner. Descriptions usually follow the noun, as in บ้านใหม่, a new house.	ของ
+grammar	Politeness	ครับ is a polite ending. คะ is common in polite questions and ค่ะ in statements. Speaker style, social relationship and situation matter.	คะ
+grammar	Requests and ability	ขอ introduces a request. ช่วย softens a request for help. ได้ after a verb can indicate ability or permission.	ช่วย
+grammar	Reason and condition	เพราะ introduces a reason. ถ้า introduces a condition and ก็ can signal the consequence.	ถ้า
+grammar	Comparison	Place กว่า after the quality being compared. ดี means good, ดีกว่า means better.	กว่า
+grammar	Numbers	สิบเอ็ด uses เอ็ด for the final one. ยี่สิบ is twenty. 21 is ยี่สิบเอ็ด. ละ expresses a per-unit price.	เอ็ด
+system	Map symbols to the mouth	Compare ปา ตา กา. Move contact from the lips to the front of the tongue to the back while keeping the vowel and tone steady.	ตา
+system	Separate sound and class	ข and ค can both begin with an aspirated k sound. Their different classes change the written tone calculation.	ขา
+system	Decode a syllable	Choose a reading, then locate the onset, vowel, final sound and mark. In ไป the vowel sign is written first but follows the onset in speech.	ไป
+system	Direction and viewpoint	ไป moves away from a reference point and มา towards it. เข้าไป moves in and away. เข้ามา moves in towards the reference point.	เข้ามา
+system	Build meaning in blocks	หา means seek. เจอ means find or encounter. หาไม่เจอ expresses looking without finding.	หา
+system	Build nouns	การ can turn an activity into a noun. ความ can make a quality abstract, as in ความปลอดภัย, safety.	ความ
+system	Learn the gesture, withdraw the hint	Trace the dip and lift for ไหม in its standard reading. Later say the question from meaning alone before listening.	ไหม
