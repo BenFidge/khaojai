@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KhaoJai · DevFlow</title>
+<style>
+body{margin:0;background:linear-gradient(127deg,#f9f7ed,#d1f2ed);color:#073c40;font:16px Segoe UI,sans-serif}
+main{max-width:1340px;margin:auto;padding:32px 42px}
+header,section{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px}
+h1{margin:0;font-size:32px;letter-spacing:-1px}span{color:#80519a;font-weight:400}
+figure{text-align:center;flex:1;min-width:215px;margin:30px 0 0}img{width:100%;max-width:351px;border-radius:36px;box-shadow:0 12px 30px #003c4020}
+figcaption{font-weight:600;margin-top:12px}button{padding:12px 20px;border:none;border-radius:24px;color:white;background:#005e58;cursor:pointer;font:inherit}
+</style><main><header><h1>KhaoJai <span>Similan Orchid</span></h1>DevFlow · iOS simulator</header><section id="practice">
+<figure><img src="Sentence-review.jpg" alt="Sentence with sample pronunciation feedback and word playback"><figcaption>Sentence · simulated feedback</figcaption></figure>
+<figure><img src="More.jpg" alt="More menu with Settings, usage and library links"><figcaption>More</figcaption></figure>
+<figure><img src="Settings.jpg" alt="Microphone, privacy and storage controls"><figcaption>Settings</figcaption></figure>
+</section>
+<h2 id="breakdown" style="margin-top:42px">English and Thai, word by word</h2>
+<section>
+<figure><img src="Breakdown.jpg" alt="English meanings paired with Thai words in Explore"><figcaption>Explore</figcaption></figure>
+<figure><img src="Breakdown-custom.jpg" alt="Custom sentence pair with offline word meanings"><figcaption>Custom sentence</figcaption></figure>
+<figure><img src="Grammar-building.jpg" alt="Thai sentence building with English word meanings"><figcaption>Sentence building</figcaption></figure>
+<figure><img src="Grammar-breakdown.jpg" alt="English and Thai with playback and recording"><figcaption>Grammar practice</figcaption></figure>
+</section>
+<h2 id="learn" style="margin-top:42px">Learn and write</h2>
+<section>
+<figure><img src="Learn-dashboard.jpg" alt="Learn screen"><figcaption>Learn</figcaption></figure>
+<figure><img src="Alphabet.jpg" alt="Choose a letter screen"><figcaption>Choose a letter</figcaption></figure>
+<figure><img src="Trace.jpg" alt="Trace screen"><figcaption>Trace</figcaption></figure>
+<figure><img src="Freehand.jpg" alt="Freehand screen"><figcaption>Freehand</figcaption></figure>
+</section><section>
+<figure><img src="Marks.jpg" alt="Writing marks screen"><figcaption>Writing marks</figcaption></figure>
+<figure><img src="How-Thai-works.jpg" alt="How Thai works screen"><figcaption>How Thai works</figcaption></figure>
+<figure><img src="Sounds.jpg" alt="Sounds and vowels screen"><figcaption>Sounds and vowels</figcaption></figure>
+<figure><img src="Grammar.jpg" alt="Build a sentence screen"><figcaption>Build a sentence</figcaption></figure>
+</section>
+<h2 id="words" style="margin-top:42px">Essential words</h2>
+<section>
+<figure><img src="Essential-words.jpg" alt="Topic library with English examples"><figcaption>Topics</figcaption></figure>
+<figure><img src="Questions.jpg" alt="Questions with English first and Thai below"><figcaption>Asking questions</figcaption></figure>
+<figure><img src="Where.jpg" alt="Both Thai forms of where and their example sentences"><figcaption>Where</figcaption></figure>
+<figure><img src="Word-practice.jpg" alt="Sentence practice with the Thai word for where selected"><figcaption>Practise a word</figcaption></figure>
+</section><header style="margin-top:42px"><h2>Earlier designs</h2><button onclick="toggle(this)">Show before</button></header><section id="tabs"><figure><img src="Home.jpg" alt="Home screen"><figcaption>Home</figcaption></figure><figure><img src="Explore.jpg" alt="Explore screen"><figcaption>Explore</figcaption></figure><figure><img src="Speak.jpg" alt="Speak screen"><figcaption>Speak</figcaption></figure><figure><img src="Learn.jpg" alt="Learn screen"><figcaption>Learn</figcaption></figure></section><section><figure><img src="Sentence.jpg" alt="Combined sentence and voice controls"><figcaption>Earlier sentence practice</figcaption></figure><figure><img src="Practice.jpg" alt="Practice screen"><figcaption>Earlier practice screen</figcaption></figure><figure><img src="History.jpg" alt="History screen"><figcaption>History</figcaption></figure></section></main><script>
+function toggle(btn){
+ const before=btn.textContent==='Show before'
+ for(const i of document.querySelectorAll('#tabs img')) i.src=i.alt.split(' ')[0]+(before?'-before':'')+'.jpg'
+ btn.textContent=before?'Show after':'Show before'
+}
+</script></html>
