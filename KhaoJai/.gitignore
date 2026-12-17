@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+local.settings.json
+.env
+.env.*
+.azure/
+.stage52/

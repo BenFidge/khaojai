@@ -424,3 +424,17 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Local workspace preferences, signing assets and private data
+/.impeccable/config.local.json
+SyncfusionLicenseKey
+*.p8
+*.p12
+*.mobileprovision
+*.pem
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+*.xcuserstate
+xcuserdata/
