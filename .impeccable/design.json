@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T02:51:39.896442+00:00",
+  "title": "Design System: KhaoJai · Similan",
+  "extensions": {
+    "colorMeta": {
+      "Sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.00000 162.14)",
+          "oklch(26% 0.00000 162.14)",
+          "oklch(38% 0.00000 162.14)",
+          "oklch(49% 0.00000 162.14)",
+          "oklch(61% 0.00000 162.14)",
+          "oklch(72% 0.00000 162.14)",
+          "oklch(84% 0.00000 162.14)",
+          "oklch(95% 0.00000 162.14)"
+        ]
+      },
+      "LaunchNavy": {
+        "role": "neutral",
+        "displayName": "Launch Navy",
+        "canonical": "#072F42",
+        "tonalRamp": [
+          "oklch(15% 0.02052 234.40)",
+          "oklch(26% 0.03557 234.40)",
+          "oklch(38% 0.05198 234.40)",
+          "oklch(49% 0.05472 234.40)",
+          "oklch(61% 0.05335 234.40)",
+          "oklch(72% 0.03830 234.40)",
+          "oklch(84% 0.02189 234.40)",
+          "oklch(95% 0.00684 234.40)"
+        ]
+      },
+      "Sea": {
+        "role": "secondary",
+        "displayName": "Deep Teal",
+        "canonical": "#005E58",
+        "tonalRamp": [
+          "oklch(15% 0.02839 187.26)",
+          "oklch(26% 0.04921 187.26)",
+          "oklch(38% 0.07192 187.26)",
+          "oklch(49% 0.07570 187.26)",
+          "oklch(61% 0.07381 187.26)",
+          "oklch(72% 0.05299 187.26)",
+          "oklch(84% 0.03028 187.26)",
+          "oklch(95% 0.00946 187.26)"
+        ]
+      },
+      "Ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#073C40",
+        "tonalRamp": [
+          "oklch(15% 0.01945 202.79)",
+          "oklch(26% 0.03371 202.79)",
+          "oklch(38% 0.04927 202.79)",
+          "oklch(49% 0.05186 202.79)",
+          "oklch(61% 0.05057 202.79)",
+          "oklch(72% 0.03631 202.79)",
+          "oklch(84% 0.02075 202.79)",
+          "oklch(95% 0.00648 202.79)"
+        ]
+      },
+      "Muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#406666",
+        "tonalRamp": [
+          "oklch(15% 0.01619 195.81)",
+          "oklch(26% 0.02806 195.81)",
+          "oklch(38% 0.04102 195.81)",
+          "oklch(49% 0.04318 195.81)",
+          "oklch(61% 0.04210 195.81)",
+          "oklch(72% 0.03022 195.81)",
+          "oklch(84% 0.01727 195.81)",
+          "oklch(95% 0.00540 195.81)"
+        ]
+      },
+      "Lagoon": {
+        "role": "neutral",
+        "displayName": "Lagoon Mist",
+        "canonical": "#E3F6F2",
+        "tonalRamp": [
+          "oklch(15% 0.00774 181.87)",
+          "oklch(26% 0.01342 181.87)",
+          "oklch(38% 0.01961 181.87)",
+          "oklch(49% 0.02065 181.87)",
+          "oklch(61% 0.02013 181.87)",
+          "oklch(72% 0.01445 181.87)",
+          "oklch(84% 0.00826 181.87)",
+          "oklch(95% 0.00258 181.87)"
+        ]
+      },
+      "Orchid": {
+        "role": "primary",
+        "displayName": "Island Orchid",
+        "canonical": "#80519A",
+        "tonalRamp": [
+          "oklch(15% 0.04569 312.50)",
+          "oklch(26% 0.07919 312.50)",
+          "oklch(38% 0.11574 312.50)",
+          "oklch(49% 0.12183 312.50)",
+          "oklch(61% 0.11878 312.50)",
+          "oklch(72% 0.08528 312.50)",
+          "oklch(84% 0.04873 312.50)",
+          "oklch(95% 0.01523 312.50)"
+        ]
+      },
+      "Lavender": {
+        "role": "primary",
+        "displayName": "Pale Lilac",
+        "canonical": "#F1E2F9",
+        "tonalRamp": [
+          "oklch(15% 0.01297 314.10)",
+          "oklch(26% 0.02248 314.10)",
+          "oklch(38% 0.03285 314.10)",
+          "oklch(49% 0.03458 314.10)",
+          "oklch(61% 0.03371 314.10)",
+          "oklch(72% 0.02420 314.10)",
+          "oklch(84% 0.01383 314.10)",
+          "oklch(95% 0.00432 314.10)"
+        ]
+      },
+      "Mint": {
+        "role": "secondary",
+        "displayName": "Sea Foam",
+        "canonical": "#D6F4ED",
+        "tonalRamp": [
+          "oklch(15% 0.01224 179.95)",
+          "oklch(26% 0.02121 179.95)",
+          "oklch(38% 0.03100 179.95)",
+          "oklch(49% 0.03263 179.95)",
+          "oklch(61% 0.03181 179.95)",
+          "oklch(72% 0.02284 179.95)",
+          "oklch(84% 0.01305 179.95)",
+          "oklch(95% 0.00408 179.95)"
+        ]
+      },
+      "PanelTint": {
+        "role": "neutral",
+        "displayName": "Panel Tint",
+        "canonical": "#FFFFFFF4",
+        "tonalRamp": [
+          "oklch(15% 0.00000 162.14)",
+          "oklch(26% 0.00000 162.14)",
+          "oklch(38% 0.00000 162.14)",
+          "oklch(49% 0.00000 162.14)",
+          "oklch(61% 0.00000 162.14)",
+          "oklch(72% 0.00000 162.14)",
+          "oklch(84% 0.00000 162.14)",
+          "oklch(95% 0.00000 162.14)"
+        ]
+      },
+      "CaptureTint": {
+        "role": "neutral",
+        "displayName": "Capture Tint",
+        "canonical": "#F0FFFCE6",
+        "tonalRamp": [
+          "oklch(15% 0.00607 182.73)",
+          "oklch(26% 0.01052 182.73)",
+          "oklch(38% 0.01538 182.73)",
+          "oklch(49% 0.01619 182.73)",
+          "oklch(61% 0.01578 182.73)",
+          "oklch(72% 0.01133 182.73)",
+          "oklch(84% 0.00647 182.73)",
+          "oklch(95% 0.00202 182.73)"
+        ]
+      },
+      "WordRest": {
+        "role": "neutral",
+        "displayName": "Word Rest",
+        "canonical": "#F5FAF9",
+        "tonalRamp": [
+          "oklch(15% 0.00204 183.03)",
+          "oklch(26% 0.00354 183.03)",
+          "oklch(38% 0.00518 183.03)",
+          "oklch(49% 0.00545 183.03)",
+          "oklch(61% 0.00531 183.03)",
+          "oklch(72% 0.00381 183.03)",
+          "oklch(84% 0.00218 183.03)",
+          "oklch(95% 0.00068 183.03)"
+        ]
+      },
+      "WordSelected": {
+        "role": "primary",
+        "displayName": "Word Selected",
+        "canonical": "#F6EDFB",
+        "tonalRamp": [
+          "oklch(15% 0.00782 313.83)",
+          "oklch(26% 0.01355 313.83)",
+          "oklch(38% 0.01981 313.83)",
+          "oklch(49% 0.02085 313.83)",
+          "oklch(61% 0.02033 313.83)",
+          "oklch(72% 0.01459 313.83)",
+          "oklch(84% 0.00834 313.83)",
+          "oklch(95% 0.00261 313.83)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "Heading": {
+        "displayName": "Heading",
+        "purpose": "Page heading"
+      },
+      "Section": {
+        "displayName": "Section",
+        "purpose": "Section heading"
+      },
+      "Body": {
+        "displayName": "Body",
+        "purpose": "Reading text and actions"
+      },
+      "Caption": {
+        "displayName": "Caption",
+        "purpose": "Supporting text"
+      },
+      "ThaiText": {
+        "displayName": "ThaiText",
+        "purpose": "Thai phrases"
+      },
+      "FocusWord": {
+        "displayName": "FocusWord",
+        "purpose": "Isolated Thai word"
+      },
+      "Pill": {
+        "displayName": "Pill",
+        "purpose": "Compact actions"
+      }
+    },
+    "shadows": [
+      {
+        "name": "Panel",
+        "value": "0 5px 12px rgba(0,94,88,.10)",
+        "purpose": "Shared borders"
+      },
+      {
+        "name": "Microphone",
+        "value": "0 5px 9px rgba(128,81,154,.38)",
+        "purpose": "Home practice shortcut"
+      }
+    ],
+    "motion": [
+      {
+        "name": "Status",
+        "value": "opacity 160ms cubic-bezier(.33,1,.68,1)",
+        "purpose": "Preview approximation of CubicOut unless Reduce Motion is enabled"
+      }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Action",
+      "refersTo": "Action",
+      "kind": "button",
+      "description": "Main action",
+      "html": "<button class=\"ds-button\">Hear</button>",
+      "css": ".ds-button{border:0;border-radius:26px;min-width:48px;min-height:48px;padding:11px 15px;background:#80519A;color:#FFFFFF;font:600 16px Manrope,sans-serif}.ds-button:hover{filter:brightness(.97)}.ds-button:focus-visible{outline:2px solid #005E58;outline-offset:2px}.ds-button:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "Secondary",
+      "refersTo": "Secondary",
+      "kind": "button",
+      "description": "Supporting action",
+      "html": "<button class=\"ds-button\">Translate</button>",
+      "css": ".ds-button{border:0;border-radius:26px;min-width:48px;min-height:48px;padding:11px 15px;background:#D6F4ED;color:#073C40;font:600 16px Manrope,sans-serif}.ds-button:hover{filter:brightness(.97)}.ds-button:focus-visible{outline:2px solid #005E58;outline-offset:2px}.ds-button:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "ReviewChoice",
+      "refersTo": "ReviewChoice",
+      "kind": "button",
+      "description": "Recall rating",
+      "html": "<button class=\"ds-button\">Again</button>",
+      "css": ".ds-button{border:0;border-radius:26px;min-width:48px;min-height:48px;padding:11px 15px;background:#F1E2F9;color:#80519A;font:600 16px Manrope,sans-serif}.ds-button:hover{filter:brightness(.97)}.ds-button:focus-visible{outline:2px solid #005E58;outline-offset:2px}.ds-button:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "Link",
+      "refersTo": "Link",
+      "kind": "button",
+      "description": "Inline action",
+      "html": "<button class=\"ds-button\">Dictate or edit</button>",
+      "css": ".ds-button{border:0;border-radius:26px;min-width:48px;min-height:48px;padding:4px 6px;background:transparent;color:#80519A;font:600 14px Manrope,sans-serif}.ds-button:hover{filter:brightness(.97)}.ds-button:focus-visible{outline:2px solid #005E58;outline-offset:2px}.ds-button:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "Pill",
+      "refersTo": "Pill",
+      "kind": "chip",
+      "description": "Quick access",
+      "html": "<button class=\"ds-button\">History</button>",
+      "css": ".ds-button{border:0;border-radius:26px;min-width:48px;min-height:48px;padding:8px 12px;background:#FFFFFF;color:#073C40;font:600 15px Manrope,sans-serif}.ds-button:hover{filter:brightness(.97)}.ds-button:focus-visible{outline:2px solid #005E58;outline-offset:2px}.ds-button:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "Panel",
+      "refersTo": "Panel",
+      "kind": "card",
+      "description": "Focus word",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-word\" lang=\"th\">ไหน</div>where</div>",
+      "css": ".ds-panel{border:1px solid #ffffffcc;border-radius:26px;padding:17px;background:#fffffff4;box-shadow:0 5px 12px rgba(0,94,88,.1);color:#073C40;font:600 16px Manrope,sans-serif}.ds-panel{text-align:center}.ds-word{font:600 48px/1.18 \"Noto Sans Thai Looped\",sans-serif;padding:4px 0}"
+    },
+    {
+      "name": "CaptureGlass",
+      "refersTo": "CaptureGlass",
+      "kind": "input",
+      "description": "Editable Home phrase",
+      "html": "<div class=\"ds-panel\"><input class=\"ds-input\" aria-label=\"English to Thai\" maxlength=\"160\" placeholder=\"Where are you going tomorrow?\"></div>",
+      "css": ".ds-panel{border:1px solid #ffffffcc;border-radius:26px;padding:17px;background:#fffffff4;box-shadow:0 5px 12px rgba(0,94,88,.1);color:#073C40;font:600 16px Manrope,sans-serif}.ds-panel{background:#f0fffce6;padding:6px 18px 14px}.ds-input{width:100%;min-height:48px;color:#073C40;border:0;background:transparent;font:18px system-ui}.ds-input::placeholder{color:#406666}.ds-input:hover{filter:brightness(.97)}.ds-input:focus-visible{outline:2px solid #005E58;outline-offset:2px}.ds-input:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "Microphone",
+      "refersTo": "Microphone",
+      "kind": "button",
+      "description": "Open practice",
+      "html": "<button class=\"ds-mic\" aria-label=\"Open practice\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\"><rect x=\"9\" y=\"2\" width=\"6\" height=\"12\" rx=\"3\"/><path d=\"M5 10v1a7 7 0 0014 0v-1M12 18v4\"/></svg></button>",
+      "css": ".ds-mic{background:#80519A;border:0;border-radius:28px;width:56px;height:56px;box-shadow:0 5px 9px rgba(128,81,154,.38)}.ds-mic:hover{filter:brightness(.97)}.ds-mic:focus-visible{outline:2px solid #005E58;outline-offset:2px}.ds-mic:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "WordTile-selected",
+      "refersTo": "WordTile-selected",
+      "kind": "chip",
+      "description": "Selected sentence word",
+      "html": "<button aria-pressed=\"true\" class=\"ds-tile\"><span lang=\"th\">ไหน</span><br>where</button>",
+      "css": ".ds-tile{background:#F6EDFB;color:#073C40;border:2px solid #80519A;border-radius:16px;padding:2px 6px 10px;font:15px system-ui}.ds-tile span{display:block;font:600 20px/48px \"Noto Sans Thai Looped\",sans-serif}.ds-tile br{display:none}.ds-tile:hover{filter:brightness(.97)}.ds-tile:focus-visible{outline:2px solid #005E58;outline-offset:2px}.ds-tile:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "TabBar",
+      "refersTo": "TabBar",
+      "kind": "nav",
+      "description": "Native tab labels and tint preview",
+      "html": "<nav class=\"ds-tabs\"><button aria-current=\"page\">Home</button><button>Explore</button><button>Speak</button><button>Learn</button><button>More</button></nav>",
+      "css": ".ds-tabs{display:flex;flex-wrap:wrap;background:white}.ds-tabs button{flex:1;min-height:44px;background:white;border:0;color:#406666;font:12px system-ui}.ds-tabs [aria-current]{color:#005E58;font-weight:700}.ds-tabs button:hover{filter:brightness(.97)}.ds-tabs button:focus-visible{outline:2px solid #005E58;outline-offset:2px}.ds-tabs button:active{filter:brightness(.9)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lagoon Field Guide",
+    "overview": "A boat on the water gives Home a sense of place. Once a learner taps ไหน, the word takes centre stage. Its marks, pronunciation and meaning belong together on a quiet surface.\n\nKeep practice warm, playful and encouraging. A rounded choice, a word the learner can hear again and a gentle invitation to retry do more than a formal classroom scorecard. Give reading surfaces a solid appearance and reserve pronounced lift for key actions.",
+    "keyCharacteristics": [
+      "White type over shaded water on Home",
+      "Generous space above and below Thai script",
+      "Orchid selection outlines and labelled pitch traces"
+    ],
+    "rules": [
+      {
+        "name": "The Whole Word Rule",
+        "body": "Keep each Thai word with its guide and meaning, even when the whole group must move to another row.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do keep the boat to the right of the Home headline as text scales.",
+      "Do let a complete word group wrap to the next row.",
+      "Do pair selection and pitch colours with a second cue."
+    ],
+    "donts": [
+      "Don't clip vowels or tone marks to align baselines.",
+      "Don't expose an unrevealed answer through VoiceOver.",
+      "Don't treat an illustrative pitch curve as a grade."
+    ]
+  }
+}
