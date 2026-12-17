@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../KhaoJai.Api/KhaoJai.Api.csproj" />
+    <ProjectReference Include="../KhaoJai.Infrastructure/KhaoJai.Infrastructure.csproj" />
+    <ProjectReference Include="../KhaoJai.Contracts/KhaoJai.Contracts.csproj" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5" PrivateAssets="all" />
+    <EmbeddedResource Include="../KhaoJai.App/*.xaml;../KhaoJai.App/Controls/*.xaml;../KhaoJai.App/Resources/Similan.xaml;../KhaoJai.App/Platforms/iOS/Info.plist;../KhaoJai.App/KhaoJai.App.csproj"
+                      LogicalName="Design/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
+

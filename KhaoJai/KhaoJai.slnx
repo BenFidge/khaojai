@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="KhaoJai.Api/KhaoJai.Api.csproj" />
+  <Project Path="KhaoJai.App/KhaoJai.App.csproj" />
+  <Project Path="KhaoJai.AppHost/KhaoJai.AppHost.csproj" />
+  <Project Path="KhaoJai.Contracts/KhaoJai.Contracts.csproj" />
+  <Project Path="KhaoJai.Core/KhaoJai.Core.csproj" />
+  <Project Path="KhaoJai.Infrastructure/KhaoJai.Infrastructure.csproj" />
+  <Project Path="KhaoJai.ServiceDefaults/KhaoJai.ServiceDefaults.csproj" />
+  <Project Path="KhaoJai.Tests/KhaoJai.Tests.csproj" />
+</Solution>
