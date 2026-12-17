@@ -1,0 +1,38 @@
+# KhaoJai Azure pilot
+
+The [Azure resource group](https://portal.azure.com/#@/resource/subscriptions/47e301cb-dc90-4895-bf1f-fb468d5be73f/resourceGroups/rg-khaojai-pilot/overview) is in Southeast Asia (Singapore), subscription KhaoJai, ID `47e301cb-dc90-4895-bf1f-fb468d5be73f`. Commands explicitly scope each Azure operation. They do not switch the machine's default subscription.
+
+The public [health endpoint](https://khaojai-api-xx3dzxv5qq4to.azurewebsites.net/api/health) returns status only. The .NET 10 isolated Function App runs on Linux Flex Consumption with 512 MB instances and no always-ready allocation. The plan, StorageV2 LRS account and Key Vault can incur charges. The regional Translator and Speech accounts use F0. There is no automatic paid fallback. No commercial database, App Insights workspace, container registry or mobile app deployment is required for this pilot.
+
+## Aspire operations
+
+From the solution root on Windows x64 use PowerShell 7, the project SDK and Azure CLI signed into the named subscription. The launcher calls the project's Aspire CLI 13.6.5 directly. The older global CLI on this machine can hang after forwarding a pipeline step. Regular F5 runs locally with Azurite. No deployment runs on build.
+
+```powershell
+pwsh -File KhaoJai.AppHost/Pilot.ps1 check
+pwsh -File KhaoJai.AppHost/Pilot.ps1 verify
+```
+
+- **check** runs Aspire's pilot-check, validates the Bicep template against Azure and packages the Functions project locally. The existing group is required.
+- **verify** checks the deployed endpoint and sends unauthenticated empty objects to all six protected routes. Expect health 200, the signed-v1 policy header and either 401 (active) or 503 (paused). It sends no learner content.
+- **code** publishes a new Release API ZIP to the existing app and verifies it. It retains existing infrastructure. Use only for an authorised release.
+- **deploy** validates, packages, applies [main.bicep](../KhaoJai.AppHost/azure/main.bicep) incrementally to rg-khaojai-pilot, uploads code and verifies it. Requires resource and role assignment permissions. Reapplying writes new secret versions and pauses the app unless an approval file is explicitly supplied. Use only for an authorised infrastructure change. The initial group and provider registrations already exist. Do not run against another subscription.
+
+The named pipeline uses the preview Aspire pipeline API and [pilot.ps1](../KhaoJai.AppHost/azure/pilot.ps1) through Azure CLI. Logs, native exit codes and packages stay in the ignored KhaoJai.AppHost/obj/azure directory. Check the individual step logs before retrying after a timeout. Azure operations may complete even if the CLI exits early.
+
+## Private pilot controls
+
+Only approved signing keys can post to sentence, audio, lessons, speech, assess or usage. Azure Functions HTTP triggers are public and authorization runs before quota storage or provider access. Requests are limited to 4 KiB except for audio (12 KiB) and assess, which accepts at most 1,300,000 JSON bytes including 0.2–30 seconds of base64-encoded mono 16 kHz PCM16. Signatures cover the route, timestamp and exact bytes. Allow 90 seconds of clock drift. Never send the private key to the operator. Pair the public fingerprint in person from More → Usage & costs when approval is required.
+
+- To enable, set the process environment variable `KHAOJAI_APPROVAL_FILE` to a local JSON file outside source control containing a map from uppercase 32-hex device IDs to integer Unix expiry seconds. The deployment script accepts 1–20 entries, each valid up to 31 days. Run check and deploy. The file replaces the entire allowlist. Renew by updating the expiry or revoke by leaving out an ID. Only approve verified devices. The public fingerprints are deployment metadata.
+- To pause immediately set the Function App setting `KHAOJAI_ENABLE=no`. Already dispatched calls may complete. For a persistent pause, unset the approval file and deploy. A code-only release preserves settings. Provider keys stay in Key Vault. Keep both services F0. KHAOJAI_REUSE_SECONDS is the lifetime offered for device storage of a validated translation, capped at 2,592,000 seconds (30 days). It applies in both directions. A nonpositive value disables new writes. It does not invalidate unexpired local copies or enable any server cache.
+- The shared pilot resets at midnight UTC on the first day of each month. The server reads monthlyBudgetMicroUsd from Bicep. The current ceiling is 10,000,000 microdollars (US$10). Only a server-side entitlement may lower that amount. Future subscription allowances require authenticated account identities and atomic per-account checks alongside this global ceiling. Device IDs alone are not subscribers.
+- Each signed sentence request reserves US$0.025 before inference. GPT-5.4 mini Global Standard uses a fixed 2026-03-17 deployment with managed identity, local keys disabled and no automatic model upgrade. The region hosts the account. Global Standard can process input outside Singapore. At US$0.75 per million input and US$4.50 per million output tokens, the 6,000 input and 4,500 completion token bounds cost at most US$0.02475. Recheck regional rates before changing the model, prompt bounds or SKU. The gateway counts cached input at full price and rounds up to a microdollar. Unreported or invalid usage keeps the full reservation, including on cancellation. No automatic paid retry.
+- The private pilot-quotas/reservations-v1.json ledger stores submission IDs, fingerprints, timestamps, counts, durations, token totals and costs. It contains no lesson text or audio. Preserve it across deployments. Production requires the existing ledger and fails closed on missing or unreadable data. Never reset it to clear an error. Conditional ETag writes commit limits and replay protection across workers. Old entries are trimmed after the month changes, keeping four minutes of replay history.
+- The shared request ceiling is 20,000 per UTC month, five per installation and 15 globally per rolling minute. Usage checks bypass reservations. Ingress allows 120 calls per minute per worker. HTTP 402 means insufficient remaining AI budget. HTTP 429 indicates a request limit. Translator and Speech remain F0 with no paid fallback. The cap applies to lesson generation through the gateway. Hosting, storage, networking, Key Vault, taxes and access outside the gateway are separate.
+- Entered sentences use the signed sentence route, with basic translation as a fallback. The optional device cache holds validated text for up to 30 days. AI syllables are labeled suggestions and never enter the verified reading inventory. The audio route synthesizes the sentence and distinct words together. Only session memory holds the resulting audio. No private sentence enters a shared lesson library.
+- For local integration, start isolated Azurite Blob Storage on localhost port 10000 with API version checks disabled, set KHAOJAI_TEST_AZURITE=yes and run dotnet test KhaoJai.Tests. The test uses a fresh container and fake providers.
+
+## Before public distribution
+
+The pilot uses installation identity, not user accounts or Apple App Attest. It cannot establish that a signed client is unmodified. A replay of a recent read-only usage request cannot spend AI allowance. Functions-level rejection does not eliminate ingress charges. For a larger audience, evaluate edge throttling with direct origin access blocked, user identity, device attestation and delivery of Azure cost alerts to an agreed recipient. No paid gateway or notification subscription has been provisioned.

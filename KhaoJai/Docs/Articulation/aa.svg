@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 254" role="img" aria-labelledby="t4">
+<title id="t4">Low and open. Open your jaw. Let the tongue rest low in the mouth and keep your lips relaxed. Keep the vowel steady.</title>
+<rect width="384" height="254" rx="20" fill="#eff9f6"/>
+<path d="M116 0 Q107 31 76 59 L47 83 Q36 100 73 105 L78 122 Q55 139 87 147 L83 165 Q104 170 101 207 L197 254 H289 L292 0Z" fill="#b9dfd6"/>
+<path d="M67 89 Q115 15 193 26 Q273 35 273 98 L269 228 H163 L81 188 V126 Q120 65 160 62 Q225 50 251 66 C224 33 148 44 104 82Z" fill="#23555b"/>
+<path d="M73 94 Q92 56 165 46 Q242 33 267 73 L271 117 C243 100 228 90 192 84 C168 78 141 98 122 110 L109 124 L93 122Z" fill="#b9dfd6"/>
+<path d="M80 84 C112 45 220 14 259 70 Q213 49 174 62 L110 87Z" fill="#468987"/>
+<path d="M97 109 Q112 101 121 108 L115 136 Q97 142 96 130Z" fill="#fffdf7"/>
+<path d="M78 121 Q101 114 122 108 C158 88 168 73 212 88 Q240 96 264 112" fill="none" stroke="#007974" stroke-width="5" stroke-linecap="round"/>
+<path d="M83 115 Q51 122 65 141 Q71 146 96 136 L96 115" fill="#e59180"/>
+<g transform="translate(0 24)"><path d="M73 158 L113 158 Q148 201 222 214 L235 269 H194 L162 239 Q68 233 78 196 L84 181Z" fill="#b9dfd6"/>
+<path d="M93 181 L96 160 Q103 156 115 162 L119 183Z" fill="#fffdf7"/>
+<path d="M94 176 Q49 179 62 158 Q70 151 96 158Z" fill="#e59180"/></g>
+<path d="M118 188 C152 176 208 161 238 177 Q250 186 248 232 L248 262 H206 L200 232 Q170 229 113 209 Q123 193 118 188Z" fill="#ef8873"/>
+<path d="M118 188 C152 176 208 161 238 177 Q250 186 248 232" fill="none" stroke="#b94d42" stroke-linecap="round" stroke-width="3"/>
+<circle cx="181" cy="174" r="12" fill="none" stroke="#ffcd59" stroke-width="3"/>
+<circle cx="181" cy="174" r="4" fill="#ffcf6b" stroke="#443931" stroke-width="1.5"/>
+<g transform="translate(334 57)"><circle r="38" fill="#fff" stroke="#bad9d6"/><ellipse rx="23" ry="22" fill="#e59180"/><ellipse rx="18" ry="14" fill="#23555b"/><text y="57" text-anchor="middle" font-family="Arial" font-size="13" fill="#215756">Lips</text></g>
+</svg>
