@@ -1,0 +1,35 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:KhaoJai.App"
+             x:Class="KhaoJai.App.MorePage" x:DataType="local:LessonViewModel" SafeAreaEdges="None">
+    <Grid SafeAreaEdges="None">
+        <local:Lagoon x:FactoryMethod="CreateIsland" />
+        <ScrollView SafeAreaEdges="All">
+            <VerticalStackLayout Style="{StaticResource PageStack}">
+                <Label Text="More" Style="{StaticResource Heading}" TextColor="White" Margin="3,28,0,36" />
+                <Border Padding="16,6">
+                    <VerticalStackLayout>
+                        <local:MenuRow Title="Settings" Icon="tune.png" ActionId="OpenSettings" Command="{Binding SettingsCommand}" />
+                        <BoxView HeightRequest="1" Color="{StaticResource Mint}" Margin="52,0,0,0" />
+                        <local:MenuRow Title="Everyday Thai" Icon="book_open.png" ActionId="OpenField" Command="{Binding FieldCommand}" />
+                        <local:MenuRow Title="Usage &amp; costs" Icon="chart_no_axes_column.png" ActionId="OpenUsage" Command="{Binding UsageCommand}" />
+                    </VerticalStackLayout>
+                </Border>
+                <Label Text="Library" Style="{StaticResource Section}" Margin="3,10,0,0" />
+                <Border Padding="16,6">
+                    <VerticalStackLayout>
+                        <local:MenuRow Title="Alphabet &amp; writing" Icon="pencil.png" ActionId="OpenAlphabet" Command="{Binding AlphabetCommand}" />
+                        <BoxView HeightRequest="1" Color="{StaticResource Mint}" Margin="52,0,0,0" />
+                        <local:MenuRow Title="Essential words" Icon="book_open.png" ActionId="OpenWords" Command="{Binding ReferenceCommand}" />
+                        <BoxView HeightRequest="1" Color="{StaticResource Mint}" Margin="52,0,0,0" />
+                        <local:MenuRow Title="History &amp; reviews" Icon="clock_face.png" Command="{Binding HistoryCommand}" />
+                        <BoxView HeightRequest="1" Color="{StaticResource Mint}" Margin="52,0,0,0" />
+                        <local:MenuRow Title="Thai language guide" Icon="guide.png" ActionId="OpenGuide" Command="{Binding GuideCommand}" />
+                    </VerticalStackLayout>
+                </Border>
+                <Label Text="Some Thai examples are still under review." Style="{StaticResource Caption}" HorizontalTextAlignment="Center" Margin="16,8" />
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>
+

@@ -1,0 +1,101 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                    x:Class="KhaoJai.App.Similan">
+    <Color x:Key="Sheet">#FFFFFF</Color>
+    <Color x:Key="LaunchNavy">#072F42</Color>
+    <Color x:Key="Sea">#005E58</Color>
+    <Color x:Key="Ink">#073C40</Color>
+    <Color x:Key="Muted">#406666</Color>
+    <Color x:Key="Lagoon">#E3F6F2</Color>
+    <Color x:Key="Orchid">#80519A</Color>
+    <Color x:Key="Lavender">#F1E2F9</Color>
+    <Color x:Key="Mint">#D6F4ED</Color>
+    <Color x:Key="PanelTint">#F4FFFFFF</Color>
+    <Color x:Key="CaptureTint">#E6F0FFFC</Color>
+
+    <Style TargetType="ContentPage" ApplyToDerivedTypes="True">
+        <Setter Property="BackgroundColor" Value="{StaticResource Lagoon}" />
+        <Setter Property="SafeAreaEdges" Value="All" />
+    </Style>
+    <Style x:Key="PageStack" TargetType="VerticalStackLayout">
+        <Setter Property="Padding" Value="17,16,17,100" />
+        <Setter Property="Spacing" Value="14" />
+    </Style>
+    <Style x:Key="Body" TargetType="Label">
+        <Setter Property="FontFamily" Value="Manrope" />
+        <Setter Property="TextColor" Value="{StaticResource Ink}" />
+        <Setter Property="FontSize" Value="16" />
+        <Setter Property="FontAutoScalingEnabled" Value="True" />
+        <Setter Property="LineBreakMode" Value="WordWrap" />
+    </Style>
+    <Style TargetType="Label" BasedOn="{StaticResource Body}" ApplyToDerivedTypes="True" />
+    <Style x:Key="Heading" TargetType="Label" BasedOn="{StaticResource Body}">
+        <Setter Property="FontSize" Value="30" />
+        <Setter Property="FontAttributes" Value="Bold" />
+        <Setter Property="SemanticProperties.HeadingLevel" Value="Level1" />
+    </Style>
+    <Style x:Key="Section" TargetType="Label" BasedOn="{StaticResource Body}">
+        <Setter Property="FontSize" Value="20" />
+        <Setter Property="SemanticProperties.HeadingLevel" Value="Level2" />
+    </Style>
+    <Style x:Key="ThaiText" TargetType="Label" BasedOn="{StaticResource Body}">
+        <Setter Property="FontFamily" Value="Thai" />
+        <Setter Property="FontSize" Value="28" />
+        <Setter Property="Padding" Value="0,4" />
+        <Setter Property="LineHeight" Value="1.18" />
+    </Style>
+    <Style x:Key="FocusWord" TargetType="Label" BasedOn="{StaticResource ThaiText}">
+        <Setter Property="FontSize" Value="48" />
+        <Setter Property="HorizontalTextAlignment" Value="Center" />
+    </Style>
+    <Style x:Key="Action" TargetType="Button">
+        <Setter Property="CornerRadius" Value="26" />
+        <Setter Property="FontSize" Value="16" />
+        <Setter Property="MinimumHeightRequest" Value="48" />
+        <Setter Property="MinimumWidthRequest" Value="48" />
+        <Setter Property="Padding" Value="15,11" />
+        <Setter Property="FontFamily" Value="Manrope" />
+        <Setter Property="FontAutoScalingEnabled" Value="True" />
+        <Setter Property="BackgroundColor" Value="{StaticResource Orchid}" />
+        <Setter Property="TextColor" Value="White" />
+        <Setter Property="LineBreakMode" Value="WordWrap" />
+    </Style>
+    <Style TargetType="Button" BasedOn="{StaticResource Action}" />
+    <Style x:Key="Secondary" TargetType="Button" BasedOn="{StaticResource Action}">
+        <Setter Property="BackgroundColor" Value="{StaticResource Mint}" />
+        <Setter Property="TextColor" Value="{StaticResource Ink}" />
+    </Style>
+    <Style x:Key="ReviewChoice" TargetType="Button" BasedOn="{StaticResource Action}">
+        <Setter Property="BackgroundColor" Value="{StaticResource Lavender}" />
+        <Setter Property="TextColor" Value="{StaticResource Orchid}" />
+    </Style>
+    <Style x:Key="Caption" TargetType="Label" BasedOn="{StaticResource Body}">
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="TextColor" Value="{StaticResource Muted}" />
+    </Style>
+    <Style x:Key="Link" TargetType="Button" BasedOn="{StaticResource Secondary}">
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="BackgroundColor" Value="Transparent" />
+        <Setter Property="TextColor" Value="{StaticResource Orchid}" />
+        <Setter Property="Padding" Value="6,4" />
+    </Style>
+    <Style x:Key="Pill" TargetType="Button" BasedOn="{StaticResource Secondary}">
+        <Setter Property="FontSize" Value="15" />
+        <Setter Property="BackgroundColor" Value="{StaticResource Sheet}" />
+        <Setter Property="Padding" Value="12,8" />
+        <Setter Property="ContentLayout" Value="Left,8" />
+    </Style>
+    <Style TargetType="Border">
+        <Setter Property="Shadow">
+            <Setter.Value>
+                <Shadow Brush="#005E58" Opacity=".10" Radius="12" Offset="0,5" />
+            </Setter.Value>
+        </Setter>
+        <Setter Property="BackgroundColor" Value="{DynamicResource Glass}" />
+        <Setter Property="Padding" Value="17" />
+        <Setter Property="StrokeThickness" Value="1" />
+        <Setter Property="Stroke" Value="#CCFFFFFF" />
+        <Setter Property="StrokeShape" Value="RoundRectangle 26" />
+    </Style>
+</ResourceDictionary>
+

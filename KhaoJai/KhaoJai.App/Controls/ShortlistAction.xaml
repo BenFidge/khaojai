@@ -1,0 +1,10 @@
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:KhaoJai.App"
+             x:Class="KhaoJai.App.ShortlistAction" x:DataType="local:LessonViewModel">
+    <VerticalStackLayout Spacing="8">
+        <Button Text="{Binding SaveLabel}" Command="{Binding ToggleCommand}" IsEnabled="{Binding Ready}"
+                Style="{StaticResource Pill}" ImageSource="save_book.png" SemanticProperties.Hint="Changes the saved example on this iPhone." />
+        <local:StatusLabel Text="{Binding StorageMessage}" />
+    </VerticalStackLayout>
+</ContentView>

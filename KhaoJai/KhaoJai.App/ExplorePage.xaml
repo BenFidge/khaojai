@@ -1,0 +1,21 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:KhaoJai.App"
+             xmlns:core="clr-namespace:KhaoJai.Core;assembly=KhaoJai.Core"
+             x:Class="KhaoJai.App.ExplorePage" x:DataType="local:LessonViewModel" >
+    <ScrollView>
+        <Grid>
+            <local:Lagoon Opacity=".25" HeightRequest="330" />
+            <VerticalStackLayout Style="{StaticResource PageStack}">
+                <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="6">
+                    <Label Text="Sentence" Style="{StaticResource Heading}" FontSize="25" VerticalOptions="Center" />
+                    <ContentView Grid.Column="1" x:Name="SentenceHeader" VerticalOptions="Center" />
+                    <Button Grid.Column="2" ImageSource="guide.png" Style="{StaticResource Pill}" SemanticProperties.Description="Reference" Command="{Binding ReferenceCommand}" />
+                </Grid>
+                <Border Padding="16,19,16,10" x:Name="SentenceCard" />
+                <Button Text="Rising tone guide  ›" Style="{StaticResource Link}" Command="{Binding NavigateCommand}" CommandParameter="speak" />
+                <local:ShortlistAction />
+            </VerticalStackLayout>
+        </Grid>
+    </ScrollView>
+</ContentPage>

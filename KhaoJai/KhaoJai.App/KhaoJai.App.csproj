@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0-ios</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseMaui>true</UseMaui>
+    <SingleProject>true</SingleProject>
+    <OutputType>Exe</OutputType>
+    <ApplicationTitle>KhaoJai</ApplicationTitle>
+    <ApplicationId>com.khaojai.app</ApplicationId>
+    <ApplicationDisplayVersion>0.1</ApplicationDisplayVersion>
+    <ApplicationVersion>1</ApplicationVersion>
+    <SupportedOSPlatformVersion>18.0</SupportedOSPlatformVersion>
+    <NativeLicenseFile Condition="'$(NativeLicenseFile)' == ''">$(LOCALAPPDATA)\KhaoJai\SyncfusionLicenseKey</NativeLicenseFile>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug' and '$(KhaoJaiDevFlow)' == 'true' and '$(RuntimeIdentifier)' == 'iossimulator-arm64'">
+    <DefineConstants>$(DefineConstants);KHAOJAI_DEVFLOW</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(Configuration)' == 'Debug' and '$(KhaoJaiDevFlow)' == 'true' and '$(RuntimeIdentifier)' == 'iossimulator-arm64'">
+    <PackageReference Include="Microsoft.Maui.DevFlow.Agent" Version="0.1.0-preview.12.26421.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../KhaoJai.Tests/Construction.cs" Link="Construction.cs" Condition="'$(Configuration)' == 'Debug'" />
+    <Compile Include="../KhaoJai.Tests/Invitation.cs" Link="Invitation.cs" Condition="'$(Configuration)' == 'Debug'" />
+    <Compile Include="../KhaoJai.Tests/SimulatedPractice.cs" Link="SimulatedPractice.cs" Condition="'$(Configuration)' == 'Debug'" />
+    <ProjectReference Include="../KhaoJai.Infrastructure/KhaoJai.Infrastructure.csproj" />
+    <ProjectReference Include="../KhaoJai.Contracts/KhaoJai.Contracts.csproj" />
+    <PackageReference Include="Microsoft.Maui.Controls" Version="11.0.10" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="Syncfusion.Maui.SignaturePad" Version="35.1.46" />
+    <PackageReference Include="Syncfusion.Maui.Charts" Version="35.1.46" />
+    <MauiIcon Include="Resources/appicon.svg" Color="#072F42" />
+    <MauiSplashScreen Include="Resources/similan.svg" Color="#072F42" BaseSize="184,230" />
+    <MauiImage Include="../Design/andaman.png" Link="Resources/Images/andaman.png" Resize="False" />
+    <MauiImage Include="Resources/Images/*.svg" BaseSize="22,22" />
+    <MauiImage Remove="Resources/Images/mouth_*.svg" Condition="'$(Configuration)' != 'Debug'" />
+    <MauiImage Update="Resources/Images/mouth_*.svg" BaseSize="384,254" />
+    <MauiImage Update="Resources/Images/first_letter.svg" BaseSize="40,40" />
+    <MauiFont Include="Resources/Fonts/*.ttf" />
+    <MauiAsset Include="../Reference/*.txt" LogicalName="Licenses/%(Filename)%(Extension)" />
+    <MauiAsset Include="../Design/*-LICENSE.txt" LogicalName="Licenses/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(NativeLicenseFile)" LogicalName="NativeLicense" Condition="Exists('$(NativeLicenseFile)')" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(WidgetProductsDir)' != ''">
+    <NativeReference Include="$(WidgetProductsDir)/libCapture.a" Condition="Exists('$(WidgetProductsDir)/libCapture.a')">
+      <Kind>Static</Kind>
+      <ForceLoad>true</ForceLoad>
+      <Frameworks>AppIntents UIKit</Frameworks>
+    </NativeReference>
+    <BundleResource Include="$(WidgetProductsDir)/Metadata.appintents/**/*" LogicalName="Metadata.appintents/%(RecursiveDir)%(Filename)%(Extension)" />
+    <AdditionalAppExtensions Include="$(WidgetProductsDir)">
+      <Name>KhaoJaiWidget</Name>
+      <BuildOutput>.</BuildOutput>
+    </AdditionalAppExtensions>
+    <AdditionalAppExtensions Include="$(WidgetProductsDir)/." Condition="Exists('$(WidgetProductsDir)/KhaoJaiShare.appex')">
+      <Name>KhaoJaiShare</Name>
+      <BuildOutput>.</BuildOutput>
+    </AdditionalAppExtensions>
+  </ItemGroup>
+</Project>
+
+
+
+

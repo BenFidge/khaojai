@@ -1,0 +1,101 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:KhaoJai.App"
+             xmlns:core="clr-namespace:KhaoJai.Core;assembly=KhaoJai.Core"
+             x:Class="KhaoJai.App.LearnPage" x:DataType="local:LessonViewModel" SafeAreaEdges="None">
+    <Grid SafeAreaEdges="None">
+        <local:Lagoon x:FactoryMethod="CreateIsland" />
+        <ScrollView SafeAreaEdges="All">
+            <VerticalStackLayout Style="{StaticResource PageStack}">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="6" Margin="3,14,0,10">
+                    <Label Text="Learn" TextColor="White" Style="{StaticResource Heading}" VerticalOptions="Center" />
+                    <Button Grid.Column="1" ImageSource="guide.png" Style="{StaticResource Pill}" SemanticProperties.Description="Thai language guide" Command="{Binding GuideCommand}" />
+                </Grid>
+                <Border>
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="Daily Thai Challenge" Style="{StaticResource Section}" FontAttributes="Bold" />
+                        <Label x:Name="DailyStatus" Style="{StaticResource Caption}" />
+                        <ProgressBar x:Name="DailyProgress" ProgressColor="{StaticResource Orchid}" BackgroundColor="#DFD2E6" />
+                        <Button x:Name="DailyStart" Text="Start challenge" AutomationId="ChallengeStart" Clicked="OpenChallenge" />
+                        <Button Text="Practise by topic ▾" Style="{StaticResource Link}" AutomationId="ChallengeTopic" Clicked="OpenChallenge" />
+                    </VerticalStackLayout>
+                </Border>
+                <Grid>
+                    <Border InputTransparent="True" AutomationProperties.ExcludedWithChildren="True">
+                        <Border.Background>
+                            <LinearGradientBrush EndPoint="1,1">
+                                <GradientStop Color="#FFFFFF" Offset="0" />
+                                <GradientStop Color="#F1E2F9" Offset="1" />
+                            </LinearGradientBrush>
+                        </Border.Background>
+                        <VerticalStackLayout Spacing="10">
+                            <Grid ColumnDefinitions="*,Auto">
+                                <Label Text="How Thai works" Style="{StaticResource Section}" FontAttributes="Bold" />
+                                <Image Grid.Column="1" Source="open_next.png" WidthRequest="18" />
+                            </Grid>
+                            <Label x:Name="NextTopic" />
+                            <ProgressBar x:Name="CourseProgress" ProgressColor="{StaticResource Orchid}" BackgroundColor="#DFD2E6" />
+                            <Label x:Name="CourseStatus" Style="{StaticResource Caption}" />
+                        </VerticalStackLayout>
+                    </Border>
+                    <Button x:Name="CourseButton" AutomationId="OpenFoundations" BackgroundColor="Transparent" SemanticProperties.Description="How Thai works" Command="{Binding FoundationsCommand}" />
+                </Grid>
+                <local:SnippetCard x:Name="SnippetsPanel" />
+                <Label Text="Study by topic" Style="{StaticResource Section}" Margin="3,3,0,0" />
+                <Border Padding="16,4">
+                    <VerticalStackLayout>
+                        <local:MenuRow Title="Alphabet &amp; writing" Icon="pencil.png" ActionId="LearnAlphabet" Command="{Binding AlphabetCommand}" />
+                        <BoxView HeightRequest="1" Color="{StaticResource Mint}" Margin="52,0,0,0" />
+                        <local:MenuRow Title="Sounds &amp; vowels" Icon="audio_lines.png" ActionId="LearnSounds" Command="{Binding SoundsCommand}" />
+                        <BoxView HeightRequest="1" Color="{StaticResource Mint}" Margin="52,0,0,0" />
+                        <local:MenuRow Title="Tones &amp; rules" Icon="rise.png" ActionId="LearnTones" Command="{Binding TonesCommand}" />
+                        <BoxView HeightRequest="1" Color="{StaticResource Mint}" Margin="52,0,0,0" />
+                        <local:MenuRow Title="Grammar" Icon="guide.png" ActionId="LearnGrammar" Command="{Binding GrammarCommand}" />
+                        <BoxView HeightRequest="1" Color="{StaticResource Mint}" Margin="52,0,0,0" />
+                        <local:MenuRow Title="Essential words" Icon="book_open.png" ActionId="LearnWords" Command="{Binding ReferenceCommand}" />
+                    </VerticalStackLayout>
+                </Border>
+                <Label Text="Your practice" Style="{StaticResource Section}" Margin="3,4,0,0" />
+                <Button Text="Daily practice · 5 min" AutomationId="DailyPractice" Style="{StaticResource Pill}" ImageSource="clock_face.png" Command="{Binding DailyPracticeCommand}" />
+                <Button Text="Word revision" AutomationId="WordRevision" Style="{StaticResource Pill}" ImageSource="audio_lines.png" Command="{Binding RevisionCommand}" />
+                <Button Text="History &amp; due reviews" Style="{StaticResource Pill}" ImageSource="clock_face.png" Command="{Binding HistoryCommand}" />
+                <Border>
+                    <VerticalStackLayout Spacing="14">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="Tone recall" Style="{StaticResource Section}" />
+                            <Label Grid.Column="1" Text="{Binding Position}" Style="{StaticResource Caption}" VerticalOptions="Center" />
+                        </Grid>
+                        <ProgressBar Progress="{Binding Progress}" ProgressColor="{StaticResource Sea}" BackgroundColor="{StaticResource Mint}" />
+                        <VerticalStackLayout Spacing="6" Margin="0,6">
+                            <Label Text="{Binding Prompt}" FontSize="21" FontAttributes="Bold" HorizontalTextAlignment="Center" />
+                            <Label Text="Which tone would you use?" Style="{StaticResource Caption}" HorizontalTextAlignment="Center" />
+                        </VerticalStackLayout>
+                        <FlexLayout Wrap="Wrap" JustifyContent="Center" BindableLayout.ItemsSource="{Binding Choices}">
+                            <BindableLayout.ItemTemplate>
+                                <DataTemplate x:DataType="x:String">
+                                    <Button Style="{StaticResource ReviewChoice}" Text="{Binding .}" Margin="3" Padding="16,6" MinimumWidthRequest="82"
+                                            Command="{Binding AnswerCommand, Source={RelativeSource AncestorType={x:Type local:LessonViewModel}}, x:DataType=local:LessonViewModel}"
+                                            CommandParameter="{Binding .}" />
+                                </DataTemplate>
+                            </BindableLayout.ItemTemplate>
+                        </FlexLayout>
+                        <local:StatusLabel Text="{Binding Feedback}" TextColor="{StaticResource Orchid}" HorizontalTextAlignment="Center" />
+                        <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                            <Button Text="Spelling rule" Style="{StaticResource Link}" Command="{Binding RevealCommand}" />
+                            <Button Grid.Column="1" Text="Next word  ›" Command="{Binding NextCommand}" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+                <local:ToneCard />
+                <Label Text="Study shortlist" Style="{StaticResource Section}" Margin="3,4,0,0" />
+                <Border>
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="{x:Static core:Lesson.English}" />
+                        <Label Text="Saved on this iPhone" IsVisible="{Binding Saved}" Style="{StaticResource Caption}" />
+                        <local:ShortlistAction />
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

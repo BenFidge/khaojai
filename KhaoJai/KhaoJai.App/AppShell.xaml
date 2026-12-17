@@ -1,0 +1,19 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:KhaoJai.App" x:Class="KhaoJai.App.AppShell"
+       FlyoutBehavior="Disabled" Shell.NavBarIsVisible="False"
+       Shell.TabBarBackgroundColor="White" Shell.TabBarForegroundColor="{StaticResource Sea}"
+       Shell.TabBarTitleColor="{StaticResource Sea}" Shell.TabBarUnselectedColor="{StaticResource Muted}">
+    <TabBar>
+        <ShellContent Title="Home" Route="home" Icon="house.png"
+                      ContentTemplate="{DataTemplate local:HomePage}" />
+        <ShellContent Title="Explore" Route="explore" Icon="book_open.png"
+                      ContentTemplate="{DataTemplate local:ExplorePage}" />
+        <ShellContent Title="Speak" Route="speak" Icon="audio_lines.png"
+                      ContentTemplate="{DataTemplate local:SpeakPage}" />
+        <ShellContent Title="Learn" Route="learn" Icon="chart_no_axes_column.png"
+                      ContentTemplate="{DataTemplate local:LearnPage}" />
+        <ShellContent Title="More" Route="more" Icon="more_dots.png"
+                      ContentTemplate="{DataTemplate local:MorePage}" />
+    </TabBar>
+</Shell>

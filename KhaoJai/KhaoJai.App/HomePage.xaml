@@ -1,0 +1,61 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:KhaoJai.App"
+             xmlns:core="clr-namespace:KhaoJai.Core;assembly=KhaoJai.Core"
+             x:Class="KhaoJai.App.HomePage" x:DataType="local:LessonViewModel" >
+    <ScrollView>
+        <Grid>
+            <local:Lagoon x:Name="Backdrop" Hero="True" />
+            <VerticalStackLayout Style="{StaticResource PageStack}">
+                <VerticalStackLayout Spacing="25" SizeChanged="OnHeadingSized">
+                    <Grid ColumnDefinitions="40,*,Auto" ColumnSpacing="8">
+                        <Image Source="first_letter.png" WidthRequest="40" HeightRequest="40" AutomationProperties.IsInAccessibleTree="False" />
+                        <Label Grid.Column="1" Text="KhaoJai" VerticalOptions="Center" FontAttributes="Bold" FontSize="23" TextColor="White" />
+                        <Button Grid.Column="2" AutomationId="ReplayTour" ImageSource="tour.png" Style="{StaticResource Pill}" SemanticProperties.Description="Replay first steps" Clicked="Replay" />
+                    </Grid>
+                    <Label Text="What would you&#10;like to say?" Style="{StaticResource Heading}" TextColor="White" />
+                </VerticalStackLayout>
+                <Border BackgroundColor="{DynamicResource CaptureGlass}" Padding="18,6,18,14">
+                    <VerticalStackLayout Spacing="4">
+                        <Button AutomationId="SwitchInput" Text="{Binding Direction}" Style="{StaticResource Link}" TextColor="{StaticResource Ink}" FontFamily="{x:Null}"
+                                ImageSource="swap.png" ContentLayout="Right,10" HorizontalOptions="Start" Padding="0" Command="{Binding SwapCommand}"
+                                SemanticProperties.Hint="Switch input language" />
+                        <Entry AutomationId="HomeInput" Text="{Binding Input}" Placeholder="{Binding Hint}" TextColor="{StaticResource Ink}"
+                               SemanticProperties.Hint="{Binding Direction}" MinimumHeightRequest="48" HandlerChanged="StyleEntry"
+                               PlaceholderColor="{StaticResource Muted}" FontSize="18" MaxLength="160"
+                               IsSpellCheckEnabled="False" IsTextPredictionEnabled="False" ClearButtonVisibility="WhileEditing"
+                               ReturnType="Go" ReturnCommand="{Binding LookupCommand}" />
+                        <local:StatusLabel Text="{Binding Message}" />
+                        <Label x:Name="LessonNotice" Style="{StaticResource Caption}" />
+                        <Button Text="Dictate or edit" AutomationId="Dictate" Style="{StaticResource Link}"
+                                SemanticProperties.Hint="Check speech on this device or type instead" Command="{Binding DictateCommand}" />
+                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="9">
+                            <Button ImageSource="guide.png" Style="{StaticResource Secondary}" HorizontalOptions="Start" VerticalOptions="Center" Padding="10"
+                                    SemanticProperties.Description="Reference" Command="{Binding ReferenceCommand}" />
+                            <Button Grid.Column="2" AutomationId="OpenPractice" ImageSource="mic_white.png" WidthRequest="56" HeightRequest="56" CornerRadius="28"
+                                    SemanticProperties.Description="Listen, record or translate" SemanticProperties.Hint="Opens practice without recording" Command="{Binding PracticeCommand}">
+                                <Button.Shadow><Shadow Brush="#80519A" Offset="0,5" Radius="9" Opacity=".38" /></Button.Shadow>
+                            </Button>
+                            <Button Grid.Column="1" AutomationId="CheckOffline" Text="Translate" ImageSource="arrow_go.png" ContentLayout="Right,8" Style="{StaticResource Secondary}" Padding="8" VerticalOptions="Center"
+                                    SemanticProperties.Description="Translate" SemanticProperties.Hint="Leave blank to explore the example" Command="{Binding LookupCommand}" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                    <Button Text="Sample lesson" ImageSource="pulse.png" Style="{StaticResource Pill}" Command="{Binding PracticeCommand}" CommandParameter="public" />
+                    <Button Grid.Column="1" AutomationId="OpenHistory" Text="History" ImageSource="clock_face.png" Style="{StaticResource Pill}" Command="{Binding HistoryCommand}" />
+                </Grid>
+                <Label Text="For you" Style="{StaticResource Section}" Margin="3,4,0,0" />
+                <local:ToneCard />
+                <Grid ColumnDefinitions="*,Auto">
+                    <VerticalStackLayout Spacing="3" Margin="3,0">
+                        <Label Text="{x:Static core:Lesson.Thai}" FontFamily="Thai" FontSize="21" />
+                        <Label Text="{x:Static core:Lesson.English}" Style="{StaticResource Caption}" />
+                    </VerticalStackLayout>
+                    <Button Grid.Column="1" Text="Explore  ›" Style="{StaticResource Link}" Command="{Binding NavigateCommand}" CommandParameter="explore" />
+                </Grid>
+                <Label Text="You choose when to share text or audio." Style="{StaticResource Caption}" />
+            </VerticalStackLayout>
+        </Grid>
+    </ScrollView>
+</ContentPage>

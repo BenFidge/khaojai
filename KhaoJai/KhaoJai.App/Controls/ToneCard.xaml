@@ -1,0 +1,26 @@
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:KhaoJai.App"
+             x:Class="KhaoJai.App.ToneCard" x:DataType="local:LessonViewModel">
+    <Grid>
+        <Border Padding="16,13" InputTransparent="True" AutomationProperties.ExcludedWithChildren="True">
+            <Border.Background>
+                <LinearGradientBrush EndPoint="1,0">
+                    <GradientStop Color="#FFFEFC" Offset="0" />
+                    <GradientStop Color="#F1E2F9" Offset="1" />
+                </LinearGradientBrush>
+            </Border.Background>
+            <Grid ColumnDefinitions="46,*,Auto" ColumnSpacing="13">
+                <Border Padding="10" BackgroundColor="{StaticResource Lavender}" StrokeShape="RoundRectangle 15" VerticalOptions="Center">
+                    <Image Source="pulse.png" HeightRequest="24" />
+                </Border>
+                <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" Spacing="2">
+                    <Label Text="Practise the rising tone" FontAttributes="Bold" />
+                    <Label Text="ไหน  ·  nǎi  ·  where" FontFamily="{x:Null}" Style="{StaticResource Caption}" />
+                </VerticalStackLayout>
+                <Label Grid.Column="2" Text="›" FontSize="23" VerticalOptions="Center" />
+            </Grid>
+        </Border>
+        <Button BackgroundColor="Transparent" SemanticProperties.Description="Practise the rising tone, where" Command="{Binding NavigateCommand}" CommandParameter="speak" />
+    </Grid>
+</ContentView>

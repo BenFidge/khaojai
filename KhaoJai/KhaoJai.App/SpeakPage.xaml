@@ -1,0 +1,58 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:KhaoJai.App"
+             xmlns:core="clr-namespace:KhaoJai.Core;assembly=KhaoJai.Core"
+             x:Class="KhaoJai.App.SpeakPage" x:DataType="local:LessonViewModel" xmlns:chart="clr-namespace:Syncfusion.Maui.Charts;assembly=Syncfusion.Maui.Charts">
+    <ScrollView>
+        <Grid>
+            <local:Lagoon Opacity=".25" HeightRequest="330" />
+            <VerticalStackLayout Style="{StaticResource PageStack}">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="6">
+                    <Label Text="Pronunciation" Style="{StaticResource Heading}" FontSize="25" VerticalOptions="Center" />
+                    <Button Grid.Column="1" ImageSource="guide.png" Style="{StaticResource Pill}" SemanticProperties.Description="Reference" Command="{Binding ReferenceCommand}" />
+                </Grid>
+                <VerticalStackLayout Spacing="0">
+                    <Label Text="ไหน" Style="{StaticResource FocusWord}" />
+                    <Label FontFamily="{x:Null}" Text="nǎi   ·   where   ·   Rising tone" TextColor="{StaticResource Orchid}" HorizontalTextAlignment="Center" />
+                </VerticalStackLayout>
+                <Border>
+                    <VerticalStackLayout Spacing="10">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="Pitch guide" Style="{StaticResource Section}" />
+                            <Label Grid.Column="1" Text="Example" Style="{StaticResource Caption}" VerticalOptions="Center" />
+                        </Grid>
+                        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                            <Grid RowDefinitions="*,*,*">
+                                <Label Text="High" Style="{StaticResource Caption}" />
+                                <Label Grid.Row="1" Text="Mid" Style="{StaticResource Caption}" VerticalOptions="Center" />
+                                <Label Grid.Row="2" Text="Low" Style="{StaticResource Caption}" VerticalOptions="End" />
+                            </Grid>
+                            <chart:SfCartesianChart Grid.Column="1" HeightRequest="150" SemanticProperties.Description="Pitch dips gently, then rises above its starting point.">
+                                <chart:SfCartesianChart.XAxes>
+                                    <chart:NumericalAxis IsVisible="False" ShowMajorGridLines="False" />
+                                </chart:SfCartesianChart.XAxes>
+                                <chart:SfCartesianChart.YAxes>
+                                    <chart:NumericalAxis Minimum="0" Maximum="100" Interval="50" IsVisible="False" />
+                                </chart:SfCartesianChart.YAxes>
+                                <chart:SplineSeries ItemsSource="{Binding Illustration}" XBindingPath="Time" YBindingPath="Height"
+                                                    Fill="{StaticResource Sea}" StrokeWidth="4" />
+                            </chart:SfCartesianChart>
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+                <Border>
+                    <VerticalStackLayout Spacing="6">
+                        <HorizontalStackLayout Spacing="9">
+                            <Image Source="rise.png" />
+                            <Label Text="Lift the ending" FontAttributes="Bold" />
+                        </HorizontalStackLayout>
+                        <Label Text="Let your voice dip gently, then finish higher than you started." />
+                    </VerticalStackLayout>
+                </Border>
+                <Button Text="Listen &amp; record" ImageSource="mic_white.png" ContentLayout="Left,10" Command="{Binding PracticeCommand}" CommandParameter="sample" />
+                <Button Text="Sounds &amp; vowels" Style="{StaticResource Link}" Command="{Binding SoundsCommand}" />
+                <Button Text="Test my tone recall  ›" Style="{StaticResource Link}" Command="{Binding NavigateCommand}" CommandParameter="learn" />
+            </VerticalStackLayout>
+        </Grid>
+    </ScrollView>
+</ContentPage>
