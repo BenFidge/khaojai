@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KhaoJai · Launch concepts</title>
+<style>
+@font-face{font-family:Manrope;src:url(../../KhaoJai.App/Resources/Fonts/Manrope.ttf)}
+*{box-sizing:border-box}body{margin:0;color:#073c40;background:#eff8f5;font:16px Manrope,sans-serif}
+main{max-width:1160px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);padding:34px 15px;gap:14px}
+section{display:flex;flex-direction:column;align-items:center;gap:24px}
+.app{border-radius:23%;box-shadow:0 10px 24px #00343428}
+.sm{width:46px;vertical-align:bottom;box-shadow:0 5px 10px #00343424}
+div{display:flex;gap:14px;align-items:flex-end}
+.phone{width:94%;max-width:236px;aspect-ratio:390/844;display:grid;place-items:center;border-radius:13% / 6%;box-shadow:0 9px 16px #06433e1a;position:relative}
+.phone:before,.phone:after{position:absolute;content:"";background:#001019;border-radius:22px;top:2%;width:30%;height:4%}
+.phone:after{top:auto;bottom:1.2%;width:33%;height:.65%;background:#fff}
+.phone img{width:47%}h2{font-size:19px;margin:0;letter-spacing:-.5px}span{color:#80519a;padding-right:8px}
+@media(max-width:890px){main{grid-template-columns:repeat(2,1fr);row-gap:40px}.app{max-width:58%}div{justify-content:center}h2{font-size:15px}}
+</style>
+<main>
+<section>
+<h2><span>A</span> Similan Sunrise</h2>
+<div><img class="app" width="152" src="sunrise.svg" alt="Similan Sunrise"><img class="app sm" src="sunrise.svg" alt=""></div>
+<div class="phone" style="background:#005E58"><img src="sunrise-splash.svg" alt="KhaoJai launch screen"></div>
+</section>
+<section>
+<h2><span>B</span> Orchid Bloom</h2>
+<div><img class="app" width="152" src="b.svg" alt="Orchid Bloom"><img class="app sm" src="b.svg" alt=""></div>
+<div class="phone" style="background:#482961"><img src="b-splash.svg" alt="KhaoJai launch screen"></div>
+</section>
+<section>
+<h2><span>C</span> First Letter</h2>
+<div><img class="app" width="152" src="c.svg" alt="First Letter"><img class="app sm" src="c.svg" alt=""></div>
+<div class="phone" style="background:#072F42"><img src="c-splash.svg" alt="KhaoJai launch screen"></div>
+</section>
+<section>
+<h2><span>D</span> Tidal Voice</h2>
+<div><img class="app" width="152" src="d.svg" alt="Tidal Voice"><img class="app sm" src="d.svg" alt=""></div>
+<div class="phone" style="background:#00736C"><img src="d-splash.svg" alt="KhaoJai launch screen"></div>
+</section>
+</main></html>

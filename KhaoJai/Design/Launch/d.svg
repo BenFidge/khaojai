@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs><linearGradient id="deep" x1=".2" y1="0" x2=".75" y2="1"><stop stop-color="#10CDB6"/><stop offset="1" stop-color="#005664"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#deep)"/>
+<defs><linearGradient id="talk" x1="0" y1="0" x2=".45" y2="1"><stop stop-color="#FFF"/><stop offset="1" stop-color="#BBFFF0"/></linearGradient></defs>
+<path fill="url(#talk)" fill-rule="evenodd" d="M512 146C298 146 143 279 143 460C143 565 204 662 302 718L258 845Q247 884 287 866L473 774C710 793 881 647 881 460C881 279 726 146 512 146Z
+M270 478Q262 499 279 513Q297 530 320 510C461 375 607 649 754 423Q770 394 751 378Q731 361 706 381C572 509 415 241 270 478Z"/></svg>

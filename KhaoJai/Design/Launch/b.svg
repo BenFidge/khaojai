@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs><linearGradient id="deep" x1=".2" y1="0" x2=".75" y2="1"><stop stop-color="#9551A5"/><stop offset="1" stop-color="#352054"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#deep)"/>
+<defs>
+<linearGradient id="petal" x2="0" y2="1"><stop stop-color="#FFF6FF"/><stop offset="1" stop-color="#D289FA"/></linearGradient>
+<linearGradient id="side" x2=".4" y2="1"><stop stop-color="#FFB6D7"/><stop offset="1" stop-color="#A95DD1"/></linearGradient>
+<linearGradient id="leaf" x2=".8" y2="1"><stop stop-color="#ABFFF3"/><stop offset="1" stop-color="#26B9C7"/></linearGradient>
+</defs>
+<path fill="url(#side)" d="M512 711C331 662 222 535 247 270C436 316 528 468 512 711ZM512 711C693 662 802 535 777 270C588 316 496 468 512 711Z"/>
+<path fill="url(#petal)" d="M512 684C383 544 339 367 512 149C685 367 641 544 512 684Z"/>
+<path fill="#FFFFFF" opacity=".46" d="M512 149C339 367 383 544 512 684C471 505 487 333 512 149Z"/>
+<path fill="url(#leaf)" d="M473 736C269 757 152 617 119 451Q395 469 473 736ZM551 736C755 757 872 617 905 451Q629 469 551 736Z"/>
+<path fill="#F9EDFF" d="M248 815C386 690 596 851 825 737C664 911 452 750 248 815Z"/></svg>

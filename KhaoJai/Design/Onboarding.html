@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KhaoJai · Three ways to start</title>
+<style>
+@font-face{font-family:Manrope;src:url(../KhaoJai.App/Resources/Fonts/Manrope.ttf)}
+@font-face{font-family:Thai;src:url(../KhaoJai.App/Resources/Fonts/Thai.ttf)}
+*{box-sizing:border-box}body{margin:0;background:#e9eeef;color:#072f42;font:16px Manrope,Thai,sans-serif}button{font:inherit;border:none;background:none;color:inherit;cursor:pointer;min-height:44px;padding:0}
+button:hover{filter:brightness(.92);text-decoration:underline}button:focus-visible{outline:3px solid #f6aa35;outline-offset:2px}
+main{display:flex;justify-content:center;flex-wrap:wrap;gap:26px;padding:28px 8px}article{width:min(354px,100%)}h2{font-size:19px;letter-spacing:-.6px;margin:0 0 15px;text-align:center}h2 span{color:#80519a;margin-right:8px}
+section{height:737px;position:relative;border-radius:42px;overflow:auto;scrollbar-width:none;box-shadow:0 14px 25px #08333b18}
+.screen{min-height:100%;display:flex;flex-direction:column;padding:24px 23px 33px}
+nav{display:flex;align-items:center;gap:6px;font-size:19px;letter-spacing:-.5px}nav img{width:40px}nav button{font-size:14px;margin-left:auto;padding:0 5px}
+h1{font-size:32px;line-height:1.13;letter-spacing:-1.3px;margin:13px 0;font-weight:600}p{line-height:1.52;margin:0;font-size:15px}
+footer{margin-top:auto;text-align:center;padding-top:22px}
+.cta{background:#80519a;color:white;width:100%;min-height:54px;border-radius:40px}
+.dots{display:flex;justify-content:center;gap:6px;margin-bottom:20px}i{width:7px;height:7px;background:currentColor;opacity:.25;border-radius:10px}i.here{width:23px;opacity:1}
+small{letter-spacing:1.7px;font-size:11px;text-transform:uppercase}
+.a{background:#e3f6f2}.a .screen{background:linear-gradient(#002e3cd9,#003536ac 32%,#e3f6f2 62%),url(andaman.png) left top -488px / 202% 968px no-repeat}
+.a header,.a nav{color:white}.a header{margin:38px 0 64px}.a h1{font-size:36px}.a header p{max-width:250px}
+.card{border-radius:27px;background:white;padding:23px 17px;box-shadow:0 9px 25px #005e5814}
+.a .card small{color:#006d69}.words{display:flex;gap:4px;margin:14px 0 10px;flex-wrap:wrap}
+.words button{font:21px Thai;padding:1px 7px;border-radius:11px;background:#e3f6f2;min-height:51px}
+.words [aria-pressed=true]{background:#f1e2f9;box-shadow:inset 0 0 0 1.5px #80519a;color:#633681}
+.note{margin-top:17px;border-top:1px solid #dcebe7;padding-top:14px;color:#406666;font-size:14px}.note strong{color:#80519a}
+.b{background:radial-gradient(ellipse at 20% 38%,#095a68,transparent 64%),#072f42;color:#fff8df}
+.b header{margin-top:36px;text-align:center}.b small,.b p{color:#aff3e8}.b h1{font-size:33px;margin:14px 0}
+.b .cta{background:#56f3d4;color:#072f42}.b .screen{text-align:center}
+.tone{margin:24px -23px 4px;position:relative}.tone svg{display:block;width:100%}.tone b{display:block;font:70px/1.3 Thai}
+.tone span{color:#aef9ed;font-size:18px}.b aside{font-size:17px;margin-top:16px}.choices{display:flex;gap:8px;margin-top:15px}.choices button{border:1px solid #719da5;flex:1;border-radius:24px;font-size:14px}.choices .pick{background:#ffca65;color:#072f42;border-color:#ffca65}
+.b .response{margin:14px 0 0;font-size:14px}.b .cta:disabled{opacity:.6;cursor:default}
+.c{background:linear-gradient(156deg,#f6fcfa 19%,#d5f5ef 72%,#d1e8f3)}
+.c nav img{border-radius:10px;width:35px;margin-right:4px}.c header{margin:46px 0 24px}.c p{color:#406666}.c h1{font-size:33px}
+.goal{display:flex;align-items:center;gap:13px;background:#ffffffdf;padding:17px 14px;border-radius:23px;text-align:left;margin:0 0 11px;width:100%;box-shadow:0 4px 16px #072f4206;min-height:84px}
+.goal img{padding:9px;width:46px;background:#d6f4ed;border-radius:16px}.goal:nth-child(2) img{background:#f1e2f9}.goal:nth-child(3) img{background:#fff0d2}
+.goal em{font-size:13px;font-style:normal;display:block;color:#406666;margin-top:3px}
+.goal[aria-pressed=true]{box-shadow:inset 0 0 0 2px #00685e}.goal:after{content:"";width:17px;height:17px;border:1px solid #8ab3ac;border-radius:50%;margin-left:auto}.goal[aria-pressed=true]:after{background:#00685e;box-shadow:inset 0 0 0 3px white;border-color:#00685e}
+.c .cta{background:#005e58}.c footer p{font-size:13px;margin-bottom:18px}
+.summary{margin:auto 0;text-align:center}.summary img{width:90px;border-radius:24px}.summary p{margin:18px 5px}.summary h1{margin:24px 0}
+.restart{display:block;margin:10px auto;color:#406666;font-size:14px}
+@media(max-width:380px){.screen{padding:20px 16px 28px}.tone{margin-inline:-16px}.words button{font-size:18px}.goal{gap:9px}.goal em{font-size:12px}}
+</style>
+<main></main>
+<script>
+const root=document.querySelector('main')
+const path='../KhaoJai.App/Resources/'
+const mark=path+'Images/first_letter.svg'
+const words=['พรุ่งนี้','ไป','ไหน','ครับ']
+const explain=['Tomorrow · sets the time','Go · the action','Where · listen for the rising tone','A polite ending often used by men']
+const goals=[['Speak with confidence','Listen and record yourself','audio_lines','Speak','Play the Thai example, then record yourself when you’re ready. Replay your voice privately and discard it when you finish.'],['Read Thai signs','Explore words and spelling','book_open','Reference','Search for a word in Thai or English. Open a sentence and tap a word to explore how its spelling shapes its sound.'],['Remember more','Build a daily review habit','chart_no_axes_column','Learn','Save a useful pair to your private history. Approve it for review and rate your recall to schedule the next practice.']]
+const chart=`<svg viewBox="0 0 354 94" aria-label="Pitch dips gently, then rises" role="img">
+<defs><linearGradient id="glow" x2="0" y2="1"><stop stop-color="#58fcd2" stop-opacity=".36"/><stop offset="1" stop-color="#58fcd2" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 32C73 31 107 76 180 64S295 17 361 7V94H0Z" fill="url(#glow)"/>
+<path d="M0 32C73 31 107 76 180 64S295 17 361 7" stroke="#56F3D4" stroke-width="4" fill="none"/>
+<circle cx="250" cy="41" r="7" fill="#ffca65"/><circle cx="250" cy="41" r="13" fill="none" stroke="#ffca65" opacity=".6"/></svg>`
+function flow(letter,title){
+ const el=document.createElement('article')
+ el.innerHTML=`<h2><span>${letter}</span>${title}</h2><section class="${letter.toLowerCase()}"></section><button class="restart">Restart preview</button>`
+ root.append(el)
+ const view=el.querySelector('section')
+ let step=0,word=2,grade=-1,goal=0
+ const end=letter==='C'?2:3
+ el.querySelector('.restart').onclick=()=>{step=goal=0;word=2;grade=-1;draw()}
+ function draw(){
+ let body,cta='Continue',target='Home',hint=''
+ if(letter==='A'){
+ const headings=['Start with a real question.','Hear the rising tone.','Make it stick.']
+ const desc=['Tap a Thai word to discover its meaning.','Follow the pitch of ไหน as it dips and rises.','Choose which phrases to revisit. Your history stays on this iPhone.']
+ body=`<header><h1>${headings[step]}</h1><p>${desc[step]}</p></header>`
+ if(step===0)body+=`<div class="card"><small>Explore · Offline</small><div class="words">${words.map((w,i)=>`<button data-word="${i}" lang="th" aria-pressed="${word===i}">${w}</button>`).join('')}</div><p>Where are you going tomorrow?</p><p class="note" aria-live="polite">${explain[word]}</p></div>`
+ if(step===1)body+=`<div class="card"><small>Speak · nǎi</small>${chart.replaceAll('glow','day').replaceAll('#56F3D4','#005e58')}<p>Listen to the example in Speak. Record yourself only when you’re ready.</p></div>`
+ if(step===2){body+=`<div class="card"><small>Learn · Recall</small><h1>Where?</h1><p>Try the word from memory before revealing the answer. Rate your recall to set your next review.</p></div>`;cta='Explore the sentence';target='Explore'}
+ }else if(letter==='B'){
+ if(step===0){body=`<header><small>Try your first tone</small><h1>Can you spot<br>the pitch?</h1></header><div class="tone"><b lang="th">ไหน</b><span>nǎi · where</span>${chart}</div><aside>How does the pitch finish?</aside><div class="choices">${['Falling','Level','Rising'].map((v,i)=>`<button data-grade="${i}" class="${i===grade?'pick':''}">${v}</button>`).join('')}</div><p class="response" aria-live="polite">${grade<0?'':grade===2?'Exactly. ไหน has a rising tone.':'Follow the last upward sweep. Try again.'}</p>`;cta=grade===2?'See the spelling rule':'Show me why'}
+ if(step===1)body=`<div class="summary"><small>Explore · Spelling</small><div class="tone"><b lang="th"><span style="font-size:inherit;color:#ffca65">ห</span>น</b></div><h1>One silent letter<br>changes the tone.</h1><p>In ไหน, ห is silent. It makes น follow high-class tone rules, giving this word its rising tone.</p></div>`
+ if(step===2){body=`<div class="summary"><small>Learn · Tone recall</small><h1>What tone goes<br>with “where”?</h1><p>In Learn, you’ll see the meaning first. Try to recall the tone before looking at the Thai spelling.</p></div>`;cta='Try tone recall';target='Learn'}
+ }else{
+ let g=goals[goal]
+ if(step===0){body=`<header><h1>What brings you<br>to Thai?</h1><p>Pick a place to start. You can explore everything later.</p></header><div>${goals.map(([name,sub,image],i)=>`<button class="goal" data-goal="${i}" aria-pressed="${goal===i}"><img alt="" src="${path}Images/${image}.svg"><span>${name}<em>${sub}</em></span></button>`).join('')}</div>`;hint='<p>No account needed to start.</p>';cta='Start with '+g[3]}
+ if(step===1){body=`<div class="summary"><img src="${path}Images/${g[2]}.svg" alt=""><h1>${g[0]}</h1><p>${g[4]}</p></div>`;target=g[3];cta='Open '+target}
+ }
+ if(step===end){body=`<div class="summary"><img src="${path}appicon.svg" alt=""><h1>${destination}</h1><p>End of preview. The app would open ${destination} here.</p></div>`;cta='Replay'}
+ view.innerHTML=`<div class="screen"><nav><img src="${letter==='C'?path+'appicon.svg':mark}" alt="">KhaoJai<button>${step===end?'':step?'Back':'Skip'}</button></nav>${body}<footer>${hint}${step<end&&letter!=='C'?'<div class="dots">'+[0,1,2].map(i=>'<i class="'+(step===i?'here':'')+'"></i>').join('')+'</div>':''}<button class="cta">${cta}</button></footer></div>`
+ view.querySelector('nav button').onclick=()=>{if(step)step--;else{step=end;destination='Home'}draw()}
+ view.querySelector('.cta').onclick=()=>{destination=target;if(step===end)return el.querySelector('.restart').click();step++;draw()}
+ for(const key of ['word','grade','goal'])view.querySelectorAll('[data-'+key+']').forEach(btn=>btn.onclick=()=>{const v=+btn.dataset[key];if(key==='word')word=v;if(key==='grade')grade=v;if(key==='goal')goal=v;draw();view.querySelector('[data-'+key+'="'+v+'"]').focus({preventScroll:true})})
+ view.scrollTop=0
+ }
+ let destination='Home'
+ draw()
+}
+flow('A','One real sentence')
+flow('B','A tone challenge')
+flow('C','Choose your goal')
+</script>
+</html>

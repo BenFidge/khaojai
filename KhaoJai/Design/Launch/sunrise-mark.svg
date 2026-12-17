@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0.12" y2="1">
+    <stop stop-color="#E2FFF7"/><stop offset=".52" stop-color="#FFF9D9"/><stop offset="1" stop-color="#FFBD7B"/>
+  </linearGradient>
+  <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#FFBE46"/><stop offset="1" stop-color="#F66057"/>
+  </linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2=".8" y2=".85">
+    <stop stop-color="#45F3D5"/><stop offset=".66" stop-color="#08B8B7"/><stop offset="1" stop-color="#087594"/>
+  </linearGradient>
+  <linearGradient id="foam" x1=".4" y1="0" x2=".6" y2="1">
+    <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#8CF9D8"/>
+  </linearGradient>
+  <clipPath id="bubble">
+    <path d="M512 136C299 136 135 277 135 466C135 571 184 656 272 718C278 761 251 812 218 850C201 871 215 895 244 891C340 879 421 839 472 799C697 821 889 676 889 466C889 277 725 136 512 136Z"/>
+  </clipPath>
+</defs>
+<g clip-path="url(#bubble)">
+  <path fill="url(#sky)" d="M100 100H924V924H100Z"/>
+  <circle fill="url(#sun)" cx="547" cy="398" r="128"/>
+  <path fill="#72BDA6" d="M100 453Q217 376 284 433Q323 450 355 439C413 414 429 498 524 492C629 484 693 375 775 412L920 509V660H100Z"/>
+  <path fill="#168786" d="M579 524C659 481 662 439 694 427C749 409 721 349 771 316Q799 290 824 315L913 365V559Z"/>
+  <path fill="#07585F" d="M650 536C718 508 765 459 793 403C825 340 851 369 910 307V535Z"/>
+  <path fill="#0E7973" d="M96 254L197 291C237 301 249 331 271 382C291 426 313 406 340 444C361 474 405 513 463 522L83 573Z"/>
+  <path fill="#06494E" d="M85 301C202 329 172 405 251 442C303 468 300 507 407 539H90Z"/>
+  <path fill="url(#sea)" d="M90 509Q278 476 475 510T932 493V923H90Z"/>
+  <path fill="#FFEDAC" d="M423 509Q536 500 670 515Q608 526 467 521ZM479 540Q555 534 616 542Q560 552 479 540Z"/>
+  <path fill="#056375" d="M95 533C268 721 500 625 635 614C791 600 840 643 935 556V929H95Z"/>
+  <path fill="url(#foam)" d="M65 459C401 834 685 321 970 577C649 427 406 948 65 565Z"/>
+  <path fill="url(#sea)" d="M102 666C352 899 643 504 931 602L945 956H91Z"/>
+  <path fill="url(#foam)" d="M159 877C359 781 716 604 902 651L881 899L161 957Z"/>
+  <path fill="#00565A" d="M302 276Q333 264 364 282Q375 246 422 242Q386 261 371 309Q346 284 302 276ZM411 215Q434 208 452 221Q465 202 491 206Q468 212 454 239Q437 220 411 215Z"/>
+</g>
+</svg>
